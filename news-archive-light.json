@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-11-28T17:55:02.700Z",
-  "count": 237,
+  "updatedAt": "2026-11-29T18:27:27.722Z",
+  "count": 235,
   "news": [
+    {
+      "id": "ami-this-is-me-2026-ospiti-date-scaletta",
+      "source": "allmusicitalia",
+      "title": "This is me, gli ospiti musicali della due puntate evento in onda su Canale 5",
+      "tag": "MUSICA IN TV",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T18:41:29+01:00",
+      "desc": "Due serate all’insegna del talento, dei ricordi, dei sogni e delle emozioni. Arriva l’edizione 2026 di This is me, il programma condotto da Silvia Toffanin, pronto a riaccendere i riflettori su…",
+      "img": "uploads/allmusicitalia-b997c2e5a8-1795976844-1.jpg"
+    },
+    {
+      "id": "ami-seltsam-intervista-che-guaio-lamore",
+      "source": "allmusicitalia",
+      "title": "Seltsam, intervista per Che guaio l’amore: “L’innamoramento va vissuto al 300%”",
+      "tag": "INTERVISTE",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T18:00:59+01:00",
+      "desc": "Che guaio l’amore, il nuovo singolo di Seltsam, è uscito venerdì 27 novembre per Honiro Label. In questa video intervista Seltsam spiega perché, nel brano, lasciarsi travolgere dai sentimenti è un…",
+      "img": "uploads/allmusicitalia-43ef261f15-1795976844-2.jpg"
+    },
+    {
+      "id": "ami-amici-26-pagelle-luca-jurman-ottava-puntata",
+      "source": "allmusicitalia",
+      "title": "Amici 26, le pagelle dell’ottava puntata: Jurman boccia Saitta e attacca Amadeus",
+      "tag": "LE PAGELLE DI JURMAN",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T17:51:04+01:00",
+      "desc": "Nelle pagelle dell’ottava puntata di Amici 26, andata in onda domenica 29 novembre su Canale 5, Luca Jurman dà ad Aura il voto più alto, 6, boccia Saitta con 4 per la riscrittura del brano di…",
+      "img": "uploads/allmusicitalia-56612299ed-1795976845-3.jpg"
+    },
+    {
+      "id": "ami-tuttopiange-dei-nostri-genitori",
+      "source": "allmusicitalia",
+      "title": "Dei nostri genitori, Tutto Piange racconta il valore di esserci per chi amiamo",
+      "tag": "MUSICA",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T16:00:46+01:00",
+      "desc": "Tutto Piange ha pubblicato martedì 24 novembre 2026 Dei nostri genitori, il nuovo singolo per 42 Records. Il brano anticipa il primo album dell’artista, atteso nel 2027 per la stessa etichetta e…",
+      "img": "uploads/allmusicitalia-2ec09880f7-1795976845-4.jpg"
+    },
+    {
+      "id": "ami-marcella-bella-sanremo-2027-duetto-rettore",
+      "source": "allmusicitalia",
+      "title": "Marcella Bella a Sanremo 2027: “Canto con una mia nemica amatissima”. È Donatella Rettore?",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T14:09:23+01:00",
+      "desc": "Marcella Bella si candida a Sanremo 2027 con un duetto. In un’intervista di Mattia Marzi per Il Messaggero, pubblicata domenica 29 novembre, la cantante ha raccontato di aver mandato il brano a…",
+      "img": "uploads/allmusicitalia-2e41f81ea3-1795976846-5.jpg"
+    },
+    {
+      "id": "ami-madame-nuovo-disco-15-gennaio",
+      "source": "allmusicitalia",
+      "title": "Madame, l’annuncio al concerto: nuovo disco a sorpresa il 15 gennaio",
+      "tag": "LIVE & TOUR",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T13:26:27+01:00",
+      "desc": "Il nuovo disco di Madame uscirà venerdì 15 gennaio 2027 per Sugar Music: la cantautrice l’ha annunciato a sorpresa ieri, sabato 28 novembre, durante il concerto al Vox Club di Nonantola.",
+      "img": "uploads/allmusicitalia-adfb190ed1-1795976846-6.jpg"
+    },
+    {
+      "id": "ami-umarell-artista-compositore-provocatore",
+      "source": "allmusicitalia",
+      "title": "Artista, Compositore, Provocatore, il quinto album di Umarell sul mestiere dell’artista",
+      "tag": "NUOVO ALBUM",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T13:00:14+01:00",
+      "desc": "Umarell annuncia il quinto album Artista, Compositore, Provocatore, in uscita venerdì 11 dicembre per Dischi Sotterranei, con edizioni Sony Music Publishing Italy. Il disco è disponibile in CD sul…",
+      "img": "uploads/allmusicitalia-9c90ba413c-1795976846-7.jpg"
+    },
+    {
+      "id": "ami-morto-gigi-camedda-tazenda",
+      "source": "allmusicitalia",
+      "title": "È morto Gigi Camedda, dal Coro degli Angeli a Sanremo con i Tazenda",
+      "tag": "SANREMO",
+      "date": "29 nov",
+      "dateFull": "29 Novembre 2026",
+      "iso": "2026-11-29T12:33:19+01:00",
+      "desc": "È morto Gigi Camedda, tastierista, compositore e voce dei Tazenda. Aveva 66 anni ed è scomparso nelle prime ore di domenica 29 novembre all’ospedale di Sassari. Nel 1988 aveva fondato il gruppo con…",
+      "img": "uploads/allmusicitalia-8b1339bb94-1795976847-8.jpg"
+    },
     {
       "id": "ami-che-tempo-che-fa-ospiti-29-novembre-2026",
       "source": "allmusicitalia",
@@ -2498,116 +2586,6 @@
       "iso": "2026-10-30T22:05:58+01:00",
       "desc": "I The Jackal al completo condurranno il PrimaFestival di Sanremo 2027. L’annuncio arriva oggi, 30 ottobre, da Stefano De Martino, che si è collegato in videochiamata con il collettivo comico…",
       "img": "uploads/allmusicitalia-bb15ef958f-1793460910-6.jpg"
-    },
-    {
-      "id": "ami-classifiche-fimi-settimana-44-2026-album-singoli",
-      "source": "allmusicitalia",
-      "title": "Album e singoli più venduti in Italia: Cesare Cremonini debutta primo con Amateur, Geolier guida i singoli",
-      "tag": "CLASSIFICHE DI VENDITA",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T17:47:27+01:00",
-      "desc": "Gli album più venduti in Italia dal 23 al 29 ottobre 2026, nelle classifiche FIMI della settimana 44, hanno un nuovo numero uno: Cesare Cremonini debutta alla #1 con Amateur e toglie la vetta a…",
-      "img": "uploads/allmusicitalia-f70d2b05cd-1793460910-7.jpg"
-    },
-    {
-      "id": "ami-sayf-santissima-fest-2027-genova",
-      "source": "allmusicitalia",
-      "title": "Sayf torna a Genova nel 2027 con la terza edizione del Santissima Fest",
-      "tag": "TOUR",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T16:00:55+01:00",
-      "desc": "Sayf tornerà in concerto a Genova venerdì 16 luglio 2027 per la terza edizione del Santissima Fest. L’appuntamento è ancora una volta all’Arena del Mare del Porto Antico, con apertura cancelli alle…",
-      "img": "uploads/allmusicitalia-c7ad58212e-1793377697-1.jpg"
-    },
-    {
-      "id": "ami-gialappashow-ospiti-musicali",
-      "source": "allmusicitalia",
-      "title": "GialappaShow, gli ospiti musicali puntata per puntata: da Gabbani a Malika Ayane",
-      "tag": "MUSICA IN TV",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T15:13:50+01:00",
-      "desc": "Il GialappaShow mette la musica in prima serata ogni lunedì alle 21.30 su TV8, in simulcast su Sky e in streaming su NOW, con le cover dei Neri per Caso, nel cast del programma dal 2023, e con i…",
-      "img": "uploads/allmusicitalia-d5ddda0681-1793377697-2.jpg"
-    },
-    {
-      "id": "ami-marco-masini-live-2026-date-concerti",
-      "source": "allmusicitalia",
-      "title": "Marco Masini, la scaletta del Live 2026 e le date dell’autunno",
-      "tag": "TOUR",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T13:40:38+01:00",
-      "desc": "Marco Masini torna nei palasport con cinque concerti del Live 2026. Si parte martedì 3 novembre dall’Unipol Forum di Assago, alle porte di Milano, per proseguire a Firenze, Padova, Roma e Napoli,…",
-      "img": "uploads/allmusicitalia-ea880722c9-1793377698-3.jpg"
-    },
-    {
-      "id": "ami-massimo-ranieri-tour-date-concerti",
-      "source": "allmusicitalia",
-      "title": "Massimo Ranieri, il tour prosegue nel 2027: da Napoli a Milano e Livorno",
-      "tag": "TOUR",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T10:00:49+01:00",
-      "desc": "Massimo Ranieri prosegue il tour Tutti i sogni ancora in volo… e continuano a volare con nuovi concerti tra la fine del 2026 e il 2027. Il calendario riparte il 30 ottobre dal Teatro Storchi di…",
-      "img": "uploads/allmusicitalia-3a780aa0ca-1793377698-4.jpg"
-    },
-    {
-      "id": "ami-rkomi-a-milano-fabrique-ep",
-      "source": "allmusicitalia",
-      "title": "Rkomi torna alle origini al Fabrique: cinque concerti tra Dasein Sollen e A Milano",
-      "tag": "TOUR",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T09:40:35+01:00",
-      "desc": "Rkomi si prepara a tornare sul palco del Fabrique di Milano con RKOMI A MILANO – LIVE, una residency di cinque concerti che partirà il 3 novembre 2026. Le prime quattro serate, in programma il 3, 4,…",
-      "img": "uploads/allmusicitalia-f53fc6225d-1793377699-5.jpg"
-    },
-    {
-      "id": "ami-classifica-earone-settimana-44-2026-jovanotti-vetta",
-      "source": "allmusicitalia",
-      "title": "Classifica radio EarOne settimana 44 2026: Jovanotti e Samurai Jay salgono dalla #18 alla #1",
-      "tag": "RADIO CHARTS",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T09:24:17+01:00",
-      "desc": "Jovanotti è il nuovo numero uno della classifica radio EarOne della settimana 44 del 2026, dal 23 al 29 ottobre: Le foglie di te, con Samurai Jay, sale dal #18 al #1 alla terza settimana di presenza…",
-      "img": "uploads/allmusicitalia-c9aac47578-1793377700-6.jpg"
-    },
-    {
-      "id": "ami-moda-altalena-tour-2027-date-biglietti-scaletta",
-      "source": "allmusicitalia",
-      "title": "Modà tornano nei palasport ad aprile 2027 con l’Altalena Tour: sette date da Ancona a Padova",
-      "tag": "TOUR",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T08:00:04+01:00",
-      "desc": "I Modà annunciano il tour 2027: l’Altalena Tour porta la band in sette palasport italiani con concerti dal 10 al 28 aprile e prevendite in apertura venerdì 30 ottobre alle 14. Le date partono dal…",
-      "img": "uploads/allmusicitalia-b4952e0144-1793377700-7.jpg"
-    },
-    {
-      "id": "ami-contratto-management-artista-manager-blanco",
-      "source": "allmusicitalia",
-      "title": "Blanco, Cremonini, il contratto di management: i manager sono davvero il male della musica?",
-      "tag": "DILLO ALL'AVVOCATO",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T07:30:36+01:00",
-      "desc": "Un contratto di management può stabilire diritti e doveri di artista e manager, ma non può obbligare due persone a continuare a fidarsi: lo spiega l’avvocato Fabio Falcone dopo lo scambio di storie…",
-      "img": "uploads/allmusicitalia-93e555dd13-1793377701-8.jpg"
-    },
-    {
-      "id": "ami-amalia-gre-non-so",
-      "source": "allmusicitalia",
-      "title": "Amalia Gré torna con il singolo “Non so” tra jazz, soul e pop",
-      "tag": "NUOVO SINGOLO",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T07:12:08+01:00",
-      "desc": "Non so è il titolo del nuovo singolo di Amalia Gré, pubblicato il 18 ottobre e in radio dal 26 ottobre 2026. Il brano, scritto dalla stessa cantautrice e pubblicato dall’etichetta Attic Records,…",
-      "img": "uploads/allmusicitalia-22925a3f4c-1793460911-8.jpg"
     }
   ]
 }
