@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-11-29T18:27:27.722Z",
-  "count": 235,
+  "updatedAt": "2026-11-30T23:04:06.129Z",
+  "count": 236,
   "news": [
+    {
+      "id": "ami-irama-tour-2026-date-biglietti-palazzetti",
+      "source": "allmusicitalia",
+      "title": "Irama parte da Mantova: sette date nei palasport, già sold out anche Roma",
+      "tag": "TOUR",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T23:36:58+01:00",
+      "desc": "Irama torna nei palazzetti con A chi ci sarà sempre – Palasport 2026. Il tour parte il 6 dicembre dal PalaUnical di Mantova e si chiude il 23 dicembre al PalaPartenope di Napoli. Le date di Mantova e…",
+      "img": "uploads/allmusicitalia-d26e0e969e-1796079842-1.jpg"
+    },
+    {
+      "id": "ami-california-tour-2027-date-biglietti",
+      "source": "allmusicitalia",
+      "title": "California, il primo tour da solista dopo i Coma_Cose: due concerti a Milano e Roma nel 2027",
+      "tag": "TOUR",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T23:03:21+01:00",
+      "desc": "California porterà dal vivo per la prima volta il suo progetto da solista con il California Live 2027, un tour di due concerti nei club: mercoledì 14 aprile 2027 alla Santeria Toscana 31 di Milano e…",
+      "img": "uploads/allmusicitalia-dfbb54fc82-1796079843-2.jpg"
+    },
+    {
+      "id": "ami-mace-splendida-follia-testo-significato",
+      "source": "allmusicitalia",
+      "title": "MACE, Splendida follia con centomilacarie e Gianna Nannini in radio dal 4 dicembre",
+      "tag": "MUSICA",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T22:11:41+01:00",
+      "desc": "Da venerdì 4 dicembre 2026 Splendida follia ཚེ sarà in radio come nuovo singolo di MACE, con centomilacarie e Gianna Nannini. Il brano apre SANGHA, l’album che il producer ha pubblicato il 27…",
+      "img": "uploads/allmusicitalia-963a5881e7-1796079843-3.jpg"
+    },
+    {
+      "id": "ami-ultimo-foto-figlio-enea-viso-instagram",
+      "source": "allmusicitalia",
+      "title": "Ultimo condivide la prima foto del figlio Enea in occasione del suo compleanno",
+      "tag": "MUSICA LEGGERISSIMA",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T20:27:27+01:00",
+      "desc": "Tanti auguri a Niccolò Moriconi in arte Ultimo e alla (ex?) compagna Jacqueline Luna Di Giacomo, che quest’oggi (30 novembre 2026) festeggiano il loro secondo anniversario da genitori. In queste ore…",
+      "img": "uploads/allmusicitalia-a5f83e7f08-1796079844-4.png"
+    },
+    {
+      "id": "ami-pamela-encanto-latino",
+      "source": "allmusicitalia",
+      "title": "Pamela pubblica il primo album Encanto Latino tra Italia e America Latina",
+      "tag": "NUOVO ALBUM",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T18:10:46+01:00",
+      "desc": "Pamela ha pubblicato il 27 novembre 2026 il suo primo album Encanto Latino, dodici brani tra Italia e America Latina, per Dream on / IDA Records / ADA Music / Warner Music Italy. Il singolo Mírame…",
+      "img": "uploads/allmusicitalia-579537084f-1796079844-5.jpg"
+    },
+    {
+      "id": "ami-fimi-dataroom-streaming-numeri-editoriale",
+      "source": "allmusicitalia",
+      "title": "Quanto arriva a chi canta? La nostra risposta, punto per punto, ai numeri di FIMI sullo streaming",
+      "tag": "MA QUALE MUSICA LEGGERA?",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T16:27:21+01:00",
+      "desc": "Se vi dico che nel 2025 più di 13.800 artisti hanno generato almeno 100.000 dollari a testa su Spotify, voi cosa capite? Che gli siano entrati sul conto 100.000 dollari? Leggendo la risposta della…",
+      "img": "uploads/allmusicitalia-a4fd79f369-1796079844-6.jpg"
+    },
+    {
+      "id": "ami-tropico-sanremo",
+      "source": "allmusicitalia",
+      "title": "Tropico risponde a un fan: «Come artista non farò mai Sanremo»",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T16:07:41+01:00",
+      "desc": "Tropico dice no a Sanremo come cantante. A un fan che su Instagram gli ha scritto “Ti vorrei a Sanremo”, il cantautore napoletano ha risposto in una storia, ringraziando chi da tempo gli chiede di…",
+      "img": "uploads/allmusicitalia-ec57833e37-1796079845-7.jpg"
+    },
+    {
+      "id": "ami-pmi-dataroom-streaming-tax-credit-musica-debutti",
+      "source": "allmusicitalia",
+      "title": "Streaming e giovani artisti, PMI risponde a Dataroom e chiede più sostegno per chi finanzia i debutti",
+      "tag": "MUSIC BIZ",
+      "date": "30 nov",
+      "dateFull": "30 Novembre 2026",
+      "iso": "2026-11-30T15:58:42+01:00",
+      "desc": "Chi paga il primo disco di un artista quando nessuno sa ancora quanti ascolti farà? È la domanda che PMI – Produttori Musicali Indipendenti aggiunge al dibattito aperto da Dataroom sui compensi dello…",
+      "img": "uploads/allmusicitalia-01a722ed91-1796079845-8.jpg"
+    },
     {
       "id": "ami-this-is-me-2026-ospiti-date-scaletta",
       "source": "allmusicitalia",
@@ -2509,83 +2597,6 @@
       "iso": "2026-11-01T07:00:33+01:00",
       "desc": "La pioggia non è necessariamente qualcosa da cui ripararsi. Può essere una benedizione, un momento di passaggio, persino una possibilità di rinascita. È da questa immagine che nasce Dio nella pioggia…",
       "img": "uploads/allmusicitalia-95aa317812-1793550784-4.jpg"
-    },
-    {
-      "id": "ami-zecchino-doro-2026-roma-carlo-conti",
-      "source": "allmusicitalia",
-      "title": "Zecchino d’Oro 2026 da Roma: Carlo Conti conduce la serata del 4 dicembre su Rai 1",
-      "tag": "MUSICA",
-      "date": "31 ott",
-      "dateFull": "31 Ottobre 2026",
-      "iso": "2026-10-31T22:23:46+01:00",
-      "desc": "Carlo Conti condurrà lo Zecchino d’Oro 2026, in prima serata su Rai 1 venerdì 4 dicembre dallo Studio 5 “Fabrizio Frizzi” della Rai a Roma. In via del tutto straordinaria, il festival lascia per…",
-      "img": "uploads/allmusicitalia-1e4f911fda-1793550785-5.jpg"
-    },
-    {
-      "id": "ami-francesco-baccini-nomi-e-cognomi2",
-      "source": "allmusicitalia",
-      "title": "Francesco Baccini, Nomi e cognomi2: tredici canzoni intitolate a personaggi reali e inventati",
-      "tag": "MUSICA",
-      "date": "31 ott",
-      "dateFull": "31 Ottobre 2026",
-      "iso": "2026-10-31T08:00:17+01:00",
-      "desc": "Francesco Baccini riprende il titolo del suo lavoro discografico più venduto e torna con Nomi e cognomi2, un album di inediti da solista che mancava dal 2007. Il disco, uscito venerdì 30 ottobre per…",
-      "img": "uploads/allmusicitalia-d8f65544dd-1793460907-1.jpg"
-    },
-    {
-      "id": "ami-nels-live-acustici",
-      "source": "allmusicitalia",
-      "title": "Nels annuncia due live acustici: appuntamenti a Milano e Bologna",
-      "tag": "TOUR",
-      "date": "31 ott",
-      "dateFull": "31 Ottobre 2026",
-      "iso": "2026-10-31T07:00:26+01:00",
-      "desc": "Nels porta i suoi live acustici in due club: mercoledì 11 novembre all’Arci Bellezza di Milano e giovedì 12 novembre al Locomotiv Club di Bologna. I concerti arrivano a pochi giorni da Metà strada,…",
-      "img": "uploads/allmusicitalia-547f17229e-1793460907-2.jpg"
-    },
-    {
-      "id": "ami-gigi-dalessio-concerti-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Gigi D’Alessio, dagli stadi al tour europeo: tutte le novità dei concerti 2027",
-      "tag": "TOUR",
-      "date": "31 ott",
-      "dateFull": "31 Ottobre 2026",
-      "iso": "2026-10-31T02:00:27+01:00",
-      "desc": "Gigi D’Alessio annuncia i primi concerti del 2027, con cinque appuntamenti tra l’Arena di Verona e gli stadi italiani. Il calendario si apre il 22 maggio a Verona con Gigi & Friends in Arena e…",
-      "img": "uploads/allmusicitalia-06d0d0eb64-1793460908-3.jpg"
-    },
-    {
-      "id": "ami-elena-rose-lovers-prayer-joshua-shablo",
-      "source": "allmusicitalia",
-      "title": "Elena Rose canta in italiano con Joshua: Lover’s Prayer, il brano prodotto da Shablo",
-      "tag": "NUOVO SINGOLO",
-      "date": "31 ott",
-      "dateFull": "31 Ottobre 2026",
-      "iso": "2026-10-31T01:14:48+01:00",
-      "desc": "Elena Rose, cantautrice venezuelana, canta per la prima volta in italiano. Lo fa in Lover’s Prayer, il brano con Joshua, prodotto da Shablo, uscito venerdì 30 ottobre per Urubamba e distribuito in…",
-      "img": "uploads/allmusicitalia-9320de47e0-1793460909-4.jpg"
-    },
-    {
-      "id": "ami-alteo-iride-singolo-dopo-x-factor",
-      "source": "allmusicitalia",
-      "title": "Iride, il singolo d’esordio di ALTEO, prende il nome di sua nonna",
-      "tag": "NUOVO SINGOLO",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T23:31:49+01:00",
-      "desc": "Iride è il singolo d’esordio di ALTEO, uscito venerdì 23 ottobre a otto giorni dall’eliminazione dalle Last Call di X Factor 2026. Il brano è su tutte le piattaforme per Sensei Records, con…",
-      "img": "uploads/allmusicitalia-0c240a642b-1793460909-5.jpg"
-    },
-    {
-      "id": "ami-primafestival-sanremo-2027-the-jackal",
-      "source": "allmusicitalia",
-      "title": "I The Jackal condurranno il PrimaFestival di Sanremo 2027: l’annuncio di De Martino al Tg1",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "30 ott",
-      "dateFull": "30 Ottobre 2026",
-      "iso": "2026-10-30T22:05:58+01:00",
-      "desc": "I The Jackal al completo condurranno il PrimaFestival di Sanremo 2027. L’annuncio arriva oggi, 30 ottobre, da Stefano De Martino, che si è collegato in videochiamata con il collettivo comico…",
-      "img": "uploads/allmusicitalia-bb15ef958f-1793460910-6.jpg"
     }
   ]
 }
