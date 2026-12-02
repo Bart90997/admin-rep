@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-11-30T23:04:06.129Z",
-  "count": 236,
+  "updatedAt": "2026-12-02T07:29:50.902Z",
+  "count": 235,
   "news": [
+    {
+      "id": "ami-pino-perris-sanremo",
+      "source": "allmusicitalia",
+      "title": "Sanremo 2027: chi è Pino Perris, il direttore musicale scelto da Stefano De Martino",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "02 dic",
+      "dateFull": "2 Dicembre 2026",
+      "iso": "2026-12-02T08:00:10+01:00",
+      "desc": "La 77esima edizione del Festival di Sanremo avrà un nuovo direttore musicale: sarà Pino Perris a occuparsi della direzione dell’orchestra, scelto da Stefano De Martino per il suo debutto alla guida…",
+      "img": "uploads/allmusicitalia-79abe29e17-1796196587-1.jpg"
+    },
+    {
+      "id": "ami-statuto-canzonissime-vinile",
+      "source": "allmusicitalia",
+      "title": "Statuto, Canzonissime compie 30 anni e arriva per la prima volta in vinile",
+      "tag": "RISTAMPE",
+      "date": "02 dic",
+      "dateFull": "2 Dicembre 2026",
+      "iso": "2026-12-02T07:30:49+01:00",
+      "desc": "Il 2026 segna i trent’anni degli Statuto con Canzonissime, l’album pubblicato nel 1996 che per la prima volta arriverà in vinile. La ristampa, realizzata da Radiocoop, sarà disponibile dall’11…",
+      "img": "uploads/allmusicitalia-42cd5f70ce-1796196587-2.png"
+    },
+    {
+      "id": "ami-amedeo-minghi-anima-sbiadita-live-dal-teatro-sistina-di-roma",
+      "source": "allmusicitalia",
+      "title": "Amedeo Minghi, 60 anni di musica nell’album “Anima sbiadita – Live dal Teatro Sistina di Roma”",
+      "tag": "NUOVO ALBUM",
+      "date": "02 dic",
+      "dateFull": "2 Dicembre 2026",
+      "iso": "2026-12-02T07:10:19+01:00",
+      "desc": "Amedeo Minghi festeggia 60 anni di carriera con Anima sbiadita – Live dal Teatro Sistina di Roma. Si tratta di un doppio CD con DVD, disponibile dal 4 dicembre 2026 per Nar International – ADA/Warner…",
+      "img": "uploads/allmusicitalia-47df178670-1796196588-3.jpg"
+    },
+    {
+      "id": "ami-solo-se-canti-tu-film-gigi-dalessio",
+      "source": "allmusicitalia",
+      "title": "Solo se canti tu, Matteo Paolillo interpreta il giovane Gigi D’Alessio fino al debutto del 1992",
+      "tag": "MUSICA",
+      "date": "02 dic",
+      "dateFull": "2 Dicembre 2026",
+      "iso": "2026-12-02T06:00:06+01:00",
+      "desc": "Quando Gigi D’Alessio comincia a fare il cantante, il film finisce. È il punto in cui Solo se canti tu, diretto da Luca Miniero, si ferma nella vita del musicista napoletano. A interpretarlo da…",
+      "img": "uploads/allmusicitalia-927aab6512-1796196588-4.jpg"
+    },
+    {
+      "id": "ami-meravigliosamente-seconda-puntata-ospiti-2-dicembre-2026",
+      "source": "allmusicitalia",
+      "title": "Meravigliosamente, la seconda puntata di Sal Da Vinci: ospiti, orario e dove vederla",
+      "tag": "MUSICA IN TV",
+      "date": "02 dic",
+      "dateFull": "2 Dicembre 2026",
+      "iso": "2026-12-02T00:40:40+01:00",
+      "desc": "La seconda puntata di Meravigliosamente, ultimo appuntamento con lo show di Sal Da Vinci, andrà in onda mercoledì 2 dicembre alle 21.30 su Rai 1. È la serata che era prevista venerdì 27 novembre e…",
+      "img": "uploads/allmusicitalia-28331b8bae-1796196589-5.jpg"
+    },
+    {
+      "id": "ami-x-factor-2026-finale-in-diretta-assegnazioni-e-classifica",
+      "source": "allmusicitalia",
+      "title": "Finale di X Factor 2026: le assegnazioni dei quattro finalisti e la diretta del 3 dicembre",
+      "tag": "X FACTOR",
+      "date": "02 dic",
+      "dateFull": "2 Dicembre 2026",
+      "iso": "2026-12-02T00:05:25+01:00",
+      "desc": "Le assegnazioni della finale di X Factor 2026 sono già note: Alex Fontana, i Mad-Dog, Patrizia Napolano e Giacomo Calò hanno ognuno un brano My Song, tre canzoni nella lista Best Of e il proprio…",
+      "img": "uploads/allmusicitalia-1d1cd5693e-1796196589-6.jpg"
+    },
+    {
+      "id": "ami-rondo-veneziano-tour-2026-date-biglietti-scaletta",
+      "source": "allmusicitalia",
+      "title": "Rondò Veneziano, il ritorno dal vivo prosegue nel 2027: tutte le date dei concerti",
+      "tag": "TOUR",
+      "date": "01 dic",
+      "dateFull": "1 Dicembre 2026",
+      "iso": "2026-12-01T22:43:44+01:00",
+      "desc": "Dopo il ritorno dal vivo nel 2026, i Rondò Veneziano proseguono l’attività concertistica nel 2027 con dodici appuntamenti tra Italia, Svizzera e Germania. Il primo concerto del nuovo anno è in…",
+      "img": "uploads/allmusicitalia-5287bc2daa-1796196590-7.jpg"
+    },
+    {
+      "id": "ami-il-volo-world-tour-2026-2027",
+      "source": "allmusicitalia",
+      "title": "Il Volo, dai palasport di Christmas Nights al World Tour 2027: date, biglietti e scaletta",
+      "tag": "TOUR",
+      "date": "01 dic",
+      "dateFull": "1 Dicembre 2026",
+      "iso": "2026-12-01T22:00:32+01:00",
+      "desc": "Il Volo torna nei palasport italiani con Christmas Nights, cinque concerti dal 7 al 20 dicembre 2026 dedicati al repertorio natalizio e ai successi di Piero Barone, Ignazio Boschetto e Gianluca…",
+      "img": "uploads/allmusicitalia-5c90dcbd53-1796196590-8.jpg"
+    },
     {
       "id": "ami-irama-tour-2026-date-biglietti-palazzetti",
       "source": "allmusicitalia",
@@ -2498,105 +2586,6 @@
       "iso": "2026-11-02T13:06:26+01:00",
       "desc": "Mille firma con Columbia Records/Sony Music Italy e inaugura una nuova fase con Superclub, il singolo in radio e in digitale dal 13 novembre, che anticipa l’album in uscita nel 2027. Il club del…",
       "img": "uploads/allmusicitalia-ca3fe2fecb-1793649403-4.jpg"
-    },
-    {
-      "id": "ami-yaraki-13esima-casa",
-      "source": "allmusicitalia",
-      "title": "13esima casa è il terzo EP di Yaraki: famiglia, amicizie e traslochi in un racconto",
-      "tag": "AMICI",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T07:00:56+01:00",
-      "desc": "Yaraki pubblica venerdì 13 novembre 13esima casa, il suo terzo EP, per Warner Records Italy. L’artista italo-brasiliana lo ha annunciato con un trailer su Instagram, dopo i singoli Nn so + Che…",
-      "img": "uploads/allmusicitalia-e0f2bc1fee-1793649404-5.jpg"
-    },
-    {
-      "id": "ami-fast-animals-and-slow-kids-inverno-nucleare",
-      "source": "allmusicitalia",
-      "title": "I Fast Animals and Slow Kids tornano con Inverno Nucleare, scritto con Riccardo Zanotti",
-      "tag": "MUSICA",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T06:00:22+01:00",
-      "desc": "I Fast Animals and Slow Kids sono tornati con Inverno Nucleare, il singolo uscito venerdì 30 ottobre due anni dopo l’album Hotel Esistenza. Segna la partenza della collaborazione tra Woodworm,…",
-      "img": "uploads/allmusicitalia-c085c80fa8-1793649404-6.jpg"
-    },
-    {
-      "id": "ami-ami-charts-ottobre-2026-emma-classici",
-      "source": "allmusicitalia",
-      "title": "AMI Charts ottobre 2026: Emma prima, dal secondo al decimo posto comandano i classici",
-      "tag": "MUSICA",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T04:33:59+01:00",
-      "desc": "Emma è alla #1 nella AMI Charts di ottobre 2026 con una media di 4,97 vinili. Dalla #2 alla #10 troviamo nove classici della musica italiana: Vasco Rossi, Loredana Bertè, Ligabue, Gianna Nannini,…",
-      "img": "uploads/allmusicitalia-b48669aca2-1793649405-7.jpg"
-    },
-    {
-      "id": "ami-universal-supera-warner-classifiche-ottobre-2026",
-      "source": "allmusicitalia",
-      "title": "Universal supera Warner nelle classifiche di ottobre 2026: 36,0% contro 34,1% nel Medagliere",
-      "tag": "MUSIC BIZ",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T03:36:45+01:00",
-      "desc": "Medagliere della discografia: Universal Music supera Warner Music nel Medagliere di ottobre 2026: nelle classifiche di vendita FIMI la discografica è presente nel 36,0% delle posizioni, contro il…",
-      "img": "uploads/allmusicitalia-ea22a79eec-1793649405-8.jpg"
-    },
-    {
-      "id": "ami-new-music-friday-radio-date-06-11-2026",
-      "source": "allmusicitalia",
-      "title": "Radio Date 6 novembre 2026: tutti i singoli in uscita nella settimana",
-      "tag": "RADIO DATE",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T00:05:02+01:00",
-      "desc": "Settimana 44 del 2026. Aumenta considervolmente il flusso di nuove uscite: il Radio Date raccoglie i singoli italiani pronti per il New Music Friday, tra ritorni, nuove proposte e brani destinati a…",
-      "img": "uploads/allmusicitalia-2e2d68a9cc-1793726938-8.jpg"
-    },
-    {
-      "id": "ami-simone-tomassini-rock-n-road",
-      "source": "allmusicitalia",
-      "title": "Simone Tomassini, dalla musica alla TV: arriva il programma Rock ‘n Road",
-      "tag": "MUSICA",
-      "date": "01 nov",
-      "dateFull": "1 Novembre 2026",
-      "iso": "2026-11-01T12:49:10+01:00",
-      "desc": "Simone Tomassini torna in televisione, questa volta nelle vesti di conduttore. Il cantautore comasco è alla guida di Rock ‘n Road, il nuovo programma musicale di Espansione Tv che mette insieme…",
-      "img": "uploads/allmusicitalia-dd8d05455d-1793550783-1.jpg"
-    },
-    {
-      "id": "ami-amici-26-in-diretta-quarta-puntata",
-      "source": "allmusicitalia",
-      "title": "Amici 26 in diretta: la quarta puntata del 1 novembre",
-      "tag": "AMICI",
-      "date": "01 nov",
-      "dateFull": "1 Novembre 2026",
-      "iso": "2026-11-01T11:00:46+01:00",
-      "desc": "Amici 26 in diretta: la quarta puntata è andata in onda oggi, domenica 1 novembre, dalle 14 su Canale 5. Qui trovate le esibizioni di canto e di ballo, le sfide e i verdetti. La puntata era…",
-      "img": "uploads/allmusicitalia-10a56b162d-1793550783-2.jpg"
-    },
-    {
-      "id": "ami-iraci-5-canzoni-sulla-speranza",
-      "source": "allmusicitalia",
-      "title": "IRACI trasforma cinque paure in canzoni: il 13 novembre l’EP 5 canzoni sulla speranza",
-      "tag": "MUSICA",
-      "date": "01 nov",
-      "dateFull": "1 Novembre 2026",
-      "iso": "2026-11-01T08:00:32+01:00",
-      "desc": "IRACI pubblica venerdì 13 novembre l’EP 5 canzoni sulla speranza, una canzone per ciascuna delle cinque paure della sua generazione, per Alpaca Music e con distribuzione DistroKid. Il disco è…",
-      "img": "uploads/allmusicitalia-4d83cf2605-1793550784-3.jpg"
-    },
-    {
-      "id": "ami-virginio-intervista-dio-nella-pioggia",
-      "source": "allmusicitalia",
-      "title": "Virginio presenta “Dio nella pioggia”: “Dovremmo andare tutti a lezione di empatia”",
-      "tag": "INTERVISTE",
-      "date": "01 nov",
-      "dateFull": "1 Novembre 2026",
-      "iso": "2026-11-01T07:00:33+01:00",
-      "desc": "La pioggia non è necessariamente qualcosa da cui ripararsi. Può essere una benedizione, un momento di passaggio, persino una possibilità di rinascita. È da questa immagine che nasce Dio nella pioggia…",
-      "img": "uploads/allmusicitalia-95aa317812-1793550784-4.jpg"
     }
   ]
 }
