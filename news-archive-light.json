@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-02T07:29:50.902Z",
+  "updatedAt": "2026-12-03T12:13:58.415Z",
   "count": 235,
   "news": [
+    {
+      "id": "ami-dubrazil-por-favor",
+      "source": "allmusicitalia",
+      "title": "Por Favor, Dubrazil pubblica il brano di Sanremo Giovani: un urlo rivolto a Dio",
+      "tag": "SANREMO",
+      "date": "03 dic",
+      "dateFull": "3 Dicembre 2026",
+      "iso": "2026-12-03T12:00:15+01:00",
+      "desc": "Dubrazil pubblicherà venerdì 4 dicembre Por Favor per Orangle Records. È il brano con cui la rapper italo-brasiliana è entrata tra i 15 ammessi di Sanremo Giovani 2026, senza arrivare fra i sei…",
+      "img": "uploads/allmusicitalia-ea40690287-1796300034-1.jpg"
+    },
+    {
+      "id": "ami-giovanni-allevi-tour-2027",
+      "source": "allmusicitalia",
+      "title": "Giovanni Allevi, il Concerto di Natale a Roma e il tour per pianoforte solo in dodici teatri",
+      "tag": "TOUR",
+      "date": "03 dic",
+      "dateFull": "3 Dicembre 2026",
+      "iso": "2026-12-03T10:00:04+01:00",
+      "desc": "Giovanni Allevi torna dal vivo con il Concerto di Natale del 26 dicembre 2026 a Roma e con il Piano Solo Tour 2027, dodici concerti per pianoforte solo nei teatri italiani dal 1° marzo al 2 maggio.…",
+      "img": "uploads/allmusicitalia-474cc5cbd0-1796300034-2.jpg"
+    },
+    {
+      "id": "ami-zecchino-doro-vincitori-albo-doro",
+      "source": "allmusicitalia",
+      "title": "Zecchino d’Oro, tutti i vincitori dal 1959: l’albo d’oro e le canzoni famose rimaste fuori",
+      "tag": "MUSICA IN TV",
+      "date": "03 dic",
+      "dateFull": "3 Dicembre 2026",
+      "iso": "2026-12-03T08:00:20+01:00",
+      "desc": "L’albo d’oro dei vincitori dello Zecchino d’Oro conta 75 canzoni in 68 edizioni, da Quartetto, cantata da Giusi Guercilena nel 1959, a Ci pensa il vento, con cui Emma Dakoli ha vinto nel 2025. La…",
+      "img": "uploads/allmusicitalia-6b88318f16-1796300035-3.png"
+    },
+    {
+      "id": "ami-editor-spotify-wrapped-2026-monina",
+      "source": "allmusicitalia",
+      "title": "Gli editor di Spotify ora hanno un volto, ma nella stanza c’era un elefante",
+      "tag": "LA VERSIONE DI MONINA",
+      "date": "03 dic",
+      "dateFull": "3 Dicembre 2026",
+      "iso": "2026-12-03T07:00:54+01:00",
+      "desc": "Non uso Spotify, ciò nonostante Spotify mi ha invitato a un evento esclusivo, questo diceva l’invito, senza neanche stare a specificare di che si trattasse. “Ovviamente il motivo per cui siete stati…",
+      "img": "uploads/allmusicitalia-f09bc9d39b-1796300036-4.jpg"
+    },
+    {
+      "id": "ami-teo-bok-italias-got-talent-x-factor-perfezione",
+      "source": "allmusicitalia",
+      "title": "Teo Bok, da Italia’s Got Talent a X Factor: il prezzo della perfezione",
+      "tag": "LATO B",
+      "date": "03 dic",
+      "dateFull": "3 Dicembre 2026",
+      "iso": "2026-12-03T06:00:27+01:00",
+      "desc": "Nel 2017 un ragazzino di tredici anni si presenta sul palco di Italia’s Got Talent. Si chiama Matteo Markus Bok, oggi conosciuto come Teo Bok. Canta, sa stare sul palco, è educato, preparato,…",
+      "img": "uploads/allmusicitalia-5bca4bdfda-1796300036-5.jpg"
+    },
+    {
+      "id": "ami-alex-uhlmann-saifam-81-records",
+      "source": "allmusicitalia",
+      "title": "Alex Uhlmann dei Planet Funk direttore artistico di Saifam: la prima firma è Melissa Agliottone",
+      "tag": "MUSIC BIZ",
+      "date": "03 dic",
+      "dateFull": "3 Dicembre 2026",
+      "iso": "2026-12-03T02:16:51+01:00",
+      "desc": "Alex Uhlmann, voce dei Planet Funk, è il nuovo direttore artistico di The Saifam Group e della sua neonata etichetta, 81 Records, dedicata alla musica dance ed elettronica. Con la nomina il gruppo ha…",
+      "img": "uploads/allmusicitalia-f55b2143e0-1796300036-6.jpg"
+    },
+    {
+      "id": "ami-pinguini-tattici-nucleari-intervista-replay",
+      "source": "allmusicitalia",
+      "title": "Pinguini Tattici Nucleari, l’intervista: “Se uno vola troppo in alto è preso per la caviglia”",
+      "tag": "INTERVISTE",
+      "date": "03 dic",
+      "dateFull": "3 Dicembre 2026",
+      "iso": "2026-12-03T00:00:42+01:00",
+      "desc": "I Pinguini Tattici Nucleari pubblicheranno venerdì 4 dicembre Replay, il loro nuovo album, e alla vigilia dell’uscita hanno raccontato il disco a Michele Monina in una lunga video intervista per All…",
+      "img": "uploads/allmusicitalia-ce601e690f-1796300037-7.jpg"
+    },
+    {
+      "id": "ami-gaia-body-shaming-red-carpet-gq",
+      "source": "allmusicitalia",
+      "title": "Gaia risponde al body shaming: “Se a me va bene, perché non deve andare bene a voi?”",
+      "tag": "MUSICA",
+      "date": "02 dic",
+      "dateFull": "2 Dicembre 2026",
+      "iso": "2026-12-02T23:34:34+01:00",
+      "desc": "Gaia risponde al body shaming. In una serie di storie su Instagram la cantante ha replicato ai commenti sul suo corpo arrivati dopo il red carpet dei GQ Men of the Year a Milano, dove si era…",
+      "img": "uploads/allmusicitalia-5b978fa488-1796300037-8.jpg"
+    },
     {
       "id": "ami-pino-perris-sanremo",
       "source": "allmusicitalia",
@@ -2498,94 +2586,6 @@
       "iso": "2026-11-03T13:14:36+01:00",
       "desc": "Tommaso Vulpio pubblica oggi, martedì 3 novembre, il singolo Ossigeno, che apre una trilogia musicale. Il brano esce per Jungle Sound Records e racconta una fase di oppressione personale, con la…",
       "img": "uploads/allmusicitalia-ad7d19df4c-1793726936-3.jpg"
-    },
-    {
-      "id": "ami-lda-aka-7even-si-separano-tour-annullato",
-      "source": "allmusicitalia",
-      "title": "LDA e AKA 7EVEN si separano: dopo Sanremo e un album finisce il progetto, saltano le date",
-      "tag": "SANREMO",
-      "date": "03 nov",
-      "dateFull": "3 Novembre 2026",
-      "iso": "2026-11-03T11:46:40+01:00",
-      "desc": "LDA e AKA 7EVEN si separano sul piano musicale: il progetto condiviso nato quasi un anno fa si chiude e ognuno dei due torna al proprio percorso da solista. Con la decisione saltano anche le tre date…",
-      "img": "uploads/allmusicitalia-4bdd0abdb6-1793726936-4.jpg"
-    },
-    {
-      "id": "ami-welo-madre-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Welo, MADRE: il tamburo salentino che suona per le donne che non hanno più voce",
-      "tag": "MUSICA",
-      "date": "03 nov",
-      "dateFull": "3 Novembre 2026",
-      "iso": "2026-11-03T07:00:32+01:00",
-      "desc": "Welo pubblica venerdì 6 novembre MADRE, un singolo che porta la pizzica e i tamburi salentini dentro un suono urban per parlare di violenza sulle donne. Il brano esce per Island Records Italy /…",
-      "img": "uploads/allmusicitalia-a3599d4dc8-1793726937-5.jpg"
-    },
-    {
-      "id": "ami-amici-maria-de-filippi-visione-sport-editoriale",
-      "source": "allmusicitalia",
-      "title": "Amici: Maria De Filippi ha una visione… e se, alla faccia dei discografici, fossero gli sport?",
-      "tag": "MA QUALE MUSICA LEGGERA?",
-      "date": "03 nov",
-      "dateFull": "3 Novembre 2026",
-      "iso": "2026-11-03T06:00:23+01:00",
-      "desc": "Si dice che Amici di Maria De Filippi sia in crisi, e sicuramente un fondo di verità c’è ma se quella che è percepita come crisi fosse in realtà una fase di assestamento o semplicemente il passaggio…",
-      "img": "uploads/allmusicitalia-57956aedc3-1793726937-6.jpg"
-    },
-    {
-      "id": "ami-alessio-bernabei-asociale-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Alessio Bernabei, ASOCIALE: il bambino che non giocava a calcio e il finale scelto per amore",
-      "tag": "MUSICA",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T23:21:50+01:00",
-      "desc": "Alessio Bernabei pubblica venerdì 6 novembre ASOCIALE, una ballad intima sul bisogno di proteggersi e sulla scoperta che lasciarsi avvicinare, dopo le ferite del passato, può aprire una nuova…",
-      "img": "uploads/allmusicitalia-26afe41321-1793726938-7.jpg"
-    },
-    {
-      "id": "ami-tony-boy-sparisci-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Tony Boy, Sparisci anticipa Cura: il disco esce solo in vinile, ma il singolo arriva in streaming",
-      "tag": "RISTAMPE",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T16:27:32+01:00",
-      "desc": "Tony Boy pubblica Sparisci martedì 3 novembre, subito dopo la mezzanotte, per 22 SRL/Atlantic Records/Warner Music. È il primo singolo ufficiale di Cura, il nuovo album del rapper in uscita il 6…",
-      "img": "uploads/allmusicitalia-9958912e0a-1793649401-1.jpg"
-    },
-    {
-      "id": "ami-olly-tutta-vita-nono-platino-disco-diamante",
-      "source": "allmusicitalia",
-      "title": "Olly, Tutta vita è disco di diamante in due anni: prima di lui solo Lazza e Marracash",
-      "tag": "MUSICA",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T16:08:32+01:00",
-      "desc": "Olly è disco di diamante: Tutta vita, l’album uscito il 25 ottobre 2024 per Epic Records/Sony Music Italy, supera le 500.000 unità nella settimana 44 della FIMI, quella dal 23 al 29 ottobre 2026.",
-      "img": "uploads/allmusicitalia-bda86c02f2-1793649402-2.jpg"
-    },
-    {
-      "id": "ami-certificazioni-fimi-settimana-44-2026-olly-diamante-geolier",
-      "source": "allmusicitalia",
-      "title": "Certificazioni FIMI: Olly diamante dopo Lazza e Marracash, e Geolier al quinto platino",
-      "tag": "CERTIFICAZIONI FIMI",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T15:31:47+01:00",
-      "desc": "Olly è disco di diamante: Tutta vita, l’album uscito il 25 ottobre 2024, supera le 500.000 unità nelle certificazioni FIMI della settimana 44 del 2026, quella dal 23 al 29 ottobre. Questa settimana…",
-      "img": "uploads/allmusicitalia-f092ed0490-1793649403-3.jpg"
-    },
-    {
-      "id": "ami-mille-superclub-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Mille firma con Columbia Records/Sony Music e lancia il singolo Superclub",
-      "tag": "NUOVO SINGOLO",
-      "date": "02 nov",
-      "dateFull": "2 Novembre 2026",
-      "iso": "2026-11-02T13:06:26+01:00",
-      "desc": "Mille firma con Columbia Records/Sony Music Italy e inaugura una nuova fase con Superclub, il singolo in radio e in digitale dal 13 novembre, che anticipa l’album in uscita nel 2027. Il club del…",
-      "img": "uploads/allmusicitalia-ca3fe2fecb-1793649403-4.jpg"
     }
   ]
 }
