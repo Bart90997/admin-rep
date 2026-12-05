@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-04T18:38:06.371Z",
+  "updatedAt": "2026-12-05T18:35:27.500Z",
   "count": 232,
   "news": [
+    {
+      "id": "ami-mad-dog-warner-records-x-factor-2026",
+      "source": "allmusicitalia",
+      "title": "I Mad-Dog firmano con Warner Records dopo X Factor 2026, Alex Fontana va ad Atlantic",
+      "tag": "X FACTOR",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T19:24:46+01:00",
+      "desc": "Arrivati secondi a X Factor 2026, i Mad-Dog firmano con Warner Records. Lo ha annunciato oggi, sabato 5 dicembre, l’etichetta di Warner Music Italy, due giorni dopo la finale vinta da Alex Fontana:…",
+      "img": "uploads/allmusicitalia-2542407499-1796495723-1.jpg"
+    },
+    {
+      "id": "ami-youtube-musica-ai-abbonamenti-voci-clonate",
+      "source": "allmusicitalia",
+      "title": "YouTube toglie la musica fatta solo con l’AI dai pagamenti degli abbonamenti",
+      "tag": "MUSIC BIZ",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T19:23:44+01:00",
+      "desc": "YouTube toglie la musica fatta interamente con l’AI dai pagamenti degli abbonamenti e lancia uno strumento che trova le voci degli artisti clonate con l’intelligenza artificiale. Lo ha annunciato…",
+      "img": "uploads/allmusicitalia-4acb357733-1796495724-2.jpg"
+    },
+    {
+      "id": "ami-biglietti-sanremo-2027",
+      "source": "allmusicitalia",
+      "title": "Biglietti Sanremo 2027, come si comprano: registrazione da metà dicembre, prezzi da annunciare",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T19:20:19+01:00",
+      "desc": "Per i biglietti di Sanremo 2027 bisognerà prima registrarsi: la Rai aprirà da metà dicembre una piattaforma dedicata, e solo chi si iscrive potrà accedere poi alla vendita del Festival, che andrà in…",
+      "img": "uploads/allmusicitalia-416ad5ece7-1796495724-3.jpg"
+    },
+    {
+      "id": "ami-valerio-scanu-buon-natale",
+      "source": "allmusicitalia",
+      "title": "Valerio Scanu, Buon Natale nasce dal lutto per il padre morto il giorno dell’antivigilia",
+      "tag": "MUSICA",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T18:00:48+01:00",
+      "desc": "Valerio Scanu ha pubblicato venerdì 4 dicembre Buon Natale, nuovo singolo scritto, composto e arrangiato da Gabriele Oggiano, prodotto ed edito da Natyloveyou. Il brano è nato mentre il cantante…",
+      "img": "uploads/allmusicitalia-51d766bc90-1796495725-4.jpg"
+    },
+    {
+      "id": "ami-occhi-la-guerra-dei-bottoni",
+      "source": "allmusicitalia",
+      "title": "OCCHI, La guerra dei bottoni è la preghiera di un bambino che chiede l’impossibile",
+      "tag": "MUSICA",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T14:00:32+01:00",
+      "desc": "OCCHI ha pubblicato venerdì 4 dicembre La guerra dei bottoni, il brano con cui ha partecipato a Sanremo Giovani 2026. Il singolo, in radio e in digitale per Nigiri Records/Sony Music Italy, anticipa…",
+      "img": "uploads/allmusicitalia-5c361d5e8c-1796495725-5.jpg"
+    },
+    {
+      "id": "ami-drea-notte-di-proiettili",
+      "source": "allmusicitalia",
+      "title": "DREA pubblica NOTTE DI PROIETTILI, il nuovo singolo dopo 27 e PIERROT",
+      "tag": "NUOVO SINGOLO",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T11:00:14+01:00",
+      "desc": "Da venerdì 4 dicembre è fuori NOTTE DI PROIETTILI, il nuovo singolo di DREA per La Clinica Dischi, con distribuzione Sony Music Entertainment Italy. Dura 2 minuti e 47 secondi e lo firmano Andrea…",
+      "img": "uploads/allmusicitalia-5759804159-1796495726-6.jpg"
+    },
+    {
+      "id": "ami-etta-a-natale-puoi-testo-significato",
+      "source": "allmusicitalia",
+      "title": "Etta, A Natale puoi: meno di un minuto di punk-rock contro l’ipocrisia delle feste",
+      "tag": "MUSICA",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T09:00:42+01:00",
+      "desc": "Da venerdì 4 dicembre è fuori A Natale puoi, il nuovo singolo di Etta prodotto da V_Rus per B Music Records, con distribuzione ADA Music Italy / Warner Music Group. Dura meno di un minuto e riparte…",
+      "img": "uploads/allmusicitalia-444faabd8d-1796495726-7.jpg"
+    },
+    {
+      "id": "ami-inediti-x-factor-amici-spotify-prima-settimana",
+      "source": "allmusicitalia",
+      "title": "Inediti di X Factor e Amici su Spotify: Vivian da solo batte tutti gli otto di Amici 26",
+      "tag": "AMICI",
+      "date": "05 dic",
+      "dateFull": "5 Dicembre 2026",
+      "iso": "2026-12-05T07:00:45+01:00",
+      "desc": "Nella prima settimana su Spotify gli inediti di X Factor 2026 hanno raccolto più del triplo degli stream degli inediti di Amici 26: 1.061.578 contro 344.031. Da solo Vivian di Alex Fontana, che il 3…",
+      "img": "uploads/allmusicitalia-b74ec4e302-1796495727-8.jpg"
+    },
     {
       "id": "ami-sanremo-giovani-affari-tuoi-finalisti",
       "source": "allmusicitalia",
@@ -2465,94 +2553,6 @@
       "iso": "2026-11-06T06:00:54+01:00",
       "desc": "Occhi pubblica venerdì 6 novembre il nuovo singolo PAROLACCE per Nigiri Records/Sony Music Italy. Il brano, disponibile in pre-save, è stato scritto da Occhi, composto insieme a Riccardo Lodi e…",
       "img": "uploads/allmusicitalia-c16188b7c5-1793984809-8.jpg"
-    },
-    {
-      "id": "ami-monksta-records-etichetta-house-of-music",
-      "source": "allmusicitalia",
-      "title": "Monksta Records: l’agenzia di management e booking apre una label con House of Music",
-      "tag": "MUSIC BIZ",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T18:00:31+01:00",
-      "desc": "L’agenzia Monksta, attiva dal 2022 nel management e nel booking, si allarga alla discografia: nasce Monksta Records, etichetta indipendente costruita in collaborazione con House of Music.",
-      "img": "uploads/allmusicitalia-f0bff4dfcb-1793900957-1.jpg"
-    },
-    {
-      "id": "ami-mv-killa-la-citta-che-non-dorme-tracklist",
-      "source": "allmusicitalia",
-      "title": "MV Killa svela la tracklist di LA CITTÀ CHE NON DORME: cinque featuring, da Artie 5ive a Guè",
-      "tag": "MUSICA",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T18:00:06+01:00",
-      "desc": "MV Killa svela la tracklist di LA CITTÀ CHE NON DORME, l’album in uscita venerdì 13 novembre per Warner Records / Warner Music Italy, in cui la città diventa un teatro a cielo aperto dove ognuno…",
-      "img": "uploads/allmusicitalia-44da9271c8-1793900958-2.jpg"
-    },
-    {
-      "id": "ami-spazi-che-suonano-atlante-live-club",
-      "source": "allmusicitalia",
-      "title": "Spazi che Suonano, l’Atlante dei live club alla Camera: solo il 5% delle entrate dal pubblico",
-      "tag": "MUSIC BIZ",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T14:01:11+01:00",
-      "desc": "I live club italiani vivono di musica originale, ma solo il 5% delle loro entrate arriva da finanziamenti e bandi, contro una media europea del 21%. Il dato arriva da Spazi che Suonano, l’Atlante dei…",
-      "img": "uploads/allmusicitalia-c053d4953c-1793900959-3.jpg"
-    },
-    {
-      "id": "ami-la-nina-il-fuoco-che-ti-porti-dentro-colonna-sonora",
-      "source": "allmusicitalia",
-      "title": "LA NIÑA e Alfredo Maddaluno, preorder per la colonna sonora de Il fuoco che ti porti dentro",
-      "tag": "MUSICA",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T14:00:39+01:00",
-      "desc": "Da martedì 3 novembre è disponibile in preorder la colonna sonora originale del film Il fuoco che ti porti dentro, realizzata da LA NIÑA e Alfredo Maddaluno e pubblicata da CAM Sugar/Picomedia.",
-      "img": "uploads/allmusicitalia-9ed5ef2140-1793900959-4.jpg"
-    },
-    {
-      "id": "ami-mace-sangha-significato-album",
-      "source": "allmusicitalia",
-      "title": "MACE annuncia SANGHA, il nuovo album in uscita il 27 novembre dopo la residenza in Toscana",
-      "tag": "NUOVO ALBUM",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T13:11:05+01:00",
-      "desc": "MACE torna con il suo nuovo album SANGHA, disponibile da venerdì 27 novembre 2026 per Atlantic Records Italy / Warner Music Italy. Il disco uscirà su tutte le piattaforme digitali e nei formati…",
-      "img": "uploads/allmusicitalia-5a9d601c4a-1793900960-5.jpg"
-    },
-    {
-      "id": "ami-lucio-corsi-napoleone-buonanotte-analisi-misiano",
-      "source": "allmusicitalia",
-      "title": "Lucio Corsi, Napoleone Buonanotte: l’eroicomico nell’analisi del Prof di latino",
-      "tag": "TESTO&AMP;CONTESTO",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T11:00:24+01:00",
-      "desc": "Lucio Corsi, Napoleone Buonanotte: Testo&ConTesto. Il “menestrello maremmano” anticipa il suo primo tour nei palazzetti con un nuovo singolo, che merita l’analisi del nostro Prof di latino, Davide…",
-      "img": "uploads/allmusicitalia-0c12980349-1793900960-6.jpg"
-    },
-    {
-      "id": "ami-nikita-smascheramandomi",
-      "source": "allmusicitalia",
-      "title": "Nikita porta SmascherAMANDOMI sul palco del Teatro La Creta: il 12 novembre lo show a Milano",
-      "tag": "LIVE & TOUR",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T11:00:20+01:00",
-      "desc": "Nikita presenta in anteprima il suo album d’esordio SmascherAMANDOMI, distribuito da Nike 111 Records e composto da 11 tracce, con uno show in programma il 12 novembre 2026 al Teatro La Creta di…",
-      "img": "uploads/allmusicitalia-7bc7a0e7e3-1793900961-7.jpg"
-    },
-    {
-      "id": "ami-shabel-ballerina-video-anteprima",
-      "source": "allmusicitalia",
-      "title": "Shabel, il video di Ballerina: una ballerina con i guanti da pugile impara a rialzarsi",
-      "tag": "VIDEO",
-      "date": "05 nov",
-      "dateFull": "5 Novembre 2026",
-      "iso": "2026-11-05T09:00:09+01:00",
-      "desc": "Il video di Ballerina di Shabel è online in anteprima su All Music Italia. Lo dirige Luca Angelini e al centro c’è una ballerina con i guanti da pugile. Il singolo è uscito il 30 ottobre per Alta…",
-      "img": "uploads/allmusicitalia-5e06c701e5-1793900961-8.jpg"
     }
   ]
 }
