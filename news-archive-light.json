@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-05T18:35:27.500Z",
+  "updatedAt": "2026-12-06T18:27:51.767Z",
   "count": 232,
   "news": [
+    {
+      "id": "ami-nashley-nel-buio-della-citta",
+      "source": "allmusicitalia",
+      "title": "Nashley, Nel buio della città: la fine di un amore in una metropoli di notte",
+      "tag": "MUSICA",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T18:00:35+01:00",
+      "desc": "Nashley torna dopo Area Sanremo con Nel buio della città, il nuovo singolo uscito venerdì 4 dicembre per rare con distribuzione ADA Music Italy. Il brano racconta la fine di una storia d’amore…",
+      "img": "uploads/allmusicitalia-abdb731284-1796581668-1.jpg"
+    },
+    {
+      "id": "ami-amici-26-pagelle-luca-jurman-nona-puntata",
+      "source": "allmusicitalia",
+      "title": "Amici 26, le pagelle della nona puntata: Jurman contro Samurai Jay e Amadeus sul significato di interpretazione",
+      "tag": "LE PAGELLE DI JURMAN",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T17:44:30+01:00",
+      "desc": "Nelle pagelle della nona puntata di Amici 26, andata in onda domenica 6 dicembre su Canale 5, Luca Jurman non dà nessuna sufficienza: i voti più alti sono il 5½ di Nicolò e dei JED, i più bassi il 4…",
+      "img": "uploads/allmusicitalia-ad68269420-1796581668-2.jpg"
+    },
+    {
+      "id": "ami-er-costa-parole-sante",
+      "source": "allmusicitalia",
+      "title": "Er Costa torna con Parole Sante: tutti i featuring del nuovo album",
+      "tag": "NUOVO ALBUM",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T14:00:47+01:00",
+      "desc": "Er Costa torna con un nuovo album dopo anni di silenzio discografico. Si intitola Parole Sante ed è disponibile da venerdì 4 dicembre per Honiro Label. Il progetto contiene 15 tracce e una lunga…",
+      "img": "uploads/allmusicitalia-fd97620bd3-1796581669-3.jpg"
+    },
+    {
+      "id": "ami-anna-carol-finta-di-niente",
+      "source": "allmusicitalia",
+      "title": "Anna Carol, Finta di niente e le piccole ipocrisie di tutti i giorni",
+      "tag": "MUSICA",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T13:00:21+01:00",
+      "desc": "Anna Carol fa i conti con le piccole ipocrisie di tutti i giorni nel nuovo singolo Finta di niente, uscito venerdì 4 dicembre per INRI Records/Metatron. Il brano parla di quello che sappiamo e…",
+      "img": "uploads/allmusicitalia-e5b60428c1-1796581669-4.jpg"
+    },
+    {
+      "id": "ami-1989-dio-non-ce",
+      "source": "allmusicitalia",
+      "title": "1989. campiona Luigi Tenco nell’EP Dio non c’è, primo di una trilogia",
+      "tag": "MUSICA",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T11:00:05+01:00",
+      "desc": "1989. campiona Luigi Tenco nel nuovo EP Dio non c’è, uscito venerdì 4 dicembre per 1984 IS NOW. Nella terza traccia, Il fumo uccide, il rapper di Cassino usa No, non è vero di Tenco, con un…",
+      "img": "uploads/allmusicitalia-c2003d4686-1796581669-5.jpg"
+    },
+    {
+      "id": "ami-laura-e-gnuquartet-piume",
+      "source": "allmusicitalia",
+      "title": "L’Aura e GNUQUARTET cantano cambiamento e fragilità nel brano “Piume”",
+      "tag": "NUOVO SINGOLO",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T07:10:58+01:00",
+      "desc": "L’Aura torna con nuova musica e sceglie di farlo insieme a GNUQUARTET. Il nuovo singolo della cantautrice bresciana s’intitola Piume ed è disponibile in radio e su tutte le piattaforme digitali…",
+      "img": "uploads/allmusicitalia-2d6822addd-1796581670-6.jpg"
+    },
+    {
+      "id": "ami-loomy-campoverde",
+      "source": "allmusicitalia",
+      "title": "Loomy, esce l’EP Campoverde con Axos e Davide Shorty: il titolo viene dalla sua provincia",
+      "tag": "MUSICA",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T07:00:01+01:00",
+      "desc": "Loomy pubblica oggi, venerdì 4 dicembre, Campoverde, il nuovo EP per Triggger. Sono sei brani, con Axos in milano deserto e Davide Shorty nel brano il nostro cane. Il titolo viene da un luogo reale:…",
+      "img": "uploads/allmusicitalia-abeff8f968-1796581670-7.jpg"
+    },
+    {
+      "id": "ami-amici-26-classifica-diretta-6-dicembre",
+      "source": "allmusicitalia",
+      "title": "Amici 26 oggi in diretta, la classifica: ospiti Sangiovanni e i Pinguini Tattici Nucleari",
+      "tag": "AMICI",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T01:47:27+01:00",
+      "desc": "La nona puntata di Amici 26 è andata in onda oggi, domenica 6 dicembre, dalle 14 su Canale 5, con ospiti Sangiovanni e i Pinguini Tattici Nucleari. Nella classifica complessiva del canto Shari è…",
+      "img": "uploads/allmusicitalia-eb1de9cc50-1796581671-8.jpg"
+    },
     {
       "id": "ami-mad-dog-warner-records-x-factor-2026",
       "source": "allmusicitalia",
@@ -2465,94 +2553,6 @@
       "iso": "2026-11-06T22:57:05+01:00",
       "desc": "Nasce Santeria Liveurope, un programma di dieci serate per gli artisti emergenti europei, realizzato da Santeria a Milano in collaborazione con SIAE, la Società Italiana degli Autori ed Editori. Il…",
       "img": "uploads/allmusicitalia-f9f863ac8a-1794155354-8.jpg"
-    },
-    {
-      "id": "ami-nayt-tour-2026-date-palazzetti",
-      "source": "allmusicitalia",
-      "title": "Nayt, la scaletta del Noi Individui Tour 2026: tutte le canzoni e le ultime date",
-      "tag": "TOUR",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T17:45:53+01:00",
-      "desc": "Nayt ha iniziato il Noi Individui Tour 2026, il suo primo tour nei palasport, con la data zero del 1° novembre al Modigliani Forum di Livorno e il concerto del 3 novembre al Palaflorio di Bari. La…",
-      "img": "uploads/allmusicitalia-f3114896d3-1793984806-1.jpg"
-    },
-    {
-      "id": "ami-classifiche-fimi-settimana-45-2026-album-singoli",
-      "source": "allmusicitalia",
-      "title": "Album e singoli più venduti in Italia: Kid Yugi torna primo, Max Pezzali debutta sul podio",
-      "tag": "CLASSIFICHE DI VENDITA",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T17:20:24+01:00",
-      "desc": "Gli album più venduti in Italia dal 30 ottobre al 5 novembre 2026, nelle classifiche FIMI della settimana 45, tornano a Kid Yugi: Anche gli eroi muoiono Post Mortem, la nuova edizione del 30 ottobre,…",
-      "img": "uploads/allmusicitalia-97400bb4ae-1793984806-2.jpg"
-    },
-    {
-      "id": "ami-rocco-hunt-clementino-intervista-the-album",
-      "source": "allmusicitalia",
-      "title": "Intervista a Rocco Hunt e Clementino: “Nessun trend, nessuna strategia di mercato”",
-      "tag": "INTERVISTE",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T16:30:42+01:00",
-      "desc": "Rocco Hunt e Clementino raccontano The Album, il loro primo album insieme in uscita oggi, venerdì 6 novembre, per Epic Records/Sony Music Italy, nell’intervista di Alvise Salerno per All Music Italia.",
-      "img": "uploads/allmusicitalia-9dca6a04af-1793984807-3.jpg"
-    },
-    {
-      "id": "ami-vasco-brondi-terra-concerti-2027",
-      "source": "allmusicitalia",
-      "title": "Vasco Brondi riporta dal vivo “Terra” dieci anni dopo: due concerti a Milano e Roma",
-      "tag": "TOUR",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T12:00:50+01:00",
-      "desc": "Vasco Brondi torna dal vivo nel 2027 con due concerti speciali per celebrare i dieci anni di Terra, l’ultimo album di inediti pubblicato con il progetto Le Luci della Centrale Elettrica.",
-      "img": "uploads/allmusicitalia-8838e296a4-1793984807-4.jpg"
-    },
-    {
-      "id": "ami-classifica-earone-settimana-45-2026-giorgia-vetta",
-      "source": "allmusicitalia",
-      "title": "Classifica radio EarOne settimana 45 2026: Giorgia al #1, Lucio Corsi debutta al #24",
-      "tag": "RADIO CHARTS",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T10:27:49+01:00",
-      "desc": "Giorgia è la nuova numero uno della classifica radio EarOne della settimana 45 del 2026, dal 30 ottobre al 5 novembre: Parafulmini sale dal #9 al #1 alla quinta settimana di presenza e diventa la…",
-      "img": "uploads/allmusicitalia-d43bd2a8d4-1793984808-5.jpg"
-    },
-    {
-      "id": "ami-pamela-petrarolo-senza-tutto-questo",
-      "source": "allmusicitalia",
-      "title": "Pamela Petrarolo, dopo il no di De Martino, lancia “Senza tutto questo”",
-      "tag": "MUSICA",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T07:02:57+01:00",
-      "desc": "Pamela Petrarolo torna alla musica con il singolo Senza tutto questo, disponibile negli store digitali dal 30 ottobre 2026 per JANAMELA Group. Il brano anticipa un nuovo album, composto da nove…",
-      "img": "uploads/allmusicitalia-b38da73f15-1793984808-6.jpg"
-    },
-    {
-      "id": "ami-cover-del-mese-novembre-gianmaria",
-      "source": "allmusicitalia",
-      "title": "Gianmaria è la Cover del mese di novembre: il ritorno con Senza la tua mano in tasca",
-      "tag": "MUSICA",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T07:00:12+01:00",
-      "desc": "Gianmaria è l’artista della Cover del mese di novembre di All Music Italia. Il numero #03 ha in copertina la frase “due anni dopo, torna a parlarci con un nuovo singolo, senza filtri” ed esce con…",
-      "img": "uploads/allmusicitalia-46c3670ef9-1793984808-7.jpg"
-    },
-    {
-      "id": "ami-occhi-parolacce-significato",
-      "source": "allmusicitalia",
-      "title": "Occhi pubblica PAROLACCE: il nuovo singolo racconta una storia che esiste solo nella fantasia",
-      "tag": "NUOVO SINGOLO",
-      "date": "06 nov",
-      "dateFull": "6 Novembre 2026",
-      "iso": "2026-11-06T06:00:54+01:00",
-      "desc": "Occhi pubblica venerdì 6 novembre il nuovo singolo PAROLACCE per Nigiri Records/Sony Music Italy. Il brano, disponibile in pre-save, è stato scritto da Occhi, composto insieme a Riccardo Lodi e…",
-      "img": "uploads/allmusicitalia-c16188b7c5-1793984809-8.jpg"
     }
   ]
 }
