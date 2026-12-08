@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-07T23:30:54.430Z",
-  "count": 228,
+  "updatedAt": "2026-12-08T21:41:33.099Z",
+  "count": 232,
   "news": [
+    {
+      "id": "ami-tedua-orange-county-california-dieci-anni",
+      "source": "allmusicitalia",
+      "title": "Tedua annuncia una nuova edizione di Orange County California per i dieci anni",
+      "tag": "MUSICA",
+      "date": "08 dic",
+      "dateFull": "8 Dicembre 2026",
+      "iso": "2026-12-08T20:49:58+01:00",
+      "desc": "Tedua ha annunciato su Instagram una nuova edizione di Orange County California per i dieci anni del disco: uscirà per Epic/Sony Music. Nel post la presenta come “OCC EDIZIONE ANNIVERSARIO – 10 ANNI…",
+      "img": "uploads/allmusicitalia-139eb7ed3a-1796766088-1.jpg"
+    },
+    {
+      "id": "ami-sangiorgi-vannacci-meraviglioso-post",
+      "source": "allmusicitalia",
+      "title": "Giuliano Sangiorgi a Vannacci: “Non usare la mia voce” dopo il post con Meraviglioso",
+      "tag": "MUSICA",
+      "date": "08 dic",
+      "dateFull": "8 Dicembre 2026",
+      "iso": "2026-12-08T18:40:23+01:00",
+      "desc": "Giuliano Sangiorgi chiede a Roberto Vannacci di non usare la sua voce. Il leader di Futuro Nazionale ha scelto Meraviglioso, nella versione dei Negramaro, come colonna sonora di un post, e il…",
+      "img": "uploads/allmusicitalia-5861f65b27-1796766089-2.jpg"
+    },
+    {
+      "id": "ami-elisabetta-gregoraci-belve-sanremo-2020",
+      "source": "allmusicitalia",
+      "title": "Elisabetta Gregoraci a Belve, il caso Sanremo 2020 e la risposta della Rai",
+      "tag": "MUSICA IN TV",
+      "date": "08 dic",
+      "dateFull": "8 Dicembre 2026",
+      "iso": "2026-12-08T17:09:59+01:00",
+      "desc": "Elisabetta Gregoraci a Belve torna a parlare di Sanremo 2020. Nell’anteprima della puntata di martedì 8 dicembre su Rai 2, racconta a Francesca Fagnani che le avrebbero proposto di co-condurre il…",
+      "img": "uploads/allmusicitalia-31c26b38aa-1796766089-3.jpg"
+    },
+    {
+      "id": "ami-fabrizio-ferraguzzo-artisti",
+      "source": "allmusicitalia",
+      "title": "Fabrizio Ferraguzzo, gli artisti in odore di Sanremo (e non) che hanno lavorato con lui",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "08 dic",
+      "dateFull": "8 Dicembre 2026",
+      "iso": "2026-12-08T07:00:07+01:00",
+      "desc": "Prima di diventare il consulente musicale di Stefano De Martino per Sanremo 2027, Fabrizio Ferraguzzo ha prodotto e scritto per molti artisti italiani, dai Måneskin a Emma, da Ghali ad Annalisa.",
+      "img": "uploads/allmusicitalia-fa7d95b794-1796766090-4.jpg"
+    },
+    {
+      "id": "ami-etta-tour-2026-2027",
+      "source": "allmusicitalia",
+      "title": "Queste cose sono io – Club Tour 2026/27: tutte le date di Etta",
+      "tag": "TOUR",
+      "date": "08 dic",
+      "dateFull": "8 Dicembre 2026",
+      "iso": "2026-12-08T06:00:29+01:00",
+      "desc": "Etta aggiunge tre nuove date al calendario di Queste cose sono io – Club Tour 2026/27. Dopo gli appuntamenti autunnali, la tournée proseguirà fino al 26 febbraio 2027, con nuovi concerti a Prato,…",
+      "img": "uploads/allmusicitalia-69364c2179-1796766090-5.jpg"
+    },
+    {
+      "id": "ami-casting-x-factor-2027",
+      "source": "allmusicitalia",
+      "title": "Casting X Factor 2027, iscrizioni aperte: come candidarsi sul sito di Sky",
+      "tag": "X FACTOR",
+      "date": "08 dic",
+      "dateFull": "8 Dicembre 2026",
+      "iso": "2026-12-08T02:37:03+01:00",
+      "desc": "Sono aperti i casting di X Factor 2027. Sky ha annunciato le iscrizioni il 4 dicembre. Per candidarti devi entrare nella pagina ufficiale dei casting con uno Sky iD. Puoi creare l’account…",
+      "img": "uploads/allmusicitalia-bd367da412-1796766091-6.jpg"
+    },
+    {
+      "id": "ami-ghali-sanremo-2027-video",
+      "source": "allmusicitalia",
+      "title": "Ghali a Sanremo 2027? Arriva il video che dà la risposta",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "08 dic",
+      "dateFull": "8 Dicembre 2026",
+      "iso": "2026-12-08T00:31:34+01:00",
+      "desc": "Ghali non dice di no a Sanremo 2027: lunedì 7 dicembre ha preso con una risata la domanda diretta sul Festival, fuori dal Teatro alla Scala dove era arrivato per la Prima (qui cosa ha detto sulle…",
+      "img": "uploads/allmusicitalia-dfec8a6ee6-1796766091-7.jpg"
+    },
     {
       "id": "ami-biagio-antonacci-ambrogino-doro",
       "source": "allmusicitalia",
@@ -89,6 +166,17 @@
       "iso": "2026-12-07T00:05:31+01:00",
       "desc": "Tra i nuovi singoli italiani del Radio Date dell’11 dicembre 2026 c’è casa di sangiovanni, tra i brani più attesi dalla redazione. Venerdì escono anche LA CURA di PITTA con SALMO e PIUME di L’AURA…",
       "img": "uploads/allmusicitalia-6bfe3ba1ee-1796686253-8.jpg"
+    },
+    {
+      "id": "ami-maria-de-filippi-x-factor-de-martino-che-tempo-che-fa",
+      "source": "allmusicitalia",
+      "title": "Maria De Filippi: “Il pregiudizio sul talent è passato, anche grazie a X Factor”",
+      "tag": "MUSICA IN TV",
+      "date": "06 dic",
+      "dateFull": "6 Dicembre 2026",
+      "iso": "2026-12-06T22:42:08+01:00",
+      "desc": "Il pregiudizio sui talent è passato, e secondo Maria De Filippi il merito è anche di X Factor. La conduttrice di Amici lo dice nella puntata di domenica 6 dicembre di Che tempo che fa, su Nove, dove…",
+      "img": "uploads/allmusicitalia-56cbd81098-1796766092-8.jpg"
     },
     {
       "id": "ami-nashley-nel-buio-della-citta",
@@ -2465,50 +2553,6 @@
       "iso": "2026-11-09T07:00:25+01:00",
       "desc": "Federica Tremolada potrebbe essere la prossima numero uno di Sony Music Italy, al posto di Andrea Rosi. Secondo le nostre fonti la scelta è ormai orientata su di lei, anche se il passaggio di…",
       "img": "uploads/allmusicitalia-e17316f453-1794255711-8.jpg"
-    },
-    {
-      "id": "ami-pierpaolo-capovilla-tour-2026",
-      "source": "allmusicitalia",
-      "title": "Pierpaolo Capovilla e i Cattivi Maestri, cinque concerti a novembre dal Druso al Mercato Nuovo",
-      "tag": "TOUR",
-      "date": "08 nov",
-      "dateFull": "8 Novembre 2026",
-      "iso": "2026-11-08T16:00:49+01:00",
-      "desc": "Pierpaolo Capovilla e i Cattivi Maestri tornano in concerto con il Tour autunnale 2026. Dopo i live da aprile a settembre, la seconda parte del tour conta cinque date a novembre, dal debutto al Druso…",
-      "img": "uploads/allmusicitalia-961b89dc6f-1794155350-1.jpg"
-    },
-    {
-      "id": "ami-amici-26-in-diretta-quinta-puntata",
-      "source": "allmusicitalia",
-      "title": "Amici 26 in diretta: la quinta puntata dell’8 novembre, Shari e Tìaso primi a pari merito",
-      "tag": "AMICI",
-      "date": "08 nov",
-      "dateFull": "8 Novembre 2026",
-      "iso": "2026-11-08T13:49:22+01:00",
-      "desc": "Amici 26 in diretta: la quinta puntata è andata in onda oggi, domenica 8 novembre, dalle 14 su Canale 5. Qui trovate le esibizioni di canto e di ballo, le sfide e i verdetti. La puntata era…",
-      "img": "uploads/allmusicitalia-d2e9920f31-1794155351-2.jpg"
-    },
-    {
-      "id": "ami-quintorigo-john-de-leo-tour-2027",
-      "source": "allmusicitalia",
-      "title": "Quintorigo e John De Leo di nuovo insieme: nel 2027 tornano i primi tre album dal vivo",
-      "tag": "TOUR",
-      "date": "08 nov",
-      "dateFull": "8 Novembre 2026",
-      "iso": "2026-11-08T10:00:16+01:00",
-      "desc": "I Quintorigo e John De Leo tornano insieme sul palco nel 2027 con Rospo Grigio in Cattività, un tour di sette concerti che riunisce la formazione originale della band. Si parte il 22 gennaio da…",
-      "img": "uploads/allmusicitalia-08d21a5657-1794155351-3.jpg"
-    },
-    {
-      "id": "ami-fares-anche-io-ho-paura",
-      "source": "allmusicitalia",
-      "title": "Fares, Anche Io Ho Paura: il nuovo album sulla paura e il vinile disegnato dal vivo",
-      "tag": "RISTAMPE",
-      "date": "08 nov",
-      "dateFull": "8 Novembre 2026",
-      "iso": "2026-11-08T07:00:26+01:00",
-      "desc": "Fares pubblica venerdì 4 dicembre 2026 il nuovo album Anche Io Ho Paura, in digitale e in vinile per DOREMI. Il cantautore, componente del collettivo BNKR44, costruisce il disco su 14 brani dedicati…",
-      "img": "uploads/allmusicitalia-7581d0410e-1794155352-4.jpg"
     }
   ]
 }
