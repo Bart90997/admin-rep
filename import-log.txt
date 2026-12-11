@@ -1,4 +1,3 @@
-[2026-10-11 16:06:26] IMPORT ok — nuove: 8, totali: 170
 [2026-10-12 19:34:29] IMPORT ok — nuove: 8, totali: 176
 [2026-10-13 17:18:38] IMPORT ok — nuove: 8, totali: 182
 [2026-10-14 14:50:32] IMPORT ok — nuove: 8, totali: 187
@@ -58,3 +57,4 @@
 [2026-12-07 23:30:54] IMPORT ok — nuove: 8, totali: 228
 [2026-12-08 21:41:33] IMPORT ok — nuove: 8, totali: 232
 [2026-12-10 00:31:43] IMPORT ok — nuove: 8, totali: 232
+[2026-12-11 02:59:40] IMPORT ok — nuove: 8, totali: 232
