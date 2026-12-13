@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-12T02:59:49.096Z",
-  "count": 232,
+  "updatedAt": "2026-12-13T01:45:07.232Z",
+  "count": 231,
   "news": [
+    {
+      "id": "ami-lumiero-tour-2027",
+      "source": "allmusicitalia",
+      "title": "Dopo Sanremo, Lumiero parte in tour: nel 2027 sei concerti in teatro da Milano a Bologna",
+      "tag": "TOUR",
+      "date": "13 dic",
+      "dateFull": "13 Dicembre 2026",
+      "iso": "2026-12-13T00:43:38+01:00",
+      "desc": "Lumiero tornerà in concerto con il tour 2027 Un concerto secondo Lumiero: sei date ad aprile, da Milano a Bologna. Le prevendite apriranno lunedì 14 dicembre alle 12:00.",
+      "img": "uploads/allmusicitalia-0da7e6b6a2-1797126303-1.jpg"
+    },
+    {
+      "id": "ami-amici-26-classifica-diretta-13-dicembre",
+      "source": "allmusicitalia",
+      "title": "Amici 26 in diretta, classifica di canto e ballo: Malgioglio giudica e canta, c’è Tananai",
+      "tag": "AMICI",
+      "date": "12 dic",
+      "dateFull": "12 Dicembre 2026",
+      "iso": "2026-12-12T22:26:15+01:00",
+      "desc": "La classifica di Amici 26 si aggiorna domenica 13 dicembre alle 14 su Canale 5, nella decima puntata che vede Cristiano Malgioglio giudicare il canto e Veronica Peparini il ballo. In studio con Maria…",
+      "img": "uploads/allmusicitalia-3f22a81c48-1797126303-2.jpg"
+    },
+    {
+      "id": "ami-gionnyscandal-sanremo-canzone-nonna",
+      "source": "allmusicitalia",
+      "title": "GionnyScandal, Sanremo scarta due volte il brano per la nonna: “Mi arrendo”",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "12 dic",
+      "dateFull": "12 Dicembre 2026",
+      "iso": "2026-12-12T18:08:26+01:00",
+      "desc": "GionnyScandal rinuncia a ripresentare a Sanremo la canzone scritta per sua nonna: dopo il secondo no del Festival il brano esce venerdì 18 dicembre. Il cantautore lo spiega in un video pubblicato su…",
+      "img": "uploads/allmusicitalia-390261320c-1797126304-3.jpg"
+    },
+    {
+      "id": "ami-sanremo-2027-esclusi",
+      "source": "allmusicitalia",
+      "title": "Sanremo 2027, gli esclusi: da Arisa a Nek, ecco chi sarebbe rimasto fuori",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "12 dic",
+      "dateFull": "12 Dicembre 2026",
+      "iso": "2026-12-12T17:49:13+01:00",
+      "desc": "Sanremo 2027, gli esclusi sarebbero molti più di quelli emersi finora: secondo quanto risulta ad All Music Italia, fra le tante proposte rimaste fuori dal cast di Stefano De Martino ci sono anche…",
+      "img": "uploads/allmusicitalia-07aeaec3d2-1797126304-4.jpg"
+    },
+    {
+      "id": "ami-quote-sanremo-2027-favoriti",
+      "source": "allmusicitalia",
+      "title": "Quote Sanremo 2027: Achille Lauro parte davanti, dietro di lui ci sono Settembre e Salmo",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "12 dic",
+      "dateFull": "12 Dicembre 2026",
+      "iso": "2026-12-12T17:24:36+01:00",
+      "desc": "Nelle quote di Sanremo 2027 il favorito è Achille Lauro. Il giorno dopo l’annuncio del cast, Sisal, Snai, Eurobet, BetFlag e Netwin lo mettono davanti agli altri 24 cantanti in gara, con una quota…",
+      "img": "uploads/allmusicitalia-95295cdeba-1797126305-5.jpg"
+    },
+    {
+      "id": "ami-calabria-orchestra-istmo-lingue-di-terra",
+      "source": "allmusicitalia",
+      "title": "La Calabria Orchestra pubblica Istmo – Lingue di terra con la partecipazione di Max Gazzè",
+      "tag": "MUSICA",
+      "date": "12 dic",
+      "dateFull": "12 Dicembre 2026",
+      "iso": "2026-12-12T10:00:47+01:00",
+      "desc": "La Calabria Orchestra, collettivo di diciassette musicisti diretto dal Maestro Checco Pallone, ha pubblicato il 3 dicembre il nuovo album Istmo – Lingue di terra.",
+      "img": "uploads/allmusicitalia-7f2fa3fcda-1797126305-6.jpg"
+    },
+    {
+      "id": "ami-mic-tyson-6-milano",
+      "source": "allmusicitalia",
+      "title": "Mic Tyson 6 riunisce Ensi, Shade e Fred De Palma per il Lavanderie Freestyle Show",
+      "tag": "MUSICA",
+      "date": "12 dic",
+      "dateFull": "12 Dicembre 2026",
+      "iso": "2026-12-12T08:00:17+01:00",
+      "desc": "Domenica 13 dicembre 2026 il Fabrique di Milano ospita l’evento finale della sesta edizione di Mic Tyson, il format dedicato al freestyle ideato da Nitro e DJ MS.",
+      "img": "uploads/allmusicitalia-8cadb73e18-1797126306-7.jpg"
+    },
+    {
+      "id": "ami-pagelle-nuovi-singoli-11-dicembre-2026",
+      "source": "allmusicitalia",
+      "title": "Pagelle nuovi singoli 11 dicembre: Salmo e Pitta atomici, Capossela sbeffeggia la morte",
+      "tag": "PAGELLE NUOVI SINGOLI",
+      "date": "12 dic",
+      "dateFull": "12 Dicembre 2026",
+      "iso": "2026-12-12T06:07:35+01:00",
+      "desc": "New Music Friday: le pagelle di All Music Italia ai nuovi singoli italiani dell’11 dicembre 2026, a cura di Alvise Salerno, conduttore radiofonico e divulgatore musicale sul web che ogni settimana…",
+      "img": "uploads/allmusicitalia-b1188d05e1-1797126306-8.jpg"
+    },
     {
       "id": "ami-certificazioni-fimi-sanremo-2027-cast",
       "source": "allmusicitalia",
@@ -2454,105 +2542,6 @@
       "iso": "2026-11-13T02:55:37+01:00",
       "desc": "New Music Friday: le pagelle di All Music Italia ai nuovi singoli italiani del 13 novembre 2026, a cura di Alvise Salerno, conduttore radiofonico e divulgatore musicale sul web che ogni settimana…",
       "img": "uploads/allmusicitalia-8536c2f834-1794590887-7.jpg"
-    },
-    {
-      "id": "ami-x-factor-2026-pagelle-luca-jurman-alia-teo-bok-quarto-live",
-      "source": "allmusicitalia",
-      "title": "X Factor 2026, pagelle quarto Live: Jurman difende Alìa, applaude Teo Bok, boccia Manu",
-      "tag": "LE PAGELLE DI JURMAN",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T02:06:24+01:00",
-      "desc": "Nelle pagelle del quarto Live Show di X Factor 2026, in onda giovedì 12 novembre su Sky Uno, Luca Jurman difende Alìa, eliminata al primo Tilt dell’edizione, applaude la sicurezza di Teo Bok e boccia…",
-      "img": "uploads/allmusicitalia-41c1b202c1-1794590887-8.jpg"
-    },
-    {
-      "id": "ami-fares-solo-un-gioco-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Fares, Solo un gioco: il singolo che paragona l’amore all’azzardo anticipa Anche Io Ho Paura",
-      "tag": "NUOVO SINGOLO",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T18:50:29+01:00",
-      "desc": "Fares pubblica venerdì 13 novembre Solo un gioco, una canzone che paragona l’amore all’azzardo: è il quarto estratto dall’album Anche Io Ho Paura, in uscita il 4 dicembre per DOREMI.",
-      "img": "uploads/allmusicitalia-8ba00c5aaf-1794505884-1.jpg"
-    },
-    {
-      "id": "ami-will-cosa-mi-fai-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Will, Cosa mi fai nasce da una sera a Milano e da una ragazza che esiste davvero",
-      "tag": "MUSICA",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T18:07:51+01:00",
-      "desc": "Will pubblica venerdì 13 novembre Cosa mi fai, il nuovo singolo in digitale e in radio per ADA Music Italy: dentro c’è una ragazza che esiste davvero e il suo tentativo, goffo per sua stessa…",
-      "img": "uploads/allmusicitalia-af98cbb272-1794505885-2.jpg"
-    },
-    {
-      "id": "ami-mida-la-forma-dell-acqua-album-blu",
-      "source": "allmusicitalia",
-      "title": "Mida, dal fuoco all’acqua: il 27 novembre esce l’album La forma dell’acqua, anticipato da Blu",
-      "tag": "NUOVO ALBUM",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T16:18:06+01:00",
-      "desc": "Dal fuoco all’acqua: Mida annuncia il nuovo album, si intitola La forma dell’acqua ed esce venerdì 27 novembre in licenza esclusiva M.A.S.T./Believe. Ad anticiparlo, venerdì 13 novembre, arriva il…",
-      "img": "uploads/allmusicitalia-ee586b1a32-1794505885-3.jpg"
-    },
-    {
-      "id": "ami-bresh-tutto-a-puttane-video",
-      "source": "allmusicitalia",
-      "title": "Bresh, Tutto a puttane in Marocco: il videoclip è un road trip in moto tra deserto e medina",
-      "tag": "VIDEO",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T16:02:06+01:00",
-      "desc": "Bresh ha pubblicato mercoledì 11 novembre il videoclip ufficiale del nuovo singolo Tutto a puttane, diretto da Simone Mariano. Il brano è contenuto in Mediterraneo – Dopo il mare, la deluxe edition…",
-      "img": "uploads/allmusicitalia-250bdfa8b1-1794505886-4.jpg"
-    },
-    {
-      "id": "ami-anticipazioni-amici-26-puntata-14-novembre",
-      "source": "allmusicitalia",
-      "title": "Anticipazioni Amici 26, puntata del 14 novembre: Paulo e Moric eliminati entrambi",
-      "tag": "AMICI",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T15:56:45+01:00",
-      "desc": "Secondo le anticipazioni della sesta puntata di Amici 26, registrata giovedì 12 novembre e in onda sabato 14 novembre alle 14 su Canale 5, Rudy Zerbi non sceglie fra Paulo e Moric: li elimina…",
-      "img": "uploads/allmusicitalia-d87875eed0-1794505886-5.jpg"
-    },
-    {
-      "id": "ami-enrico-nigiotti-mina-vagante-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Enrico Nigiotti, Mina vagante nasce nel carcere di Bollate e il video lo girano i detenuti",
-      "tag": "VIDEO",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T15:36:24+01:00",
-      "desc": "È nata da una giornata nel carcere di Bollate la nuova canzone di Enrico Nigiotti. Si intitola Mina vagante, esce venerdì 13 novembre per Columbia Records/Sony Music Italy e nel testo racconta la…",
-      "img": "uploads/allmusicitalia-7d480fc946-1794505887-6.jpg"
-    },
-    {
-      "id": "ami-bluvertigo-tour-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Bluvertigo, otto concerti nei club per i 30 anni di “Metallo non metallo”",
-      "tag": "TOUR",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T13:19:48+01:00",
-      "desc": "Bluvertigo di nuovo in tour nel marzo 2027 per i trent’anni di Metallo non metallo. La band riporterà dal vivo il secondo album in otto club, dal 5 marzo all’Urban di Perugia, data zero, al 25 marzo…",
-      "img": "uploads/allmusicitalia-288b397429-1794505887-7.jpg"
-    },
-    {
-      "id": "ami-subsonica-dodici-concerti-a-teatro-nel-2027-da-genova-a-torino",
-      "source": "allmusicitalia",
-      "title": "Subsonica, dodici concerti a teatro nel 2027 da Genova a Torino",
-      "tag": "TOUR",
-      "date": "12 nov",
-      "dateFull": "12 Novembre 2026",
-      "iso": "2026-11-12T10:00:53+01:00",
-      "desc": "I Subsonica tornano nei teatri a marzo 2027 con Subsonica a Teatro. Il tour, prodotto da Live Nation, parte l’8 marzo dal Politeama Genovese di Genova e si chiude il 31 marzo al Teatro Colosseo di…",
-      "img": "uploads/allmusicitalia-39ab150562-1794505888-8.jpg"
     }
   ]
 }
