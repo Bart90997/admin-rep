@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-13T01:45:07.232Z",
-  "count": 231,
+  "updatedAt": "2026-12-14T01:31:21.624Z",
+  "count": 232,
   "news": [
+    {
+      "id": "ami-the-kolors-la-cosa-giusta-testo-significato",
+      "source": "allmusicitalia",
+      "title": "The Kolors, La cosa giusta anticipa Elephant and Castle: il disco esce dopo Sanremo",
+      "tag": "SANREMO",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T01:32:00+01:00",
+      "desc": "The Kolors hanno presentato La cosa giusta in anteprima domenica 13 dicembre da Fabio Fazio a Che tempo che fa. Il nuovo singolo, primo estratto dell’album Elephant and Castle in uscita il 26…",
+      "img": "uploads/allmusicitalia-7e78cab355-1797211877-1.jpg"
+    },
+    {
+      "id": "ami-anna-summer-break-2027-rho-biglietti",
+      "source": "allmusicitalia",
+      "title": "Anna, dopo i palazzetti l’estate 2027 si apre con Summer Break",
+      "tag": "TOUR",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T01:00:10+01:00",
+      "desc": "Anna sarà a Fiera Milano Live, a Rho, venerdì 11 giugno 2027 con Summer Break. L’appuntamento è nel cartellone di From Milano Live e il concerto è previsto alle 21:00.",
+      "img": "uploads/allmusicitalia-1980602db1-1797211878-2.jpg"
+    },
+    {
+      "id": "ami-anna-pepe-recensione-scaletta-tour-palasport-2026-unipol-dome",
+      "source": "allmusicitalia",
+      "title": "Anna Pepe: la prima e unica vera Baddie conquista l’Unipol Dome, la recensione e la scaletta del concerto",
+      "tag": "TOUR",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T00:10:40+01:00",
+      "desc": "Che triplete, raga (come direbbero i giovani!): si è appena concluso il terzo e ultimo concerto che Anna Pepe ha tenuto all’Unipol Dome di Milano e ne siamo usciti un po’ frastornati. Non tanto per…",
+      "img": "uploads/allmusicitalia-9709dcaa17-1797211878-3.jpg"
+    },
+    {
+      "id": "ami-new-music-friday-radio-date-18-12-2026",
+      "source": "allmusicitalia",
+      "title": "Radio Date 18 dicembre 2026: tutti i singoli in uscita nella settimana",
+      "tag": "RADIO DATE",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T00:05:12+01:00",
+      "desc": "Tra i nuovi singoli italiani del Radio Date del 18 dicembre 2026 ci sono CANZONE TRISTE di LUCE, Me vuliv ben? di estro e QUARANTA STRATI di LeUltimeParoleFamose. JUNOX esce con A largo nel mare…",
+      "img": "uploads/allmusicitalia-234f691d00-1797211879-4.jpg"
+    },
+    {
+      "id": "ami-morto-deen-castronovo-vasco-rossi",
+      "source": "allmusicitalia",
+      "title": "Morto Deen Castronovo, la telefonata di Guido Elmi che lo portò nella band di Vasco Rossi",
+      "tag": "MUSICA",
+      "date": "13 dic",
+      "dateFull": "13 Dicembre 2026",
+      "iso": "2026-12-13T23:03:17+01:00",
+      "desc": "È morto a 62 anni Deen Castronovo, il batterista che nel 1996 e nel 1997 ha accompagnato in tour Vasco Rossi. Il musicista americano è morto in ospedale sabato 12 dicembre dopo un malore allo…",
+      "img": "uploads/allmusicitalia-c019b75067-1797211879-5.jpg"
+    },
+    {
+      "id": "ami-marco-mengoni-capodanno-napoli-2027",
+      "source": "allmusicitalia",
+      "title": "Marco Mengoni e Angelina Mango a Capodanno a Napoli: concerto gratis in piazza del Plebiscito",
+      "tag": "LIVE & TOUR",
+      "date": "13 dic",
+      "dateFull": "13 Dicembre 2026",
+      "iso": "2026-12-13T20:21:57+01:00",
+      "desc": "Marco Mengoni canterà a Napoli nella notte di Capodanno 2027. Il 31 dicembre sarà in piazza del Plebiscito per il concerto gratuito, in programma dalle 21 alle 2.",
+      "img": "uploads/allmusicitalia-d7fb4ca91e-1797211880-6.jpg"
+    },
+    {
+      "id": "ami-marco-mengoni-felice-si-ma-tutto-sbagliato-recensione-album",
+      "source": "allmusicitalia",
+      "title": "Marco Mengoni, “felice sì, ma tutto sbagliato”: anatomia di una ricostruzione",
+      "tag": "RECENSIONI ALBUM",
+      "date": "13 dic",
+      "dateFull": "13 Dicembre 2026",
+      "iso": "2026-12-13T19:02:52+01:00",
+      "desc": "La recensione del nuovo album di Marco Mengoni, felice sì, ma tutto sbagliato, a cura di Lorenza Ferraro.",
+      "img": "uploads/allmusicitalia-08ebdd4403-1797211880-7.jpg"
+    },
+    {
+      "id": "ami-amici-26-pagelle-luca-jurman-decima-puntata",
+      "source": "allmusicitalia",
+      "title": "Pagelle Amici 26, decima puntata: per Jurman le nuove sfide sono un Hunger Games ridicolo",
+      "tag": "LE PAGELLE DI JURMAN",
+      "date": "13 dic",
+      "dateFull": "13 Dicembre 2026",
+      "iso": "2026-12-13T18:40:48+01:00",
+      "desc": "Nelle pagelle della decima puntata di Amici 26, andata in onda domenica 13 dicembre su Canale 5, Luca Jurman non dà nessuna sufficienza: il voto più alto, un 5+, va a Nicolò e alla sfidante Ilaria, i…",
+      "img": "uploads/allmusicitalia-d9c85f5e1b-1797211881-8.jpg"
+    },
     {
       "id": "ami-lumiero-tour-2027",
       "source": "allmusicitalia",
@@ -2465,83 +2553,6 @@
       "iso": "2026-11-14T11:00:10+01:00",
       "desc": "I Tauro Boys aggiungono un secondo concerto a Roma per Tauro Boys Rebirth. Dopo il tutto esaurito in 12 ore del 12 marzo 2027, il trio tornerà al Palazzo San Lorenzo anche il 13 marzo. Prima delle…",
       "img": "uploads/allmusicitalia-6ef652d1e8-1794673189-8.jpg"
-    },
-    {
-      "id": "ami-classifiche-fimi-settimana-46-2026-album-singoli",
-      "source": "allmusicitalia",
-      "title": "Album più venduti in Italia: Tony Boy primo con Cura solo in vinile, Kid Yugi tiene i singoli",
-      "tag": "CLASSIFICHE DI VENDITA",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T17:47:15+01:00",
-      "desc": "Gli album più venduti in Italia dal 6 al 12 novembre 2026, nelle classifiche FIMI della settimana 46, hanno un nuovo numero uno: Tony Boy debutta alla #1 con Cura, uscito solo in vinile, e guida…",
-      "img": "uploads/allmusicitalia-703dd26b4d-1794590884-1.jpg"
-    },
-    {
-      "id": "ami-soap-sensible-intervista-nuovo-album",
-      "source": "allmusicitalia",
-      "title": "Soap presenta il nuovo album “Sensible”: «Non ci sono scorciatoie, solo strade»",
-      "tag": "INTERVISTE",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T12:00:58+01:00",
-      "desc": "La sensibilità può essere un peso, ma anche una fortuna. È da questa consapevolezza che prende forma Sensible, il nuovo album di Soap: un lavoro intimo e introspettivo, nel quale l’artista mette al…",
-      "img": "uploads/allmusicitalia-d3d554912c-1794590884-2.jpg"
-    },
-    {
-      "id": "ami-nek-laura-non-ce-30th-live",
-      "source": "allmusicitalia",
-      "title": "Nek celebra i 30 anni di Laura non c’è con tre concerti in Europa",
-      "tag": "TOUR",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T11:30:10+01:00",
-      "desc": "Nel 2027 Laura non c’è compie trent’anni e Nek celebra l’anniversario con il tour Laura non c’è 30th – Live. Il cantante ha annunciato tre concerti nei club tra Germania, Spagna e Italia, in…",
-      "img": "uploads/allmusicitalia-528a63bc7b-1794590885-3.jpg"
-    },
-    {
-      "id": "ami-classifica-earone-settimana-46-2026-gaia-vetta",
-      "source": "allmusicitalia",
-      "title": "Classifica radio EarOne settimana 46 2026: GAIA al #1, Pinguini Tattici Nucleari subito al #6",
-      "tag": "RADIO CHARTS",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T06:57:15+01:00",
-      "desc": "GAIA è la nuova numero uno della classifica radio EarOne della settimana 46 del 2026, dal 6 al 12 novembre: Senz’allegria sale dal #7 al #1 alla quarta settimana di presenza e diventa la canzone più…",
-      "img": "uploads/allmusicitalia-28ffe0ef47-1794590885-4.jpg"
-    },
-    {
-      "id": "ami-drast-s-martino-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Drast, s.martino: un amore a distanza che sogna più del posto fisso",
-      "tag": "MUSICA",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T03:34:40+01:00",
-      "desc": "Drast apre una nuova fase da solista con s.martino, il singolo uscito mercoledì 11 novembre, il giorno di San Martino, per Bomba Dischi/Atlantic Records Italy/Warner Music Italy. Il testo di…",
-      "img": "uploads/allmusicitalia-7edc3c52e0-1794590886-5.jpg"
-    },
-    {
-      "id": "ami-chiara-galiazzo-alexander-platz-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Chiara Galiazzo, Alexander Platz: l’inverno di Berlino Est fra archi ed elettronica",
-      "tag": "MUSICA",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T03:10:52+01:00",
-      "desc": "Chiara Galiazzo rilegge Alexander Platz, il brano di Franco Battiato che Milva ha inciso nel 1982: la nuova versione è uscita venerdì 13 novembre per Altafonte Italia, una settimana prima del debutto…",
-      "img": "uploads/allmusicitalia-53c2500845-1794590886-6.jpg"
-    },
-    {
-      "id": "ami-pagelle-nuovi-singoli-13-novembre-2026",
-      "source": "allmusicitalia",
-      "title": "Pagelle nuovi singoli 13 novembre: Sayf Golden Song, Gabbani promosso, Baglioni bocciato",
-      "tag": "PAGELLE NUOVI SINGOLI",
-      "date": "13 nov",
-      "dateFull": "13 Novembre 2026",
-      "iso": "2026-11-13T02:55:37+01:00",
-      "desc": "New Music Friday: le pagelle di All Music Italia ai nuovi singoli italiani del 13 novembre 2026, a cura di Alvise Salerno, conduttore radiofonico e divulgatore musicale sul web che ogni settimana…",
-      "img": "uploads/allmusicitalia-8536c2f834-1794590887-7.jpg"
     }
   ]
 }
