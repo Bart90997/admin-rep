@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-14T01:31:21.624Z",
-  "count": 232,
+  "updatedAt": "2026-12-15T07:16:07.306Z",
+  "count": 229,
   "news": [
+    {
+      "id": "ami-le-distanze-intervista",
+      "source": "allmusicitalia",
+      "title": "Le Distanze, intervista: Sanremo è “uno dei nostri obiettivi”",
+      "tag": "INTERVISTE",
+      "date": "15 dic",
+      "dateFull": "15 Dicembre 2026",
+      "iso": "2026-12-15T07:00:32+01:00",
+      "desc": "Le Distanze vogliono pubblicare nuova musica nel 2027, molto probabilmente all’inizio dell’anno. Lo raccontano in questa intervista ad All Music Italia, realizzata da Alvise Salerno all’indomani…",
+      "img": "uploads/allmusicitalia-c1072f22a9-1797318963-1.jpg"
+    },
+    {
+      "id": "ami-lumiero-e-sanremo-storia-di-un-amore-nato-prima-del-debutto-allariston",
+      "source": "allmusicitalia",
+      "title": "Lumiero e Sanremo, storia di un amore nato prima del debutto all’Ariston",
+      "tag": "FOCUS",
+      "date": "15 dic",
+      "dateFull": "15 Dicembre 2026",
+      "iso": "2026-12-15T06:00:31+01:00",
+      "desc": "Lumiero sarà tra i protagonisti del Festival di Sanremo 2027, dove debutterà in gara con Ridere, brano scritto insieme a Calcutta e prodotto da Marquis, in uscita per Marengo Dischi in licenza…",
+      "img": "uploads/allmusicitalia-8bbb829b07-1797318963-2.jpg"
+    },
+    {
+      "id": "ami-angie-sogni-di-vetro-deluxe",
+      "source": "allmusicitalia",
+      "title": "Angie non lascia ancora Sogni di Vetro: venerdì 18 dicembre la deluxe con quattro brani in più",
+      "tag": "MUSICA",
+      "date": "15 dic",
+      "dateFull": "15 Dicembre 2026",
+      "iso": "2026-12-15T01:35:18+01:00",
+      "desc": "Angie pubblica venerdì 18 dicembre a mezzanotte Sogni di Vetro (trasparente), la versione deluxe del suo primo album, per EMI Records Italy/Universal Music Italia. Agli otto brani usciti a maggio se…",
+      "img": "uploads/allmusicitalia-3fc1dc8c8a-1797318964-3.jpg"
+    },
+    {
+      "id": "ami-this-is-me-2026-seconda-puntata-scaletta",
+      "source": "allmusicitalia",
+      "title": "This is me 14 dicembre, seconda puntata: scaletta e ospiti",
+      "tag": "MUSICA IN TV",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T23:21:37+01:00",
+      "desc": "La seconda e ultima puntata di This is me 2026 è andata in onda lunedì 14 dicembre su Canale 5: nello studio di Silvia Toffanin sono entrati, fra gli altri, Elisa, Andrea Bocelli, Emma, Tommaso…",
+      "img": "uploads/allmusicitalia-a8f06f2629-1797318964-4.jpg"
+    },
+    {
+      "id": "ami-amici-26-nuova-regola-celentano",
+      "source": "allmusicitalia",
+      "title": "Amici 26, nuova regola di Celentano: l’ultimo in classifica si salva una volta sola",
+      "tag": "AMICI",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T20:59:05+01:00",
+      "desc": "Alessandra Celentano porta ad Amici 26 una nuova regola sulle eliminazioni: l’ultimo in classifica potrà essere salvato dal proprio responsabile artistico una volta sola, nel canto come nel ballo. La…",
+      "img": "uploads/allmusicitalia-07c43e2133-1797318965-5.jpg"
+    },
+    {
+      "id": "ami-bianca-atzei-risposta-fan",
+      "source": "allmusicitalia",
+      "title": "Bianca Atzei ai fan preoccupati: “Non posso fingere di stare bene”",
+      "tag": "MUSICA LEGGERISSIMA",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T19:27:44+01:00",
+      "desc": "Bianca Atzei sta attraversando un momento difficile e lo racconta nelle sue storie su Instagram, rispondendo ai fan che le scrivono preoccupati.",
+      "img": "uploads/allmusicitalia-32c528277c-1797318965-6.jpg"
+    },
+    {
+      "id": "ami-salmo-lebonski-park-2027",
+      "source": "allmusicitalia",
+      "title": "Prima Sanremo, poi il parco: Salmo riaprirà il Lebonski Park a Milano nel 2027",
+      "tag": "TOUR",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T18:54:00+01:00",
+      "desc": "Salmo riporterà il Lebonski Park alle porte di Milano sabato 29 maggio 2027. L’appuntamento sarà a Fiera Milano, a Rho, nell’ambito di From Milano Live, e i biglietti saranno in vendita dalle 15 di…",
+      "img": "uploads/allmusicitalia-40fa3a9598-1797318966-7.jpg"
+    },
+    {
+      "id": "ami-coez-circo-massimo-2027",
+      "source": "allmusicitalia",
+      "title": "Coez al Circo Massimo nel 2027: una festa per i dieci anni di Faccio un casino",
+      "tag": "TOUR",
+      "date": "14 dic",
+      "dateFull": "14 Dicembre 2026",
+      "iso": "2026-12-14T18:53:48+01:00",
+      "desc": "Per i dieci anni di Faccio un casino, Coez suonerà per la prima volta al Circo Massimo di Roma: l’appuntamento è sabato 10 luglio 2027. I biglietti saranno in vendita dalle 12 di martedì 15 dicembre.",
+      "img": "uploads/allmusicitalia-b9a096cc98-1797318966-8.jpg"
+    },
     {
       "id": "ami-the-kolors-la-cosa-giusta-testo-significato",
       "source": "allmusicitalia",
@@ -2432,127 +2520,6 @@
       "iso": "2026-11-15T10:00:38+01:00",
       "desc": "Nadia von Jacobi ha pubblicato venerdì 13 novembre il nuovo singolo Twin Doubt per Ghandi Dischi, distribuito da ADA Music Italy. Il brano arriva dopo l’esordio solista dell’artista con Soleo,…",
       "img": "uploads/allmusicitalia-e3fabb2434-1794761135-5.jpg"
-    },
-    {
-      "id": "ami-amici-26-pagelle-luca-jurman-sesta-puntata-aura-jed",
-      "source": "allmusicitalia",
-      "title": "Amici 26, pagelle sesta puntata: Jurman non promuove nessun inedito, Aura e Shari 5½, JED 4",
-      "tag": "LE PAGELLE DI JURMAN",
-      "date": "15 nov",
-      "dateFull": "15 Novembre 2026",
-      "iso": "2026-11-15T06:52:00+01:00",
-      "desc": "Nelle pagelle della sesta puntata di Amici 26, andata in onda sabato 14 novembre su Canale 5, Luca Jurman vota gli otto inediti della gara di canto e se la prende con la postproduzione, con le…",
-      "img": "uploads/allmusicitalia-e5a40bce5a-1794761136-6.jpg"
-    },
-    {
-      "id": "ami-storia-di-area-sanremo",
-      "source": "allmusicitalia",
-      "title": "Storia di Area Sanremo: il contest più contestato d’Italia",
-      "tag": "MA QUALE MUSICA LEGGERA?",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T19:47:45+01:00",
-      "desc": "Ottobre 1999, Casinò di Sanremo: è da qui che parte la storia di Area Sanremo. L’Accademia della Canzone ha scelto dodici finalisti fra oltre mille candidati, e la giuria Rai deve decidere quali tre…",
-      "img": "uploads/allmusicitalia-4282150e22-1794761137-7.jpg"
-    },
-    {
-      "id": "ami-chiara-galiazzo-tour-2026-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Chiara Galiazzo, parte da Coriano il tour Nuova Luce: sette concerti fino al 2027",
-      "tag": "TOUR",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T18:30:05+01:00",
-      "desc": "Chiara Galiazzo si prepara a tornare dal vivo con Nuova Luce, il tour teatrale che debutterà il 20 novembre 2026 al Teatro CorTe di Coriano. Sette concerti in programma fino a febbraio 2027, con…",
-      "img": "uploads/allmusicitalia-5f737ac381-1794761137-8.jpg"
-    },
-    {
-      "id": "ami-andrea-heros-vedrai-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Andrea Heros, Vedrai: l’inedito di Amici 26 tra supermercati e voglia di vivere",
-      "tag": "AMICI",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T16:23:19+01:00",
-      "desc": "Andrea Heros ha cantato il suo nuovo inedito Vedrai nella sesta puntata di Amici 26, andata in onda sabato 14 novembre su Canale 5. Il brano uscirà il 27 novembre, e nel testo ascoltato in tv la…",
-      "img": "uploads/allmusicitalia-190aea7594-1794673185-1.jpg"
-    },
-    {
-      "id": "ami-jed-indagine-testo-significato",
-      "source": "allmusicitalia",
-      "title": "JED, Indagine: il testo dell’inedito di Amici 26 in uscita il 27 novembre",
-      "tag": "AMICI",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T16:09:48+01:00",
-      "desc": "I JED, il duo livornese formato da Dodo e Jeanvier, hanno cantato ad Amici 26, nella sesta puntata andata in onda sabato 14 novembre alle 14.20 su Canale 5, il nuovo inedito Indagine, in uscita il 27…",
-      "img": "uploads/allmusicitalia-950c9ec751-1794673186-2.jpg"
-    },
-    {
-      "id": "ami-shari-crimine-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Shari, Crimine: il testo ascoltato ad Amici 26 e il significato dell’inedito",
-      "tag": "AMICI",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T16:01:40+01:00",
-      "desc": "Shari ha cantato ad Amici 26 il suo inedito Crimine, in uscita il 27 novembre, nella sesta puntata andata in onda sabato 14 novembre alle 14.20 su Canale 5. Nel testo Shari si rivolge a qualcuno che…",
-      "img": "uploads/allmusicitalia-2ac568f6fb-1794673186-3.jpg"
-    },
-    {
-      "id": "ami-kashmere-stratopazza-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Kashmere canta Stratopazza ad Amici 26: standing ovation e la canzone dedicata alle chitarre",
-      "tag": "AMICI",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T15:54:47+01:00",
-      "desc": "Kashmere ha cantato ad Amici 26 il nuovo inedito Stratopazza nella sesta puntata, sabato 14 novembre. Ermal Meta, giudice esterno del canto, ha detto di averne due, di Stratopazze, cioè le chitarre a…",
-      "img": "uploads/allmusicitalia-b38dd38ff3-1794673187-4.jpg"
-    },
-    {
-      "id": "ami-saitta-classe-99-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Saitta, Classe 99: il testo dell’inedito di Amici 26 in uscita il 27 novembre",
-      "tag": "AMICI",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T15:49:58+01:00",
-      "desc": "Saitta ha cantato ad Amici 26 il suo nuovo inedito Classe 99, nella sesta puntata andata in onda sabato 14 novembre alle 14.20 su Canale 5. Il brano uscirà il 27 novembre. Nel testo Saitta porta “un…",
-      "img": "uploads/allmusicitalia-d67e8b1f76-1794673187-5.jpg"
-    },
-    {
-      "id": "ami-giovami-pensieri-nuovo-singolo",
-      "source": "allmusicitalia",
-      "title": "pensIERI, GIOVAMI racconta il paradosso di un amore che non si dimentica",
-      "tag": "MUSICA",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T14:00:16+01:00",
-      "desc": "GIOVAMI pubblica il 13 novembre pensIERI per Ghandi Dischi, distribuito da ADA Music Italy. Il brano, scritto da GIOVAMI, arriva dopo crESCere, KOcco e lampONE.",
-      "img": "uploads/allmusicitalia-ab91b3fad6-1794673187-6.jpg"
-    },
-    {
-      "id": "ami-dea-culpa-ciao-sono-vale-la-voce-che-sa-di-te",
-      "source": "allmusicitalia",
-      "title": "Dea Culpa e Ciao sono Vale pubblicano LA VOCE CHE SA DI TE con Nap",
-      "tag": "MUSICA",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T11:00:29+01:00",
-      "desc": "Dea Culpa e Ciao sono Vale pubblicano il 13 novembre il nuovo singolo LA VOCE CHE SA DI TE, distribuito da Artist First e realizzato in collaborazione con Nap. Il brano arriva dopo le precedenti…",
-      "img": "uploads/allmusicitalia-b94191725c-1794673188-7.jpg"
-    },
-    {
-      "id": "ami-tauro-boys-concerti-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Tauro Boys, la reunion raddoppia a Roma dopo il sold out in 12 ore",
-      "tag": "TOUR",
-      "date": "14 nov",
-      "dateFull": "14 Novembre 2026",
-      "iso": "2026-11-14T11:00:10+01:00",
-      "desc": "I Tauro Boys aggiungono un secondo concerto a Roma per Tauro Boys Rebirth. Dopo il tutto esaurito in 12 ore del 12 marzo 2027, il trio tornerà al Palazzo San Lorenzo anche il 13 marzo. Prima delle…",
-      "img": "uploads/allmusicitalia-6ef652d1e8-1794673189-8.jpg"
     }
   ]
 }
