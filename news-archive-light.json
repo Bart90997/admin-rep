@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-16T04:38:24.120Z",
+  "updatedAt": "2026-12-16T19:45:27.484Z",
   "count": 232,
   "news": [
+    {
+      "id": "ami-amici-26-zerbi-spotify-saitta",
+      "source": "allmusicitalia",
+      "title": "Amici 26, Zerbi accusa i cantanti di ipocrisia: sono lì anche per fare numeri su Spotify",
+      "tag": "AMICI",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T17:36:24+01:00",
+      "desc": "Per Rudy Zerbi è ipocrita dire di essere ad Amici 26 solo per studiare. I cantanti, ricorda ai ragazzi nel daytime di mercoledì 16 dicembre su Canale 5, sono lì anche per fare numeri su Spotify.",
+      "img": "uploads/allmusicitalia-78d57c38fb-1797450322-1.jpg"
+    },
+    {
+      "id": "ami-ornella-vanoni-targa-indiehub-studio",
+      "source": "allmusicitalia",
+      "title": "Ornella Vanoni, una targa nello studio delle sue ultime registrazioni",
+      "tag": "MUSICA",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T17:27:25+01:00",
+      "desc": "Ornella Vanoni, una targa in ricordo della cantante nello studio in cui ha inciso le sue ultime canzoni. A consegnarla oggi, mercoledì 16 dicembre, al team di Indiehub Studio è stato Dino Stewart di…",
+      "img": "uploads/allmusicitalia-ff6a8890d9-1797450323-2.jpg"
+    },
+    {
+      "id": "ami-capodanno-milano-2027-piazza-duomo",
+      "source": "allmusicitalia",
+      "title": "Capodanno 2027 a Milano, chi canta in Piazza Duomo e come prenotare il concerto gratuito",
+      "tag": "LIVE & TOUR",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T16:11:38+01:00",
+      "desc": "Dopo sette anni il concerto di Capodanno torna in Piazza Duomo a Milano. A cantare la sera del 31 dicembre 2026 saranno Fresh Mula, Paola & Chiara, Rkomi e Rose Villain. A fare il conto alla rovescia…",
+      "img": "uploads/allmusicitalia-c697d310e7-1797450324-3.jpg"
+    },
+    {
+      "id": "ami-auroro-borealo-musical-film-live-2027-date",
+      "source": "allmusicitalia",
+      "title": "Auroro Borealo porta il suo musical in tre città con il film dal vivo",
+      "tag": "TOUR",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T16:00:35+01:00",
+      "desc": "Auroro Borealo porta in tre città Auroro: il musical – Il film live!, la versione per il cinema dello spettacolo nato al MI AMI nel 2024. Si comincia il 22 febbraio 2027 a Bologna, poi tocca a Roma e…",
+      "img": "uploads/allmusicitalia-9baa97b8e2-1797450324-4.jpg"
+    },
+    {
+      "id": "ami-ghali-arena-verona-2027-biglietti-scaletta",
+      "source": "allmusicitalia",
+      "title": "Ghali torna dal vivo all’Arena di Verona per i dieci anni di “Album”",
+      "tag": "TOUR",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T15:48:49+01:00",
+      "desc": "Ghali torna dal vivo il 20 maggio 2027 alle 21 con Ghali in Arena, il suo primo concerto all’Arena di Verona. I biglietti saranno in vendita da giovedì 17 dicembre alle 14.",
+      "img": "uploads/allmusicitalia-98c74a2fed-1797450325-5.jpg"
+    },
+    {
+      "id": "ami-pinguini-tattici-nucleari-regole",
+      "source": "allmusicitalia",
+      "title": "Pinguini Tattici Nucleari, arriva in streaming “Regole”, la canzone nascosta in “Replay”",
+      "tag": "NUOVO SINGOLO",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T15:48:49+01:00",
+      "desc": "Chi ha ascoltato Replay dei Pinguini Tattici Nucleari in streaming il giorno dell’uscita si è perso una canzone. Si intitola Regole e arriva sulle piattaforme digitali il 18 dicembre 2026, due…",
+      "img": "uploads/allmusicitalia-e2c69989f4-1797450325-6.jpg"
+    },
+    {
+      "id": "ami-alfa-arena-di-verona-2027-parte-1-parte-2",
+      "source": "allmusicitalia",
+      "title": "Alfa torna all’Arena di Verona con due concerti diversi. Cambieranno palco e scaletta",
+      "tag": "TOUR",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T14:50:04+01:00",
+      "desc": "Alfa tornerà all’Arena di Verona il 20 e il 21 settembre 2027 con due concerti diversi. Da una sera all’altra cambieranno la scaletta, gli arrangiamenti e perfino il palco.",
+      "img": "uploads/allmusicitalia-d688e2428e-1797450326-7.jpg"
+    },
+    {
+      "id": "ami-lovesick-side-by-side-tour-2027-date-biglietti",
+      "source": "allmusicitalia",
+      "title": "Lovesick, sei date italiane per il Side By Side Tour da febbraio",
+      "tag": "TOUR",
+      "date": "16 dic",
+      "dateFull": "16 Dicembre 2026",
+      "iso": "2026-12-16T10:00:54+01:00",
+      "desc": "Il Side By Side Tour 2027 dei Lovesick fa tappa in Italia dal 6 febbraio, quando la band suona al Paradice Dome, al Passo del Tonale. Le sei date italiane annunciate arrivano fino al 3 aprile, allo…",
+      "img": "uploads/allmusicitalia-ea51f3edcc-1797450326-8.jpg"
+    },
     {
       "id": "ami-ultimo-teaser-documentario-rai-uno-fan-depressione-suicida",
       "source": "allmusicitalia",
@@ -2465,94 +2553,6 @@
       "iso": "2026-11-17T15:49:21+01:00",
       "desc": "Vegas Jones chiude la trilogia di Chic Nisello con New Nisello, il progetto uscito venerdì 13 novembre per Universal Music Italia. In digitale è un EP di cinque brani, mentre i formati fisici…",
       "img": "uploads/allmusicitalia-2bbe9601ca-1794941687-8.jpg"
-    },
-    {
-      "id": "ami-nahaze-cold-case-joe-joe-blackmill",
-      "source": "allmusicitalia",
-      "title": "NAHAZE torna con il nuovo singolo COLD CASE con Joe Joe e Blackmill",
-      "tag": "NUOVO SINGOLO",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T20:00:40+01:00",
-      "desc": "Nahaze torna con COLD CASE, disponibile da venerdì 13 novembre su tutte le piattaforme digitali. Il brano, realizzato in collaborazione con Joe Joe e Blackmill, arriva dopo i singoli LIKE THAT e…",
-      "img": "uploads/allmusicitalia-ecf5203826-1794859089-1.jpg"
-    },
-    {
-      "id": "ami-de-martino-milano-music-week-sanremo-2027",
-      "source": "allmusicitalia",
-      "title": "Sanremo 2027, Stefano De Martino alla Milano Music Week: “Ci saranno nomi meno conosciuti, ma avranno un grande brano”",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T19:29:55+01:00",
-      "desc": "Stefano De Martino ha già detto no ad alcuni artisti per Sanremo 2027, Arisa compresa, e assicura che in gara ci saranno anche nomi meno conosciuti. Lo ha spiegato lunedì 16 novembre nell’incontro…",
-      "img": "uploads/allmusicitalia-2441485b62-1794859090-2.jpg"
-    },
-    {
-      "id": "ami-eleonora-rubini-lascia-warner-records-italy",
-      "source": "allmusicitalia",
-      "title": "Eleonora Rubini lascia Warner Records Italy: “Ho deciso di concludere la mia avventura”",
-      "tag": "MUSIC BIZ",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T16:53:12+01:00",
-      "desc": "Eleonora Rubini lascia la guida di Warner Records Italy. L’ha annunciato lei stessa lunedì 16 novembre con un post su Instagram: “Ho deciso di concludere la mia avventura alla guida di Warner Records…",
-      "img": "uploads/allmusicitalia-ad02b00493-1794859090-3.jpg"
-    },
-    {
-      "id": "ami-posniak-un-totale-disastro-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Posniak, Un totale disastro: il nuovo singolo dopo Amici 26 esce il 20 novembre",
-      "tag": "AMICI",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T16:00:00+01:00",
-      "desc": "Posniak pubblicherà venerdì 20 novembre, per ADA/WEA/Warner Music Italy, il nuovo singolo Un totale disastro. Il testo arriverà con l’uscita, a poco più di un mese dall’addio ad Amici 26, e il…",
-      "img": "uploads/allmusicitalia-87f289b779-1794859091-4.jpg"
-    },
-    {
-      "id": "ami-certificazioni-fimi-settimana-46-2026-tony-boy-kid-yugi",
-      "source": "allmusicitalia",
-      "title": "Certificazioni FIMI: Tony Boy disco d’oro con Cura solo in vinile, tre ori per Kid Yugi",
-      "tag": "CERTIFICAZIONI FIMI",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T15:32:28+01:00",
-      "desc": "Tony Boy è disco d’oro con Cura, l’album uscito il 6 novembre solo in vinile: nelle certificazioni FIMI della settimana 46 del 2026, quella dal 6 al 12 novembre, il rapper padovano supera le 25.000…",
-      "img": "uploads/allmusicitalia-c4e44ce655-1794859091-5.jpg"
-    },
-    {
-      "id": "ami-mr-rain-come-gli-astronauti-testo-significato",
-      "source": "allmusicitalia",
-      "title": "MR.RAIN, COME GLI ASTRONAUTI: il nuovo singolo sulla solitudine di chi si sente fuori posto",
-      "tag": "NUOVO SINGOLO",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T14:46:48+01:00",
-      "desc": "MR.RAIN torna con il nuovo singolo COME GLI ASTRONAUTI, in uscita venerdì 20 novembre per Warner Records/Warner Music Italy, dopo LUNEDÌ NERO lanciato lo scorso maggio. Il brano è dedicato alla…",
-      "img": "uploads/allmusicitalia-2e1e54d3b9-1794859092-6.jpg"
-    },
-    {
-      "id": "ami-antonia-live-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Antonia annuncia i primi concerti: due date a Napoli e Milano nel 2027",
-      "tag": "TOUR",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T14:24:14+01:00",
-      "desc": "Antonia ha annunciato i suoi primi concerti da solista. Il live debutterà il 4 dicembre 2027 al Duel Club di Napoli e farà tappa il 6 dicembre alla Santeria Toscana 31 di Milano.",
-      "img": "uploads/allmusicitalia-4a62308049-1794859092-7.jpg"
-    },
-    {
-      "id": "ami-carmen-futtitinne-nuovo-singolo",
-      "source": "allmusicitalia",
-      "title": "Carmen Ferreri pubblica il nuovo singolo in siciliano Futtitinne, un invito all’autodeterminazione",
-      "tag": "NUOVO SINGOLO",
-      "date": "16 nov",
-      "dateFull": "16 Novembre 2026",
-      "iso": "2026-11-16T10:00:55+01:00",
-      "desc": "Carmen ha pubblicato il nuovo singolo Futtitinne per Ballandi Music, con distribuzione di Sony Music Entertainment Italy, disponibile in radio e su tutte le piattaforme digitali da venerdì 13…",
-      "img": "uploads/allmusicitalia-dccfa46372-1794859092-8.jpg"
     }
   ]
 }
