@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-18T16:01:37.067Z",
-  "count": 234,
+  "updatedAt": "2026-12-19T15:19:19.646Z",
+  "count": 237,
   "news": [
+    {
+      "id": "ami-luca-jurman-cibo-amici-26-produzione",
+      "source": "allmusicitalia",
+      "title": "Amici 26, Luca Jurman critica l’alimentazione degli allievi e chiama in causa la produzione",
+      "tag": "AMICI",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T15:12:20+01:00",
+      "desc": "Luca Jurman torna a parlare di Amici 26 e questa volta non si concentra solo sulle singole esibizioni. In un video pubblicato sul suo profilo Instagram, tratto dal nono episodio delle sue reaction su…",
+      "img": "uploads/allmusicitalia-4f9851a9d4-1797693555-1.jpg"
+    },
+    {
+      "id": "ami-cantanti-in-gara-ballando-con-le-stelle",
+      "source": "allmusicitalia",
+      "title": "Ballando con le stelle: tutti i cantanti scesi in pista edizione per edizione",
+      "tag": "MUSICA IN TV",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T13:28:25+01:00",
+      "desc": "Ballando con le stelle arriva alla finale. Questa sera, sabato 19 dicembre 2026, l’appuntamento conclusivo della ventunesima edizione, in onda alle 21.25 su Rai 1, in diretta dallo Studio Pippo Baudo…",
+      "img": "uploads/allmusicitalia-857860aa34-1797693556-2.jpg"
+    },
+    {
+      "id": "ami-titoli-piu-lunghi-sanremo-rose-villain",
+      "source": "allmusicitalia",
+      "title": "I titoli più lunghi di Sanremo: Rose Villain e la classifica delle 25 canzoni",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T12:19:47+01:00",
+      "desc": "Rose Villain ha stabilito il nuovo record fra i titoli più lunghi proposti a Sanremo. La cantante sarà in gara dal 16 al 20 febbraio 2027 con Il meteo dà sole ma io vedo solo precipitazioni…",
+      "img": "uploads/allmusicitalia-52b54da5fd-1797693556-3.jpg"
+    },
+    {
+      "id": "ami-alice-risolino-lasciali-parlare",
+      "source": "allmusicitalia",
+      "title": "Alice Risolino, in Lasciali Parlare ci sono anche le voci di chi la segue",
+      "tag": "MUSICA",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T11:30:53+01:00",
+      "desc": "Alice Risolino ha scritto Lasciali Parlare per smettere di farsi condizionare da chi criticava una sua scelta. Nello special del brano, uscito da indipendente venerdì 18 dicembre, ci sono anche le…",
+      "img": "uploads/allmusicitalia-4c9f7ec0e9-1797693557-4.jpg"
+    },
+    {
+      "id": "ami-io-canto-2027-lorella-cuccarini-cast",
+      "source": "allmusicitalia",
+      "title": "Io Canto torna con Lorella Cuccarini: Malika Ayane, Serena Brancale e Noemi nel cast",
+      "tag": "MUSICA IN TV",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T10:55:17+01:00",
+      "desc": "Lorella Cuccarini condurrà la quinta edizione Io Canto, al via lunedì 4 gennaio 2027 in prima serata su Canale 5. Nel cast del talent musicale ci saranno Malika Ayane, Serena Brancale e Noemi,…",
+      "img": "uploads/allmusicitalia-a510becff7-1797693557-5.jpg"
+    },
+    {
+      "id": "ami-jazz-open-modena-2027-lineup-date-biglietti",
+      "source": "allmusicitalia",
+      "title": "Jazz Open Modena 2027: da Jamiroquai a Robert Plant, programma e biglietti",
+      "tag": "TOUR",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T10:00:27+01:00",
+      "desc": "Jazz Open Modena 2027 si terrà dal 17 al 24 luglio 2027 in Piazza Roma. La seconda edizione italiana del festival porterà in città, tra gli altri, Jamiroquai, Robert Plant, Herbie Hancock e Serena…",
+      "img": "uploads/allmusicitalia-dd27c8b8cb-1797693558-6.jpg"
+    },
+    {
+      "id": "ami-g-mineiro-lamante-il-bpolare",
+      "source": "allmusicitalia",
+      "title": "G.Mineiro canta il suo riscatto personale nel brano “L’Amante & Il Bpolare”",
+      "tag": "NUOVO SINGOLO",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T07:10:37+01:00",
+      "desc": "G.Mineiro torna con il singolo L’Amante & Il Bpolare, disponibile su tutte le piattaforme digitali dal 18 dicembre 2026 per EMI Records Italy / Universal Music Italia. Il brano prende spunto da un…",
+      "img": "uploads/allmusicitalia-011ba54357-1797693558-7.jpg"
+    },
+    {
+      "id": "ami-dedo-verdure",
+      "source": "allmusicitalia",
+      "title": "Dedo, in Verdure racconta ironia e fragilità dei rapporti umani",
+      "tag": "MUSICA",
+      "date": "19 dic",
+      "dateFull": "19 Dicembre 2026",
+      "iso": "2026-12-19T06:00:00+01:00",
+      "desc": "Dedo ha pubblicato venerdì 18 dicembre il nuovo singolo Verdure, per Luppolo Dischi e Honiro Label. Verdure fa parte del percorso che porta Dedo al suo prossimo EP.",
+      "img": "uploads/allmusicitalia-4ecf55a74f-1797693559-8.jpg"
+    },
     {
       "id": "ami-sanremo-2027-spotify-ascolti-jalisse",
       "source": "allmusicitalia",
@@ -2520,61 +2608,6 @@
       "iso": "2026-11-19T16:51:37+01:00",
       "desc": "Trigno scrive una canzone d’amore contro le canzoni d’amore: si intitola La cattiva notizia ed esce venerdì 20 novembre per Warner Records/Warner Music Italy. Il testo racconta la fine di una storia…",
       "img": "uploads/allmusicitalia-8c0bf87254-1795114049-5.jpg"
-    },
-    {
-      "id": "ami-motta-tu-cosa-dici-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Motta, Tu cosa dici: la canzone su una relazione che sta per cambiare per sempre",
-      "tag": "NUOVO SINGOLO",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T16:05:49+01:00",
-      "desc": "Motta torna con un singolo inedito, Tu cosa dici, che uscirà venerdì 20 novembre per Sona Music Records e HOM Records, con distribuzione Sony Music, e apre un nuovo progetto. Il testo racconta una…",
-      "img": "uploads/allmusicitalia-e689650b94-1795114049-6.jpg"
-    },
-    {
-      "id": "ami-idra-rxx-la-locandiera-album",
-      "source": "allmusicitalia",
-      "title": "“La Locandiera” è il primo album di IDRA Rxx: tracklist e concept del disco",
-      "tag": "NUOVO ALBUM",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T09:00:32+01:00",
-      "desc": "Da venerdì 20 novembre sarà disponibile in digitale La Locandiera (No Regular Music / Atlantic Records Italy / Warner Music Italy), il primo album di IDRA Rxx. Il giovane artista romano porta così al…",
-      "img": "uploads/allmusicitalia-f39119dcc1-1795114050-7.jpg"
-    },
-    {
-      "id": "ami-29giulio-risata-del-supercattivo",
-      "source": "allmusicitalia",
-      "title": "Dal conservatorio alla trap: 29Giulio si presenta con “Risata Del Supercattivo”",
-      "tag": "MUSICA",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T09:00:05+01:00",
-      "desc": "29Giulio e Affanno pubblicano venerdì 20 novembre Risata Del Supercattivo, un nuovo singolo rap/trap che anticipa il joint EP dei due artisti, in uscita prossimamente. Il brano racconta il rapporto…",
-      "img": "uploads/allmusicitalia-c943d4847e-1795114050-8.jpg"
-    },
-    {
-      "id": "ami-filippo-gimigliano-warner-records-italy",
-      "source": "allmusicitalia",
-      "title": "Filippo Gimigliano lascia Atlantic: è lui il nuovo Label Director di Warner Records",
-      "tag": "MUSIC BIZ",
-      "date": "18 nov",
-      "dateFull": "18 Novembre 2026",
-      "iso": "2026-11-18T17:21:45+01:00",
-      "desc": "Filippo Gimigliano è il nuovo Label Director di Warner Records Italy e prende il posto di Eleonora Rubini, che lunedì 16 novembre ha annunciato l’addio alla label. Classe 1992, Gimigliano arriva da…",
-      "img": "uploads/allmusicitalia-a894ed2e7f-1795026961-1.jpg"
-    },
-    {
-      "id": "ami-salmo-sanremo-2027-risposta-hit-the-road",
-      "source": "allmusicitalia",
-      "title": "Salmo e Sanremo 2027: andarci per piacere ai ragazzini “non è proprio la mia intenzione”",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "18 nov",
-      "dateFull": "18 Novembre 2026",
-      "iso": "2026-11-18T17:06:34+01:00",
-      "desc": "Salmo prende le distanze dall’ipotesi Sanremo 2027 e spiega perché andare al Festival per riconquistare il pubblico più giovane non rientri nei suoi programmi. Il rapper è intervenuto nelle storie…",
-      "img": "uploads/allmusicitalia-58e27f2e91-1795026961-2.jpg"
     }
   ]
 }
