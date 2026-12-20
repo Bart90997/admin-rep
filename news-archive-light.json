@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-19T15:19:19.646Z",
-  "count": 237,
+  "updatedAt": "2026-12-20T15:30:39.374Z",
+  "count": 236,
   "news": [
+    {
+      "id": "ami-mauro-repetto-lascia-disney",
+      "source": "allmusicitalia",
+      "title": "Mauro Repetto si licenzia dalla Disney dopo quasi trent’anni e torna (anche) a cantare",
+      "tag": "MUSICA",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T16:07:18+01:00",
+      "desc": "Dopo quasi trent’anni Mauro Repetto si è licenziato dalla Disney all’insaputa di sua madre. Fu lei, dopo l’addio agli 883, a segnalargli che a Disneyland Paris cercavano personale.",
+      "img": "uploads/allmusicitalia-5ddf40bd5e-1797780634-1.jpg"
+    },
+    {
+      "id": "ami-laura-pausini-malore-volo",
+      "source": "allmusicitalia",
+      "title": "Laura Pausini, malore in volo: “Niente di grave”. Il grazie alle donne che l’hanno assistita",
+      "tag": "MUSICA",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T14:49:27+01:00",
+      "desc": "Laura Pausini ha avuto un malore durante un volo intercontinentale. A bordo l’hanno assistita due donne, Francesca Ferrari e Natascia Celli, che lei ringrazia per nome. A raccontarlo è la cantante…",
+      "img": "uploads/allmusicitalia-9f55683f58-1797780635-2.jpg"
+    },
+    {
+      "id": "ami-enrico-nigiotti-le-iene-monologo",
+      "source": "allmusicitalia",
+      "title": "Enrico Nigiotti a Le Iene: il monologo sugli incontri che cambiano la vita",
+      "tag": "MUSICA IN TV",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T12:14:04+01:00",
+      "desc": "Enrico Nigiotti a Le Iene ha raccontato l’incontro con i musicisti detenuti nel carcere di Bollate e le persone che gli sono rimaste accanto nei momenti difficili. Nel monologo, trasmesso il 17…",
+      "img": "uploads/allmusicitalia-6175a3deee-1797780636-3.jpg"
+    },
+    {
+      "id": "ami-guido-maria-ferilli-morto-rumore",
+      "source": "allmusicitalia",
+      "title": "Addio al compositore Guido Maria Ferilli, autore di Rumore e Un amore così grande",
+      "tag": "MUSICA",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T11:41:21+01:00",
+      "desc": "È morto a 77 anni Guido Maria Ferilli, compositore e autore salentino che ha firmato la musica di Rumore di Raffaella Carrà e Un amore così grande, portata al successo dal tenore Mario Del Monaco. La…",
+      "img": "uploads/allmusicitalia-c045728de1-1797780636-4.jpg"
+    },
+    {
+      "id": "ami-massimo-ranieri-domenica-in-il-giorno-prima",
+      "source": "allmusicitalia",
+      "title": "Massimo Ranieri ospite a Domenica In con Il giorno prima",
+      "tag": "MUSICA IN TV",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T11:03:18+01:00",
+      "desc": "Massimo Ranieri torna in televisione domenica 20 dicembre 2026, ospite di Domenica In su Rai 1, per presentare il singolo Il giorno prima. Il cantante si esibirà nel programma condotto da Mara…",
+      "img": "uploads/allmusicitalia-0523b552e1-1797780636-5.jpg"
+    },
+    {
+      "id": "ami-pepe-rondini-di-luglio",
+      "source": "allmusicitalia",
+      "title": "Pepe, dalle Marche a Milano: il nuovo singolo si intitola “Rondini di Luglio”",
+      "tag": "NUOVO SINGOLO",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T11:00:51+01:00",
+      "desc": "Pepe, rapper classe 2006 originario di Civitanova Marche, pubblica venerdì 18 dicembre Rondini di Luglio, il suo nuovo singolo fuori per Atlantic / Warner Music Italy. Un brano che si inserisce nel…",
+      "img": "uploads/allmusicitalia-9ac6ff57d3-1797780637-6.png"
+    },
+    {
+      "id": "ami-sexto-nplugged-2027-lineup-date-biglietti",
+      "source": "allmusicitalia",
+      "title": "Sexto ’Nplugged 2027: annunciati Panda Bear & Sonic Boom",
+      "tag": "TOUR",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T10:00:37+01:00",
+      "desc": "Sexto ’Nplugged 2027 tornerà dal 2 al 4 luglio 2027 in Piazza Castello, a Sesto al Reghena (PN). I primi headliner annunciati per la XXII edizione del festival sono Panda Bear & Sonic Boom.",
+      "img": "uploads/allmusicitalia-5791181d1d-1797780638-7.jpg"
+    },
+    {
+      "id": "ami-santafe-amici-26-chi-e",
+      "source": "allmusicitalia",
+      "title": "Amici 26, chi è Santafè: dalle cover su TikTok all’inedito Vent’anni",
+      "tag": "AMICI",
+      "date": "20 dic",
+      "dateFull": "20 Dicembre 2026",
+      "iso": "2026-12-20T10:00:00+01:00",
+      "desc": "Santafè, nome d’arte di Federica Arizzelli, è la nuova cantante di Amici 26: nella puntata registrata giovedì 17 dicembre ha vinto la sfida immediata contro Andrea Heros, finito in fondo alla gara di…",
+      "img": "uploads/allmusicitalia-e655848527-1797780638-8.jpg"
+    },
     {
       "id": "ami-luca-jurman-cibo-amici-26-produzione",
       "source": "allmusicitalia",
@@ -2509,105 +2597,6 @@
       "iso": "2026-11-20T17:17:52+01:00",
       "desc": "Gli album più venduti in Italia dal 13 al 19 novembre 2026, nelle classifiche FIMI della settimana 47, hanno in vetta gli U2 con Carnaval de Luz. Ultimo è il primo degli italiani, alla #2 con Ultimo…",
       "img": "uploads/allmusicitalia-a900fdc9fd-1795198466-4.jpg"
-    },
-    {
-      "id": "ami-kawakami-diamante",
-      "source": "allmusicitalia",
-      "title": "Diamante, KAWAKAMI racconta la fine di un’amicizia",
-      "tag": "AMICI",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T16:00:54+01:00",
-      "desc": "KAWAKAMI pubblica il 20 novembre 2026 Diamante, il nuovo singolo in uscita per K Music Label e OltreSound Label con distribuzione ADA.",
-      "img": "uploads/allmusicitalia-de4ddcb27d-1795198467-5.jpg"
-    },
-    {
-      "id": "ami-classifica-earone-settimana-47-2026-mengoni-vetta",
-      "source": "allmusicitalia",
-      "title": "Classifica radio EarOne settimana 47 2026: Marco Mengoni al #1, cinque new entry tutte italiane",
-      "tag": "RADIO CHARTS",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T15:07:38+01:00",
-      "desc": "Marco Mengoni conquista il #1 della classifica radio EarOne della settimana 47 del 2026, dal 13 al 19 novembre: Giornate perse sale dal #5 alla vetta e diventa la canzone più trasmessa in radio,…",
-      "img": "uploads/allmusicitalia-84fe6c24d4-1795198467-6.jpg"
-    },
-    {
-      "id": "ami-sfera-ebbasta-stadi-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Sfera Ebbasta torna negli stadi nel 2027: due concerti a Napoli e Milano",
-      "tag": "TOUR",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T14:58:20+01:00",
-      "desc": "Sfera Ebbasta torna negli stadi nel 2027 con due concerti: il 17 giugno al Maradona di Napoli e il 16 luglio a San Siro, a Milano. L’annuncio arriva nel giorno di uscita di Purosangue, il nuovo album…",
-      "img": "uploads/allmusicitalia-7d1b5131a1-1795198467-7.jpg"
-    },
-    {
-      "id": "ami-sarah-toscano-tour-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Sarah Toscano, dal Met Gala Tour ai live 2027 al Fabrique e all’Atlantico",
-      "tag": "TOUR",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T14:20:26+01:00",
-      "desc": "Sarah Toscano porterà il suo Live Tour 2027 al Fabrique di Milano e all’Atlantico di Roma: due concerti a novembre, prodotti da Vivo Concerti, dopo le date nei club del Met Gala Tour 2026.",
-      "img": "uploads/allmusicitalia-118295ef8b-1795198468-8.jpg"
-    },
-    {
-      "id": "ami-freshmula-liberi-o-schiavi-testo-significato",
-      "source": "allmusicitalia",
-      "title": "FreshMula, LIBERI O SCHIAVI?: il nuovo singolo esce venerdì 20 novembre per Numero Uno",
-      "tag": "NUOVO SINGOLO",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T18:03:42+01:00",
-      "desc": "FreshMula pubblica venerdì 20 novembre il nuovo singolo LIBERI O SCHIAVI?, disponibile su tutte le piattaforme digitali e in rotazione radiofonica per Numero Uno / Sony Music Italy. Il brano è già in…",
-      "img": "uploads/allmusicitalia-1a00f17d9b-1795114047-1.jpg"
-    },
-    {
-      "id": "ami-opi-il-mio-lato-peggiore-testo-significato",
-      "source": "allmusicitalia",
-      "title": "OPI, Il mio lato peggiore: il nuovo singolo esce venerdì 20 novembre per Stage One",
-      "tag": "NUOVO SINGOLO",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T17:55:35+01:00",
-      "desc": "OPI pubblica venerdì 20 novembre per Stage One il nuovo singolo Il mio lato peggiore, che racconta emozioni e fragilità senza filtri. Il brano è stato scritto e composto dallo stesso artista insieme…",
-      "img": "uploads/allmusicitalia-2d0c6f2434-1795114048-2.jpg"
-    },
-    {
-      "id": "ami-x-factor-2026-prove-inediti-live",
-      "source": "allmusicitalia",
-      "title": "X Factor 2026, le prove degli inediti: belle voci, ma chi ha già un’identità?",
-      "tag": "X FACTOR",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T17:47:46+01:00",
-      "desc": "Stasera, giovedì 19 novembre, a X Factor 2026 arriva il momento dei sette inediti. Ieri sono stata al Teatro Repower di Assago per assistere alle prove degli inediti e ho avuto la possibilità di…",
-      "img": "uploads/allmusicitalia-373b8a2c62-1795114048-3.jpg"
-    },
-    {
-      "id": "ami-anticipazioni-amici-26-puntata-22-novembre",
-      "source": "allmusicitalia",
-      "title": "Anticipazioni Amici 26, puntata del 22 novembre: Shari prima, Nicolò e Charli in sfida",
-      "tag": "AMICI",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T17:23:25+01:00",
-      "desc": "Secondo le anticipazioni della settima puntata di Amici 26, registrata giovedì 19 novembre e in onda domenica 22 novembre alle 14 su Canale 5, nel canto è prima Shari e ultimo Nicolò, mentre nel…",
-      "img": "uploads/allmusicitalia-50146f2b3f-1795114049-4.jpg"
-    },
-    {
-      "id": "ami-trigno-la-cattiva-notizia-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Trigno, La cattiva notizia: la canzone d’amore contro le canzoni d’amore esce venerdì",
-      "tag": "NUOVO SINGOLO",
-      "date": "19 nov",
-      "dateFull": "19 Novembre 2026",
-      "iso": "2026-11-19T16:51:37+01:00",
-      "desc": "Trigno scrive una canzone d’amore contro le canzoni d’amore: si intitola La cattiva notizia ed esce venerdì 20 novembre per Warner Records/Warner Music Italy. Il testo racconta la fine di una storia…",
-      "img": "uploads/allmusicitalia-8c0bf87254-1795114049-5.jpg"
     }
   ]
 }
