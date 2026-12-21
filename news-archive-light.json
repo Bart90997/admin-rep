@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-20T15:30:39.374Z",
-  "count": 236,
+  "updatedAt": "2026-12-21T19:38:56.285Z",
+  "count": 232,
   "news": [
+    {
+      "id": "ami-ami-awards-2026-voto-album-candidature",
+      "source": "allmusicitalia",
+      "title": "AMI Awards 2026: 206 candidature, 19 premi. A scegliere i vincitori siete voi",
+      "tag": "MUSICA",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T20:05:00+01:00",
+      "desc": "All Music Italia lancia gli AMI Awards 2026, i premi dedicati alla musica italiana che ha accompagnato quest’anno. Sono 206 le candidature distribuite in 17 categorie, a cui si aggiungeranno due…",
+      "img": "uploads/allmusicitalia-0ecf59b155-1797881931-1.jpg"
+    },
+    {
+      "id": "ami-premio-tenco-2026-tv-rai-1",
+      "source": "allmusicitalia",
+      "title": "Premio Tenco 2026 in tv: lo speciale va su Rai 1 il 2 gennaio in seconda serata",
+      "tag": "MUSICA",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T18:13:28+01:00",
+      "desc": "Il Premio Tenco 2026 andrà in onda in tv sabato 2 gennaio 2027, in seconda serata su Rai 1, con uno speciale dal Teatro Ariston di Sanremo. Ad accompagnare il pubblico saranno Neri Marcorè, Chiara…",
+      "img": "uploads/allmusicitalia-a442797d11-1797881932-2.jpg"
+    },
+    {
+      "id": "ami-certificazioni-fimi-settimana-51-2026-ultimo-achille-lauro",
+      "source": "allmusicitalia",
+      "title": "Certificazioni FIMI: due album di Ultimo al settimo platino, Achille Lauro al quarto con Comuni mortali",
+      "tag": "CERTIFICAZIONI FIMI",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T17:31:23+01:00",
+      "desc": "Ultimo arriva al settimo platino con due album, Peter Pan e Colpa delle favole, usciti rispettivamente nel 2018 e nel 2019. Nelle certificazioni FIMI della settimana 51 del 2026, entrambi superano la…",
+      "img": "uploads/allmusicitalia-44c1cea6d7-1797881932-3.jpg"
+    },
+    {
+      "id": "ami-canzoni-natale-piu-ascoltate-italia-2026",
+      "source": "allmusicitalia",
+      "title": "Canzoni di Natale più ascoltate in Italia nel 2026: l’unico italiano è Sal Da Vinci",
+      "tag": "CLASSIFICHE DI VENDITA",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T14:33:20+01:00",
+      "desc": "Fra le canzoni di Natale più ascoltate in Italia nel 2026 quella cantata da un italiano è una sola, Oh Happy Day di Sal Da Vinci, alla #14 della classifica FIMI dei singoli dall’11 al 17 dicembre. È…",
+      "img": "uploads/allmusicitalia-b0ceeab0d4-1797881933-4.jpg"
+    },
+    {
+      "id": "ami-radio-italia-live-2027-milano",
+      "source": "allmusicitalia",
+      "title": "Radio Italia Live 2027 a Milano il 12 maggio, di nuovo in Piazza Duomo",
+      "tag": "LIVE & TOUR",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T13:55:18+01:00",
+      "desc": "Radio Italia Live 2027 tornerà in Piazza Duomo a Milano mercoledì 12 maggio. La data è stata annunciata in diretta su Radio Italia solomusicaitaliana dall’editore Mario Volanti e dal sindaco Giuseppe…",
+      "img": "uploads/allmusicitalia-02cb2d1bb7-1797881934-5.jpg"
+    },
+    {
+      "id": "ami-sanremo-2027-nave-latina-ospiti",
+      "source": "allmusicitalia",
+      "title": "Sanremo 2027, spunta la Nave Latina: il palco galleggiante cambia musica?",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T12:50:05+01:00",
+      "desc": "La nave di Costa Crociere tornerà nella baia di Sanremo durante il prossimo Festival, in programma dal 16 al 20 febbraio 2027, ma il progetto musicale non è ancora stato annunciato. Si parla di una…",
+      "img": "uploads/allmusicitalia-7c49c24635-1797881934-6.jpg"
+    },
+    {
+      "id": "ami-roberto-vecchioni-tour-2027-date-biglietti",
+      "source": "allmusicitalia",
+      "title": "Roberto Vecchioni, tra inediti e grandi classici: nel 2027 il tour teatrale “Ancora sogni…”",
+      "tag": "TOUR",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T11:00:08+01:00",
+      "desc": "Il tour 2027 di Roberto Vecchioni si intitola Ancora sogni… e partirà il 18 marzo dal Teatro Storchi di Modena. Sono undici le prime date annunciate del nuovo spettacolo teatrale, che alternerà…",
+      "img": "uploads/allmusicitalia-ba49f56555-1797881935-7.jpg"
+    },
+    {
+      "id": "ami-doc-celebration-show-arisa-riccardo-cocciante",
+      "source": "allmusicitalia",
+      "title": "DOC Celebration Show, Arisa e Riccardo Cocciante ospiti della serata-evento di Rai 1",
+      "tag": "MUSICA IN TV",
+      "date": "21 dic",
+      "dateFull": "21 Dicembre 2026",
+      "iso": "2026-12-21T10:59:57+01:00",
+      "desc": "Arisa e Riccardo Cocciante sono tra gli ospiti musicali di DOC Celebration Show, in onda stasera, lunedì 21 dicembre, alle 21.30 su Rai 1. A condurre l’appuntamento dedicato alla fiction DOC – Nelle…",
+      "img": "uploads/allmusicitalia-b935a68db5-1797881935-8.jpg"
+    },
     {
       "id": "ami-mauro-repetto-lascia-disney",
       "source": "allmusicitalia",
@@ -2465,138 +2553,6 @@
       "iso": "2026-11-22T07:00:52+01:00",
       "desc": "0Sanremo Giovani, 21 novembre 2026. Si svolge l’ultima giornata di audizioni per decretare i sei finalisti che si contenderanno a Sarà Sanremo il 24esimo posto tra i Big del Festival di Sanremo 2027.…",
       "img": "uploads/allmusicitalia-7676ce6e42-1795368848-8.jpg"
-    },
-    {
-      "id": "ami-nada-sanremo-2027-rinuncia",
-      "source": "allmusicitalia",
-      "title": "Nada rinuncia a Sanremo 2027: “Proprio l’altro giorno abbiamo deciso di non andare”",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T17:32:38+01:00",
-      "desc": "Nada non andrà a Sanremo 2027, una rinuncia decisa insieme alla sua nuova squadra, LaRec ex LaTarma. La cantautrice ha raccontato che con un disco pronto il Festival era un’ipotesi concreta, ma che…",
-      "img": "uploads/allmusicitalia-096971acff-1795280617-1.jpg"
-    },
-    {
-      "id": "ami-sal-da-vinci-targa-sanremo-de-martino",
-      "source": "allmusicitalia",
-      "title": "Sal Da Vinci, la targa a Sanremo con De Martino. Ma Pausini, Bocelli e Ultimo non ce l’hanno",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T16:21:49+01:00",
-      "desc": "La targa di Sal Da Vinci a Sanremo è entrata nella walk of fame di via Matteotti. Alla posa, oggi, sabato 21 novembre, c’era Stefano De Martino, in città per scegliere i finalisti di Sanremo Giovani…",
-      "img": "uploads/allmusicitalia-058aa818a4-1795280618-2.jpg"
-    },
-    {
-      "id": "ami-zecchino-doro-2026-giuria-carlo-conti",
-      "source": "allmusicitalia",
-      "title": "Zecchino d’Oro 2026, la giuria con Carlo Conti: Sal Da Vinci, Anna Tatangelo e Cristina D’Avena",
-      "tag": "MUSICA IN TV",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T16:06:51+01:00",
-      "desc": "Sal Da Vinci, Anna Tatangelo e Cristina D’Avena sarebbero fra gli otto vip della giuria dello Zecchino d’Oro 2026, non ancora ufficializzata. La finale, condotta da Carlo Conti, andrà in onda venerdì…",
-      "img": "uploads/allmusicitalia-ed33542b95-1795280618-3.jpg"
-    },
-    {
-      "id": "ami-jack-savoretti-tour-2027-acoustic-night-live",
-      "source": "allmusicitalia",
-      "title": "Jack Savoretti, tre date in Italia nel 2027 con Acoustic Night Live",
-      "tag": "TOUR",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T14:43:48+01:00",
-      "desc": "Jack Savoretti torna in Italia nel 2027 con Acoustic Night Live, tre concerti in teatro tra maggio e giugno. Il cantautore celebra vent’anni di carriera con un set acustico che ripercorre il suo…",
-      "img": "uploads/allmusicitalia-95edd264ac-1795280618-4.jpg"
-    },
-    {
-      "id": "ami-santi-francesi-tour-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "Santi Francesi, due concerti nei club nel 2027 tra Roma e Milano",
-      "tag": "TOUR",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T14:43:40+01:00",
-      "desc": "I Santi Francesi tornano dal vivo nei club nel 2027 con I Nostri Muri Le Montagne. Le prime date confermate sono mercoledì 24 marzo al Monk di Roma e giovedì 1° aprile ai Magazzini Generali di Milano.",
-      "img": "uploads/allmusicitalia-65545539e1-1795280619-5.jpg"
-    },
-    {
-      "id": "ami-tancredi-ho-visto-un-uomo-il-male",
-      "source": "allmusicitalia",
-      "title": "Tancredi riflette sulla natura del male nel nuovo singolo HO VISTO UN UOMO (Il male)",
-      "tag": "NUOVO SINGOLO",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T14:19:36+01:00",
-      "desc": "Tancredi ha pubblicato giovedì 19 novembre su tutte le piattaforme digitali il nuovo singolo HO VISTO UN UOMO (il male), scritto con Mario Francese, Simone Sacchi, Adel Al Kassem e Nashley.",
-      "img": "uploads/allmusicitalia-92922dfa1b-1795280620-6.jpg"
-    },
-    {
-      "id": "ami-giusy-ferreri-sanremo-2027",
-      "source": "allmusicitalia",
-      "title": "Giusy Ferreri vuole tornare a Sanremo 2027: “Quest’anno sono loro che chiamano”",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T13:53:43+01:00",
-      "desc": "Giusy Ferreri vuole tornare a Sanremo e le canzoni le ha già. Venerdì 20 novembre, ospite di Caterina Balivo a La Volta Buona su Rai 1, alla domanda se le piacerebbe tornare all’Ariston ha risposto:…",
-      "img": "uploads/allmusicitalia-38963a10f2-1795280620-7.jpg"
-    },
-    {
-      "id": "ami-al-bano-sanremo-2027-anno-sabbatico",
-      "source": "allmusicitalia",
-      "title": "Al Bano, niente Sanremo 2027: “Mi sono preso un anno sabbatico dal festival”",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "21 nov",
-      "dateFull": "21 Novembre 2026",
-      "iso": "2026-11-21T13:06:58+01:00",
-      "desc": "Al Bano non sarà a Sanremo 2027, né in gara né da ospite. Lo ha detto giovedì 19 novembre a Un Giorno da Pecora, su Rai Radio1, intervistato da Giorgio Lauro e Nancy Brilli: “Quest’anno non ho…",
-      "img": "uploads/allmusicitalia-dc4d7f1d69-1795280620-8.jpg"
-    },
-    {
-      "id": "ami-syria-sanremo-2027-mille",
-      "source": "allmusicitalia",
-      "title": "Syria dà una lezione di stile: “Sanremo 2027? Per tornare su quel palco dei meriti bisogna riconquistarseli”",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T18:35:21+01:00",
-      "desc": "Syria non ha presentato nessuna canzone per Sanremo 2027 e fa il tifo per le colleghe. La cantante lo ha scritto nei commenti al nostro post sui rumors del cast, dove ha indicato in Mille l’artista…",
-      "img": "uploads/allmusicitalia-f326e6dcdc-1795198465-1.jpg"
-    },
-    {
-      "id": "ami-dardust-milano-music-week-casa-metraton",
-      "source": "allmusicitalia",
-      "title": "Dardust alla Milano Music Week: dalla Notte della Taranta al nuovo album con oltre 25 brani",
-      "tag": "NUOVO ALBUM",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T18:34:37+01:00",
-      "desc": "Per l’evento Casa Metraton: Dardust – Behind the music della Milano Music Week, Dario Faini, in arte Dardust, si è raccontato durante una conversazione condotta da Marco Danelli al 21 House of…",
-      "img": "uploads/allmusicitalia-9405a3c7a0-1795198465-2.jpg"
-    },
-    {
-      "id": "ami-chiara-galiazzo-sanremo-2027",
-      "source": "allmusicitalia",
-      "title": "Chiara Galiazzo vuole tornare a Sanremo: “Credo di essere pronta per tornarci da solo 3 anni”",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T17:55:59+01:00",
-      "desc": "Chiara Galiazzo vuole tornare a Sanremo e dice di sentirsi pronta, ma soltanto da tre anni. Ospite di Radio Lattemiele, la cantante ha definito il Festival una vetrina da usare con attenzione e ha…",
-      "img": "uploads/allmusicitalia-74d06c9f57-1795198466-3.jpg"
-    },
-    {
-      "id": "ami-classifiche-fimi-settimana-47-2026-album-singoli",
-      "source": "allmusicitalia",
-      "title": "Album più venduti in Italia: gli U2 primi, Ultimo alla #2 col live di Tor Vergata",
-      "tag": "CLASSIFICHE DI VENDITA",
-      "date": "20 nov",
-      "dateFull": "20 Novembre 2026",
-      "iso": "2026-11-20T17:17:52+01:00",
-      "desc": "Gli album più venduti in Italia dal 13 al 19 novembre 2026, nelle classifiche FIMI della settimana 47, hanno in vetta gli U2 con Carnaval de Luz. Ultimo è il primo degli italiani, alla #2 con Ultimo…",
-      "img": "uploads/allmusicitalia-a900fdc9fd-1795198466-4.jpg"
     }
   ]
 }
