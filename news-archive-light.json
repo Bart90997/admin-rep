@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-23T16:58:53.797Z",
-  "count": 235,
+  "updatedAt": "2026-12-24T16:58:50.557Z",
+  "count": 239,
   "news": [
+    {
+      "id": "ami-classifica-fimi-natale-singoli-numero-uno",
+      "source": "allmusicitalia",
+      "title": "Classifica FIMI, a Natale l’ultima canzone italiana prima è del 2019",
+      "tag": "CLASSIFICHE",
+      "date": "24 dic",
+      "dateFull": "24 Dicembre 2026",
+      "iso": "2026-12-24T16:48:17+01:00",
+      "desc": "L’ultima canzone italiana prima nella classifica FIMI dei singoli a Natale è blun7 a swishland di tha Supreme, nel 2019. Nei sei anni successivi ha sempre vinto un brano straniero: cinque volte All I…",
+      "img": "uploads/allmusicitalia-b80b4950c8-1798131526-1.jpg"
+    },
+    {
+      "id": "ami-power-hits-estate-2027-date-biglietti",
+      "source": "allmusicitalia",
+      "title": "Power Hits Estate 2027, biglietti in vendita per Roma e per due serate all’Arena di Verona",
+      "tag": "MUSICA",
+      "date": "24 dic",
+      "dateFull": "24 Dicembre 2026",
+      "iso": "2026-12-24T15:19:04+01:00",
+      "desc": "Sono in vendita dal 24 dicembre i biglietti di RTL 102.5 Power Hits Estate 2027, con tre appuntamenti: venerdì 28 maggio al Centrale del Foro Italico di Roma, poi martedì 31 agosto e mercoledì 1°…",
+      "img": "uploads/allmusicitalia-84156f3b7f-1798131527-2.jpg"
+    },
+    {
+      "id": "ami-sal-da-vinci-una-lettera-e-un-mazzo-di-rose",
+      "source": "allmusicitalia",
+      "title": "Sal Da Vinci, Una lettera e un mazzo di rose: quando il romanticismo segna una frattura",
+      "tag": "MUSICA",
+      "date": "24 dic",
+      "dateFull": "24 Dicembre 2026",
+      "iso": "2026-12-24T14:00:39+01:00",
+      "desc": "Sal Da Vinci pubblica venerdì 1° gennaio 2027 il nuovo singolo Una lettera e un mazzo di rose per Warner Music Italy. Gli autori del brano estratto dall’album Per sempre sì sono lo stesso artista,…",
+      "img": "uploads/allmusicitalia-9768680264-1798131527-3.jpg"
+    },
+    {
+      "id": "ami-charlie-charles-direzione-musicale-documentario-mattarella",
+      "source": "allmusicitalia",
+      "title": "Charlie Charles firma la direzione musicale del documentario su Mattarella",
+      "tag": "MUSICA",
+      "date": "24 dic",
+      "dateFull": "24 Dicembre 2026",
+      "iso": "2026-12-24T10:00:19+01:00",
+      "desc": "Charlie Charles firma la direzione musicale di Prima che sia inverno – L’Italia di Sergio Mattarella, il documentario Sky Original che ripercorre i due mandati del Presidente della Repubblica. Il…",
+      "img": "uploads/allmusicitalia-2466ad9789-1798131528-4.jpg"
+    },
+    {
+      "id": "ami-nino-18-giorni-rai-3",
+      "source": "allmusicitalia",
+      "title": "Nino. 18 giorni, la vita di Nino D’Angelo raccontata dal figlio Toni arriva su Rai 3",
+      "tag": "MUSICA IN TV",
+      "date": "24 dic",
+      "dateFull": "24 Dicembre 2026",
+      "iso": "2026-12-24T01:53:23+01:00",
+      "desc": "Lunedì 28 dicembre alle 23:00 Rai 3 trasmette Nino. 18 giorni, il docufilm su Nino D’Angelo diretto dal figlio Toni D’Angelo.",
+      "img": "uploads/allmusicitalia-ed919df3e3-1798131528-5.jpg"
+    },
+    {
+      "id": "ami-giuda-electric-overdose-milano-2027-biglietti",
+      "source": "allmusicitalia",
+      "title": "I Giuda presentano Electric Overdose al Legend Club di Milano",
+      "tag": "TOUR",
+      "date": "23 dic",
+      "dateFull": "23 Dicembre 2026",
+      "iso": "2026-12-23T21:45:37+01:00",
+      "desc": "I Giuda presentano dal vivo Electric Overdose il 2 aprile 2027 al Legend Club di Milano. Il concerto della band romana, organizzato da Barley Arts, comincia alle 21.",
+      "img": "uploads/allmusicitalia-ff0d8582c1-1798131529-6.jpg"
+    },
+    {
+      "id": "ami-andrea-bocelli-concerti-2027-italia",
+      "source": "allmusicitalia",
+      "title": "Andrea Bocelli concerti 2027, Lajatico è già sold out: restano Como, Portici e Pollenzo",
+      "tag": "TOUR",
+      "date": "23 dic",
+      "dateFull": "23 Dicembre 2026",
+      "iso": "2026-12-23T20:53:43+01:00",
+      "desc": "Le due date di Lajatico sono già esaurite, ma per ascoltare Andrea Bocelli in Italia nel 2027 restano i concerti di Como, della Reggia di Portici e di Pollenzo, tutti e tre in vendita.",
+      "img": "uploads/allmusicitalia-9f5b34d33a-1798131529-7.jpg"
+    },
+    {
+      "id": "ami-achille-lauro-show-rai-1-2027",
+      "source": "allmusicitalia",
+      "title": "Achille Lauro, due serate su Rai 1 dopo Sanremo: Sabrina Ferilli avrebbe detto no",
+      "tag": "MUSICA IN TV",
+      "date": "23 dic",
+      "dateFull": "23 Dicembre 2026",
+      "iso": "2026-12-23T20:34:33+01:00",
+      "desc": "Achille Lauro si prepara a condurre uno show tutto suo su Rai 1 nel 2027, dopo il ritorno in gara al Festival di Sanremo. Per le due serate, in programma a metà marzo salvo variazioni, il cantante…",
+      "img": "uploads/allmusicitalia-530b26ed72-1798131530-8.jpg"
+    },
     {
       "id": "ami-scialpi-si-e-sposato-chi-e-marito-alessandro-video-unione-civile",
       "source": "allmusicitalia",
@@ -2542,50 +2630,6 @@
       "iso": "2026-11-24T18:40:16+01:00",
       "desc": "Frah Quintale sarà in concerto al MI AMI Festival venerdì 28 maggio 2027, all’Idroscalo di Milano, per una data legata ai dieci anni di Regardez Moi.",
       "img": "uploads/allmusicitalia-731835c2ff-1795552096-7.jpg"
-    },
-    {
-      "id": "ami-black-friday-2026-vinili-cd-musica-italiana-offerte",
-      "source": "allmusicitalia",
-      "title": "Black Friday 2026: vinili, CD e cofanetti di musica italiana in offerta su Amazon",
-      "tag": "MUSICA",
-      "date": "24 nov",
-      "dateFull": "24 Novembre 2026",
-      "iso": "2026-11-24T16:31:22+01:00",
-      "desc": "La Settimana del Black Friday di Amazon va avanti fino a lunedì 30 novembre e mette in offerta anche la musica italiana: controllando il 24 novembre trentuno artisti italiani, fra big di oggi e…",
-      "img": "uploads/allmusicitalia-db8df8bbe2-1795552097-8.jpg"
-    },
-    {
-      "id": "ami-giorgia-natalanza-testo-canzone-natale-la-pennicanza",
-      "source": "allmusicitalia",
-      "title": "Giorgia, Natalanza: Fiorello lancia la canzone di Natale a La Pennicanza, ecco il testo",
-      "tag": "NUOVO SINGOLO",
-      "date": "23 nov",
-      "dateFull": "23 Novembre 2026",
-      "iso": "2026-11-23T19:28:53+01:00",
-      "desc": "Natalanza è la nuova canzone di Natale di Giorgiacomposta appositamente per il programma di Fiorello e Biggio, La Pennicanza. Il brano, con testo e videoclip, è stato presentato in anteprima lunedì…",
-      "img": "uploads/allmusicitalia-44dac07644-1795470730-1.jpg"
-    },
-    {
-      "id": "ami-maneskin-mina-nuovo-album",
-      "source": "allmusicitalia",
-      "title": "Mina nel nuovo album dei Måneskin? L’indiscrezione sul duetto per il disco di febbraio",
-      "tag": "NUOVO ALBUM",
-      "date": "23 nov",
-      "dateFull": "23 Novembre 2026",
-      "iso": "2026-11-23T19:02:41+01:00",
-      "desc": "Mina nel nuovo album dei Måneskin: è l’indiscrezione firmata oggi, lunedì 23 novembre, da Andrea Spinelli sul Quotidiano Nazionale. La band avrebbe mandato a Mina un paio di canzoni, e lei ne avrebbe…",
-      "img": "uploads/allmusicitalia-385f8da203-1795470730-2.jpg"
-    },
-    {
-      "id": "ami-seltsam-che-guaio-l-amore-testo-significato",
-      "source": "allmusicitalia",
-      "title": "Seltsam, Che guaio l’amore esce venerdì: la canzone eliminata alle audizioni di Sanremo Giovani",
-      "tag": "SANREMO",
-      "date": "23 nov",
-      "dateFull": "23 Novembre 2026",
-      "iso": "2026-11-23T18:19:31+01:00",
-      "desc": "Seltsam pubblicherà venerdì 27 novembre il nuovo singolo Che guaio l’amore, in uscita per Honiro Label. È il brano che il cantautore romano aveva portato alle audizioni di Sanremo Giovani 2026.",
-      "img": "uploads/allmusicitalia-0cf6703c52-1795470731-3.jpg"
     }
   ]
 }
