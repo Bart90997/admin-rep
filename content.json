@@ -197,7 +197,10 @@
     "news3-tag": "MUSICA",
     "news3-desc": "Dopo l’apertura delle votazioni dedicate agli album, gli AMI Awards 2026, i premi di All Music Italia dedicati alla musica italiana, entrano nella seconda fase di lancio. Da sabato 26 dicembre alle…",
     "news3-date": "26 Dicembre 2026",
-    "news3-link": "articolo.html?id=ami-ami-awards-2026-voto-canzoni"
+    "news3-link": "articolo.html?id=ami-ami-awards-2026-voto-canzoni",
+    "nlh4-title": "VITA DA ADULTI",
+    "nlh4-desc": "VITA DA ADULTI di ANGELINA MANGO",
+    "nlh4-link": "https://open.spotify.com/intl-it/track/14c2UO4kudqpUxvDIbP8Ro"
   },
   "images": {
     "rv2-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/rv2-img-1791309683.png",
@@ -246,12 +249,13 @@
     "teamop21-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/teamop21-img-1791316553.png",
     "teamop22-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/teamop22-img-1791316587.png",
     "teamfam12-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/teamfam12-img-1791475712.png",
-    "hero1-img": "uploads/allmusicitalia-d856aa5fbf-1798389967-3.jpg",
+    "hero1-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/hero1-img-1798455385.jpg",
     "news1-img": "uploads/allmusicitalia-66d0d4e54e-1798389968-4.jpg",
-    "hero2-img": "uploads/allmusicitalia-2bdc59d1d2-1798389968-5.jpg",
-    "hero3-img": "uploads/allmusicitalia-6bdf9b0806-1798389969-6.jpg",
+    "hero2-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/hero2-img-1798455396.jpg",
+    "hero3-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/hero3-img-1798455407.jpg",
     "news2-img": "uploads/allmusicitalia-c1dc1bed4b-1798389969-7.jpg",
-    "news3-img": "uploads/allmusicitalia-3ad882e1ee-1798300754-1.jpg"
+    "news3-img": "uploads/allmusicitalia-3ad882e1ee-1798300754-1.jpg",
+    "nlh4-img": "https://raw.githubusercontent.com/Bart90997/admin-rep/main/uploads/nlh4-img-1798455347.jpg"
   },
-  "updatedAt": "2026-12-28T10:53:33.902Z"
+  "updatedAt": "2026-12-28T10:56:52.182Z"
 }
