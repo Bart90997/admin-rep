@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-28T12:06:46.505Z",
-  "count": 230,
+  "updatedAt": "2026-12-28T20:33:15.752Z",
+  "count": 228,
   "news": [
+    {
+      "id": "ami-post-nebbia-il-braccio-destro-tour-2027",
+      "source": "allmusicitalia",
+      "title": "Post Nebbia, da Padova a Firenze: Il braccio destro prende vita nei club",
+      "tag": "TOUR",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T19:00:56+01:00",
+      "desc": "Post Nebbia tour 2027. A due settimane dall’uscita del nuovo album Il braccio destro, prevista per il 12 marzo per Dischi Sotterranei, la band padovana tornerà dal vivo con sette appuntamenti nei…",
+      "img": "uploads/allmusicitalia-fe00098a7d-1798489991-1.jpg"
+    },
+    {
+      "id": "ami-cachet-capodanno-2027-concerti-piazza",
+      "source": "allmusicitalia",
+      "title": "Cachet Capodanno 2027, quanto spendono i Comuni per Zucchero, Salmo e Sal Da Vinci",
+      "tag": "MUSICA",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T18:02:56+01:00",
+      "desc": "Per il concerto di Capodanno a Sassari Zucchero ha un cachet di 420.000 euro più IVA, a cui si aggiungono 82.500 euro di voli. È la cifra più alta fra i cachet di Capodanno 2027 che abbiamo…",
+      "img": ""
+    },
+    {
+      "id": "ami-classifiche-fimi-settimana-52-2026-album-singoli",
+      "source": "allmusicitalia",
+      "title": "Album più venduti in Italia: Sfera Ebbasta torna primo, Last Christmas in testa ai singoli",
+      "tag": "CLASSIFICHE DI VENDITA",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T18:02:52+01:00",
+      "desc": "Gli album più venduti in Italia dal 18 al 24 dicembre 2026, nelle classifiche FIMI della settimana 52, hanno di nuovo in testa Purosangue di Sfera Ebbasta, che torna primo anche fra CD e vinili. Nei…",
+      "img": "uploads/allmusicitalia-ff64b4ae82-1798489992-3.jpg"
+    },
+    {
+      "id": "ami-ibisco-fomoromanzo-tour-2027",
+      "source": "allmusicitalia",
+      "title": "Ibisco in tour nel 2027: le date nei club e dove trovare i biglietti",
+      "tag": "TOUR",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T16:00:42+01:00",
+      "desc": "Ibisco prosegue il club tour di Fomoromanzo con sette concerti tra gennaio e marzo 2027. Si parte il 13 gennaio all’Arci Bellezza di Milano, prima delle tappe di Torino, Bologna, Roma, Putignano,…",
+      "img": "uploads/allmusicitalia-03efb84c5b-1798489993-4.jpg"
+    },
+    {
+      "id": "ami-laura-pausini-saluta-2026-spoiler-2027",
+      "source": "allmusicitalia",
+      "title": "Laura Pausini saluta il 2026: le delusioni, il grazie e uno spoiler sul 2027",
+      "tag": "MUSICA",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T14:38:07+01:00",
+      "desc": "Laura Pausini saluta il 2026 con un video di più di sei minuti e un lungo messaggio su Instagram, in cui ai momenti belli dell’anno affianca quelli andati storti. Il filmato si chiude con un indizio…",
+      "img": "uploads/allmusicitalia-932e6e1a78-1798489993-5.jpg"
+    },
+    {
+      "id": "ami-alex-fontana-tour-2027",
+      "source": "allmusicitalia",
+      "title": "Alex Fontana, dalla strada ai teatri: il primo tour dopo X Factor",
+      "tag": "TOUR",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T12:38:37+01:00",
+      "desc": "Alex Fontana annuncia il suo primo tour nei teatri. Con l’Alex Fontana Live Tour 2027 il vincitore di X Factor 2026 terrà sei concerti dal 5 al 22 maggio: partirà da Milano e arriverà a Bari,…",
+      "img": "uploads/allmusicitalia-80ec70843c-1798489994-6.jpg"
+    },
+    {
+      "id": "ami-quasi-tuttobrunori-documentario-sky",
+      "source": "allmusicitalia",
+      "title": "Brunori Sas stasera in tv con Quasi TuttoBrunori, dal palco alla sua Calabria",
+      "tag": "MUSICA IN TV",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T12:34:05+01:00",
+      "desc": "Stasera, lunedì 28 dicembre, Sky Arte trasmette in prima visione Quasi TuttoBrunori, il documentario su Brunori Sas, alle 21:15. Alle 22:30 va in onda anche su Sky Uno, mentre in streaming si vede…",
+      "img": "uploads/allmusicitalia-c2437d5ac7-1798489994-7.jpg"
+    },
+    {
+      "id": "ami-ospiti-internazionali-sanremo-storia",
+      "source": "allmusicitalia",
+      "title": "Sanremo, tutti gli ospiti internazionali nella storia del Festival: anno per anno",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "28 dic",
+      "dateFull": "28 Dicembre 2026",
+      "iso": "2026-12-28T11:00:45+01:00",
+      "desc": "Da Barry White ai Queen, passando per Duran Duran, Whitney Houston, Madonna, Céline Dion, Eminem, Britney Spears, Shakira, Jennifer Lopez, Elton John, Ed Sheeran, Dua Lipa e Alicia Keys. La storia…",
+      "img": "uploads/allmusicitalia-fdd35f9157-1798489995-8.jpg"
+    },
     {
       "id": "ami-italian-senior-io-vorrei-save-the-children",
       "source": "allmusicitalia",
@@ -2421,116 +2509,6 @@
       "iso": "2026-11-29T12:33:19+01:00",
       "desc": "È morto Gigi Camedda, tastierista, compositore e voce dei Tazenda. Aveva 66 anni ed è scomparso nelle prime ore di domenica 29 novembre all’ospedale di Sassari. Nel 1988 aveva fondato il gruppo con…",
       "img": "uploads/allmusicitalia-8b1339bb94-1795976847-8.jpg"
-    },
-    {
-      "id": "ami-che-tempo-che-fa-ospiti-29-novembre-2026",
-      "source": "allmusicitalia",
-      "title": "Che tempo che fa, ospiti 29 novembre: Max Pezzali e Stefano De Martino da Fazio",
-      "tag": "MUSICA IN TV",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T17:27:48+01:00",
-      "desc": "Max Pezzali sarà fra gli ospiti di Che tempo che fa domenica 29 novembre 2026, in diretta sul NOVE dalle 19:30 e in streaming su discovery+. Da Fabio Fazio, affiancato da Luciana Littizzetto e…",
-      "img": "uploads/allmusicitalia-6fa7271700-1795888498-1.jpg"
-    },
-    {
-      "id": "ami-amici-26-inediti-spotify-ascolti",
-      "source": "allmusicitalia",
-      "title": "Ascolti inediti Amici 26: il primo giorno nessuno entra nella Top 200 di Spotify",
-      "tag": "AMICI",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T17:01:40+01:00",
-      "desc": "Gli ascolti degli inediti di Amici 26 nel primo giorno non bastano per la Top 200 di Spotify Italia: nella classifica di venerdì 27 novembre non c’è nessuno degli otto brani usciti a mezzanotte.",
-      "img": "uploads/allmusicitalia-9b907ec067-1795888498-2.jpg"
-    },
-    {
-      "id": "ami-musa-modalita",
-      "source": "allmusicitalia",
-      "title": "Modalità, Musa racconta la necessità di ritrovare se stessi nel singolo di debutto",
-      "tag": "NUOVO SINGOLO",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T17:00:05+01:00",
-      "desc": "Musa ha pubblicato venerdì 27 novembre 2026 Modalità, il singolo di debutto, in radio e sulle piattaforme digitali per Ghandi Dischi con distribuzione ADA Music Italy. Il rapper calabrese sta…",
-      "img": "uploads/allmusicitalia-f051a652b1-1795888499-3.jpg"
-    },
-    {
-      "id": "ami-antonio-maggio-a-te-e-famiglia",
-      "source": "allmusicitalia",
-      "title": "Antonio Maggio gioca con i luoghi comuni del Natale nel nuovo singolo A te e famiglia",
-      "tag": "NUOVO SINGOLO",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T14:30:35+01:00",
-      "desc": "Antonio Maggio ha pubblicato venerdì 27 novembre 2026 A te e famiglia, il nuovo singolo pop per The Saifam Group. Il cantautore ne è l’autore e ha curato la produzione artistica insieme a Gabriele…",
-      "img": "uploads/allmusicitalia-fa78cc7d46-1795888499-4.jpg"
-    },
-    {
-      "id": "ami-amici-26-in-diretta-ottava-puntata",
-      "source": "allmusicitalia",
-      "title": "Amici 26 in diretta: l’ottava puntata del 29 novembre, scaletta e ordine di uscita",
-      "tag": "AMICI",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T12:00:23+01:00",
-      "desc": "Amici 26 in diretta: l’ottava puntata andrà in onda domenica 29 novembre alle 14 su Canale 5, con J-Ax e Rossella Brescia giudici e Alfa e i Modà ospiti. Qui seguiremo la scaletta e l’ordine di…",
-      "img": "uploads/allmusicitalia-4d5e9892fc-1795888500-5.jpg"
-    },
-    {
-      "id": "ami-sonoalaska-tanto-non-vai-mai-bene",
-      "source": "allmusicitalia",
-      "title": "sonoalaska rifiuta di compiacere gli altri nel nuovo singolo Tanto non vai mai bene",
-      "tag": "NUOVO SINGOLO",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T11:00:08+01:00",
-      "desc": "sonoalaska ha pubblicato venerdì 27 novembre 2026 Tanto non vai mai bene, il nuovo singolo per Troppo Records. Il brano, scritto dalla stessa cantautrice e prodotto da Patrizio Petrucci, affronta con…",
-      "img": "uploads/allmusicitalia-5a539e44dc-1795888501-6.jpg"
-    },
-    {
-      "id": "ami-colapesce-musica-per-alberghi",
-      "source": "allmusicitalia",
-      "title": "Musica per alberghi, Colapesce esplora nuovi paesaggi sonori nel suo album",
-      "tag": "NUOVO ALBUM",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T09:00:32+01:00",
-      "desc": "Colapesce pubblicherà venerdì 4 dicembre il nuovo album strumentale Musica per alberghi, disponibile sulle piattaforme digitali per 42 Records, con distribuzione Numero Uno / Sony Music Italy. Il…",
-      "img": "uploads/allmusicitalia-f0cb473053-1795888501-7.jpg"
-    },
-    {
-      "id": "ami-canzoni-italiane-in-gta-6",
-      "source": "allmusicitalia",
-      "title": "Canzoni italiane in GTA 6: dai Måneskin ai Kano, quali sono e in quali radio",
-      "tag": "MUSICA",
-      "date": "28 nov",
-      "dateFull": "28 Novembre 2026",
-      "iso": "2026-11-28T08:00:04+01:00",
-      "desc": "Le canzoni italiane in GTA 6 si ascoltano alla radio: nelle stazioni di Grand Theft Auto VI, il videogioco di Rockstar Games uscito il 19 novembre 2026, ci sono i Måneskin, i Kano, i Mind Against, DJ…",
-      "img": "uploads/allmusicitalia-d6b8e88fcf-1795888502-8.jpg"
-    },
-    {
-      "id": "ami-classifiche-fimi-settimana-48-2026-album-singoli",
-      "source": "allmusicitalia",
-      "title": "Album più venduti in Italia: Sfera Ebbasta primo con Purosangue, 11 brani in testa ai singoli",
-      "tag": "CLASSIFICHE DI VENDITA",
-      "date": "27 nov",
-      "dateFull": "27 Novembre 2026",
-      "iso": "2026-11-27T18:25:28+01:00",
-      "desc": "Gli album più venduti in Italia dal 20 al 26 novembre 2026, nelle classifiche FIMI della settimana 48, hanno in vetta Sfera Ebbasta con Purosangue, primo anche tra CD e vinili. Nei singoli debutta…",
-      "img": "uploads/allmusicitalia-552fb229b9-1795807107-1.jpg"
-    },
-    {
-      "id": "ami-night-skinny-silk-road",
-      "source": "allmusicitalia",
-      "title": "Night Skinny, “Silk Road” arriva l’11 dicembre: tutti i dettagli sul disco",
-      "tag": "MUSICA",
-      "date": "27 nov",
-      "dateFull": "27 Novembre 2026",
-      "iso": "2026-11-27T18:00:35+01:00",
-      "desc": "Night Skinny ha annunciato il suo nuovo album in studio, Silk Road, in uscita l’11 dicembre 2026 sulle piattaforme digitali e in formato fisico per Island Records/Universal Music Italia. Il progetto…",
-      "img": "uploads/allmusicitalia-2460eea82c-1795807107-2.jpg"
     }
   ]
 }
