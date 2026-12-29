@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-28T20:33:15.752Z",
-  "count": 228,
+  "updatedAt": "2026-12-29T17:39:47.574Z",
+  "count": 229,
   "news": [
+    {
+      "id": "ami-diario-sanremo-2027",
+      "source": "allmusicitalia",
+      "title": "Diario di Sanremo 2027: per Tananai il Festival è “un casino”, per Salmo è “punk”",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T18:39:05+01:00",
+      "desc": "Mancano 49 giorni a Sanremo 2027 e sui social di Sanremo Rai continua il diario del Festival. Dopo che a inaugurarlo è stato Stefano De Martino, conduttore e direttore artistico, martedì 29 dicembre…",
+      "img": "uploads/allmusicitalia-8dc4686333-1798565984-1.jpg"
+    },
+    {
+      "id": "ami-capodanno-brindisi-2027-ariete-franco126-silent-bob",
+      "source": "allmusicitalia",
+      "title": "Capodanno a Brindisi 2027: Ariete, Franco126 e Silent Bob cantano gratis",
+      "tag": "MUSICA",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T18:21:23+01:00",
+      "desc": "Sono Ariete, Franco126 e Silent Bob con Sick Budd gli artisti del Capodanno 2027 a Brindisi. Il concerto di giovedì 31 dicembre è gratuito, comincia alle 23:30 in largo Gianni D’Errico, davanti al…",
+      "img": "uploads/allmusicitalia-fac21ca5ff-1798565984-2.jpg"
+    },
+    {
+      "id": "ami-peter-white-tour-2027",
+      "source": "allmusicitalia",
+      "title": "Peter White torna dal vivo nel 2027 con quattro date nei club e un nuovo album",
+      "tag": "TOUR",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T16:00:40+01:00",
+      "desc": "Quattro appuntamenti nei club italiani ad aprile per il cantautore romano, che nel corso del nuovo anno pubblicherà anche un album di inediti.",
+      "img": "uploads/allmusicitalia-a302e6b32c-1798565985-3.jpg"
+    },
+    {
+      "id": "ami-ami-awards-2026-voto-artisti",
+      "source": "allmusicitalia",
+      "title": "AMI Awards 2026, chi sono gli artisti in gara nelle sei categorie e come si votano",
+      "tag": "MUSICA",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T14:05:05+01:00",
+      "desc": "Agli AMI Awards 2026 si vota anche per gli artisti: da martedì 29 dicembre alle 14 sono aperte sei categorie con 63 candidature, fino alle 20 del 6 gennaio 2027. Con questa terza apertura, dopo album…",
+      "img": "uploads/allmusicitalia-92699f3697-1798565985-4.jpg"
+    },
+    {
+      "id": "ami-legends-time-deejay-time-gigi-dagostino",
+      "source": "allmusicitalia",
+      "title": "Deejay Time e Gigi D’Agostino insieme sul palco per la prima volta con Legends Time",
+      "tag": "TOUR",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T13:00:14+01:00",
+      "desc": "Deejay Time e Gigi D’Agostino insieme per la prima volta sullo stesso palco. L’appuntamento è fissato per sabato 3 luglio 2027 a Fiera Milano Rho con Legends Time, evento dedicato alla musica dance.",
+      "img": "uploads/allmusicitalia-d8bdf8ea38-1798565985-5.jpg"
+    },
+    {
+      "id": "ami-sanremo-2027-anni-carriera-debutto-festival",
+      "source": "allmusicitalia",
+      "title": "Sanremo 2027, dal debutto al Festival: quanti anni servono per arrivare all’Ariston?",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T11:00:05+01:00",
+      "desc": "Per i 25 artisti in gara a Sanremo 2027, la distanza media tra l’esordio discografico e la prima partecipazione al Festival è di 7 anni. Si va dai Jalisse e da Paola & Chiara, arrivati all’Ariston…",
+      "img": "uploads/allmusicitalia-d5a82396ba-1798565986-6.jpg"
+    },
+    {
+      "id": "ami-san-marino-song-contest-2027-ventura-sanremo",
+      "source": "allmusicitalia",
+      "title": "San Marino Song Contest, Simona Ventura: “Non più la rete di salvataggio dei delusi di Sanremo”",
+      "tag": "EUROVISION",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T10:58:22+01:00",
+      "desc": "“Non più la rete di salvataggio dei delusi di Sanremo, ma molto di più”. È l’obiettivo di Simona Ventura per il San Marino Song Contest 2027, la manifestazione che il 6 marzo sceglierà l’artista…",
+      "img": "uploads/allmusicitalia-41b8aa1ec5-1798565986-7.jpg"
+    },
+    {
+      "id": "ami-giulio-casale-concerti-2027",
+      "source": "allmusicitalia",
+      "title": "Giulio Casale porta endiadi dal vivo: i primi tre concerti del 2027",
+      "tag": "TOUR",
+      "date": "29 dic",
+      "dateFull": "29 Dicembre 2026",
+      "iso": "2026-12-29T10:00:05+01:00",
+      "desc": "Giulio Casale ha annunciato tre concerti per il 2027, dopo l’uscita del nuovo album endiadi, prevista il 15 gennaio per Vrec Music Label. Il primo appuntamento è il 23 gennaio a Nove, in provincia di…",
+      "img": "uploads/allmusicitalia-57b3a47a21-1798565987-8.jpg"
+    },
     {
       "id": "ami-post-nebbia-il-braccio-destro-tour-2027",
       "source": "allmusicitalia",
@@ -2432,83 +2520,6 @@
       "iso": "2026-11-29T18:41:29+01:00",
       "desc": "Due serate all’insegna del talento, dei ricordi, dei sogni e delle emozioni. Arriva l’edizione 2026 di This is me, il programma condotto da Silvia Toffanin, pronto a riaccendere i riflettori su…",
       "img": "uploads/allmusicitalia-b997c2e5a8-1795976844-1.jpg"
-    },
-    {
-      "id": "ami-seltsam-intervista-che-guaio-lamore",
-      "source": "allmusicitalia",
-      "title": "Seltsam, intervista per Che guaio l’amore: “L’innamoramento va vissuto al 300%”",
-      "tag": "INTERVISTE",
-      "date": "29 nov",
-      "dateFull": "29 Novembre 2026",
-      "iso": "2026-11-29T18:00:59+01:00",
-      "desc": "Che guaio l’amore, il nuovo singolo di Seltsam, è uscito venerdì 27 novembre per Honiro Label. In questa video intervista Seltsam spiega perché, nel brano, lasciarsi travolgere dai sentimenti è un…",
-      "img": "uploads/allmusicitalia-43ef261f15-1795976844-2.jpg"
-    },
-    {
-      "id": "ami-amici-26-pagelle-luca-jurman-ottava-puntata",
-      "source": "allmusicitalia",
-      "title": "Amici 26, le pagelle dell’ottava puntata: Jurman boccia Saitta e attacca Amadeus",
-      "tag": "LE PAGELLE DI JURMAN",
-      "date": "29 nov",
-      "dateFull": "29 Novembre 2026",
-      "iso": "2026-11-29T17:51:04+01:00",
-      "desc": "Nelle pagelle dell’ottava puntata di Amici 26, andata in onda domenica 29 novembre su Canale 5, Luca Jurman dà ad Aura il voto più alto, 6, boccia Saitta con 4 per la riscrittura del brano di…",
-      "img": "uploads/allmusicitalia-56612299ed-1795976845-3.jpg"
-    },
-    {
-      "id": "ami-tuttopiange-dei-nostri-genitori",
-      "source": "allmusicitalia",
-      "title": "Dei nostri genitori, Tutto Piange racconta il valore di esserci per chi amiamo",
-      "tag": "MUSICA",
-      "date": "29 nov",
-      "dateFull": "29 Novembre 2026",
-      "iso": "2026-11-29T16:00:46+01:00",
-      "desc": "Tutto Piange ha pubblicato martedì 24 novembre 2026 Dei nostri genitori, il nuovo singolo per 42 Records. Il brano anticipa il primo album dell’artista, atteso nel 2027 per la stessa etichetta e…",
-      "img": "uploads/allmusicitalia-2ec09880f7-1795976845-4.jpg"
-    },
-    {
-      "id": "ami-marcella-bella-sanremo-2027-duetto-rettore",
-      "source": "allmusicitalia",
-      "title": "Marcella Bella a Sanremo 2027: “Canto con una mia nemica amatissima”. È Donatella Rettore?",
-      "tag": "FESTIVAL DI SANREMO",
-      "date": "29 nov",
-      "dateFull": "29 Novembre 2026",
-      "iso": "2026-11-29T14:09:23+01:00",
-      "desc": "Marcella Bella si candida a Sanremo 2027 con un duetto. In un’intervista di Mattia Marzi per Il Messaggero, pubblicata domenica 29 novembre, la cantante ha raccontato di aver mandato il brano a…",
-      "img": "uploads/allmusicitalia-2e41f81ea3-1795976846-5.jpg"
-    },
-    {
-      "id": "ami-madame-nuovo-disco-15-gennaio",
-      "source": "allmusicitalia",
-      "title": "Madame, l’annuncio al concerto: nuovo disco a sorpresa il 15 gennaio",
-      "tag": "LIVE & TOUR",
-      "date": "29 nov",
-      "dateFull": "29 Novembre 2026",
-      "iso": "2026-11-29T13:26:27+01:00",
-      "desc": "Il nuovo disco di Madame uscirà venerdì 15 gennaio 2027 per Sugar Music: la cantautrice l’ha annunciato a sorpresa ieri, sabato 28 novembre, durante il concerto al Vox Club di Nonantola.",
-      "img": "uploads/allmusicitalia-adfb190ed1-1795976846-6.jpg"
-    },
-    {
-      "id": "ami-umarell-artista-compositore-provocatore",
-      "source": "allmusicitalia",
-      "title": "Artista, Compositore, Provocatore, il quinto album di Umarell sul mestiere dell’artista",
-      "tag": "NUOVO ALBUM",
-      "date": "29 nov",
-      "dateFull": "29 Novembre 2026",
-      "iso": "2026-11-29T13:00:14+01:00",
-      "desc": "Umarell annuncia il quinto album Artista, Compositore, Provocatore, in uscita venerdì 11 dicembre per Dischi Sotterranei, con edizioni Sony Music Publishing Italy. Il disco è disponibile in CD sul…",
-      "img": "uploads/allmusicitalia-9c90ba413c-1795976846-7.jpg"
-    },
-    {
-      "id": "ami-morto-gigi-camedda-tazenda",
-      "source": "allmusicitalia",
-      "title": "È morto Gigi Camedda, dal Coro degli Angeli a Sanremo con i Tazenda",
-      "tag": "SANREMO",
-      "date": "29 nov",
-      "dateFull": "29 Novembre 2026",
-      "iso": "2026-11-29T12:33:19+01:00",
-      "desc": "È morto Gigi Camedda, tastierista, compositore e voce dei Tazenda. Aveva 66 anni ed è scomparso nelle prime ore di domenica 29 novembre all’ospedale di Sassari. Nel 1988 aveva fondato il gruppo con…",
-      "img": "uploads/allmusicitalia-8b1339bb94-1795976847-8.jpg"
     }
   ]
 }
