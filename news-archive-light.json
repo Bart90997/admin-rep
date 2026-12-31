@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-30T17:25:46.207Z",
-  "count": 232,
+  "updatedAt": "2026-12-31T17:40:22.406Z",
+  "count": 236,
   "news": [
+    {
+      "id": "ami-andrea-messuti-morto-regista-amici",
+      "source": "allmusicitalia",
+      "title": "Lutto ad Amici, è morto il regista del daytime Andrea Messuti",
+      "tag": "AMICI",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T13:16:58+01:00",
+      "desc": "È morto Andrea Messuti, tra i registi del daytime di Amici, il programma di Maria De Filippi in cui studiano giovani cantanti e ballerini. A dare la notizia, il 31 dicembre, sono stati i profili…",
+      "img": "uploads/allmusicitalia-a7147bd908-1798738817-1.jpg"
+    },
+    {
+      "id": "ami-andrea-bocelli-furto-villa-forte-dei-marmi",
+      "source": "allmusicitalia",
+      "title": "Furto nella villa di Andrea Bocelli, l’avvocato che l’aveva affittata gli fa causa",
+      "tag": "MUSICA LEGGERISSIMA",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T13:03:45+01:00",
+      "desc": "Un avvocato americano ha citato in giudizio Andrea Bocelli negli Stati Uniti dopo un furto subito mentre aveva in affitto una villa del tenore a Forte dei Marmi. Adam Kenner chiede il risarcimento…",
+      "img": "uploads/allmusicitalia-b04b1e795f-1798738818-2.jpg"
+    },
+    {
+      "id": "ami-concerto-capodanno-fenice-2027-noseda-programma",
+      "source": "allmusicitalia",
+      "title": "Concerto di Capodanno alla Fenice, Noseda apre il 2027 di Venezia",
+      "tag": "LIVE & TOUR",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T11:30:05+01:00",
+      "desc": "Gianandrea Noseda apre il 2027 del Teatro La Fenice. Venerdì 1° gennaio, a Venezia, il direttore d’orchestra milanese guida il Concerto di Capodanno, giunto alla ventiquattresima edizione e in…",
+      "img": "uploads/allmusicitalia-4ce0329dfe-1798738819-3.jpg"
+    },
+    {
+      "id": "ami-ilaria-pilar-patassini-canto-conte",
+      "source": "allmusicitalia",
+      "title": "Ilaria Pilar Patassini canta Paolo Conte: Capodanno a Perugia e poi Catania",
+      "tag": "TOUR",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T10:00:17+01:00",
+      "desc": "Ilaria Pilar Patassini torna dal vivo con Canto Conte, il progetto dedicato alle canzoni di Paolo Conte. Due nuovi concerti sono in programma il 31 dicembre 2026 a Perugia e il 18 gennaio 2027 a…",
+      "img": "uploads/allmusicitalia-36c01c5c1a-1798738819-4.jpg"
+    },
+    {
+      "id": "ami-gaffe-di-capodanno-in-tv-video",
+      "source": "allmusicitalia",
+      "title": "Gaffe di Capodanno, da Patty Pravo che torna al 1918 ad Annalisa fermata a metà brano",
+      "tag": "NUOVO SINGOLO",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T09:00:00+01:00",
+      "desc": "Le gaffe di Capodanno in tv hanno spesso un cantante di mezzo: Patty Pravo che fa gli auguri per il 1918, Annalisa fermata a metà brano per il conto alla rovescia, Angelo Sotgiu dei Ricchi e Poveri…",
+      "img": "uploads/allmusicitalia-37b4005981-1798738820-5.jpg"
+    },
+    {
+      "id": "ami-canzoni-italiane-2017-dieci-anni-platini",
+      "source": "allmusicitalia",
+      "title": "Le canzoni italiane del 2017, dieci anni dopo: Coez raggiunge J-Ax e Fedez nei platini",
+      "tag": "MUSICA",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T08:00:53+01:00",
+      "desc": "Nel 2017 La musica non c’è di Coez chiudeva l’anno all’ottavo posto della classifica dei singoli, dietro a Senza pagare di J-Ax e Fedez (#3) e a Occidentali’s Karma di Francesco Gabbani (#6). A dieci…",
+      "img": "uploads/allmusicitalia-4980e63cce-1798738820-6.jpg"
+    },
+    {
+      "id": "ami-piccolo-coro-antoniano-tour-cina",
+      "source": "allmusicitalia",
+      "title": "Piccolo Coro dell’Antoniano, nove concerti sold out per il ritorno in Cina",
+      "tag": "TOUR",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T06:00:38+01:00",
+      "desc": "Il Piccolo Coro dell’Antoniano torna in Cina per il nono tour, che prenderà il via il 31 dicembre 2026 e si concluderà il 9 gennaio 2027. Sono già sold out tutti e nove i concerti della tournée, tra…",
+      "img": "uploads/allmusicitalia-9439538648-1798738821-7.jpg"
+    },
+    {
+      "id": "ami-pucho-attacca-major-italiane-confronto-londra",
+      "source": "allmusicitalia",
+      "title": "Pucho attacca le major italiane: “Il sistema musicale fa schifo”",
+      "tag": "MUSIC BIZ",
+      "date": "30 dic",
+      "dateFull": "30 Dicembre 2026",
+      "iso": "2026-12-30T22:57:17+01:00",
+      "desc": "Pucho attacca le major italiane: “in Italia il sistema musicale fa schifo”, dice l’artista, che con Mia e Cristy ha firmato Non mi innamorerò, il brano diventato virale quest’estate.",
+      "img": "uploads/allmusicitalia-51c31bb73e-1798738821-8.jpg"
+    },
     {
       "id": "ami-vasco-rossi-nuova-canzone-curreri-testo-significato",
       "source": "allmusicitalia",
@@ -2509,50 +2597,6 @@
       "iso": "2026-12-01T22:00:32+01:00",
       "desc": "Il Volo torna nei palasport italiani con Christmas Nights, cinque concerti dal 7 al 20 dicembre 2026 dedicati al repertorio natalizio e ai successi di Piero Barone, Ignazio Boschetto e Gianluca…",
       "img": "uploads/allmusicitalia-5c90dcbd53-1796196590-8.jpg"
-    },
-    {
-      "id": "ami-irama-tour-2026-date-biglietti-palazzetti",
-      "source": "allmusicitalia",
-      "title": "Irama parte da Mantova: sette date nei palasport, già sold out anche Roma",
-      "tag": "TOUR",
-      "date": "30 nov",
-      "dateFull": "30 Novembre 2026",
-      "iso": "2026-11-30T23:36:58+01:00",
-      "desc": "Irama torna nei palazzetti con A chi ci sarà sempre – Palasport 2026. Il tour parte il 6 dicembre dal PalaUnical di Mantova e si chiude il 23 dicembre al PalaPartenope di Napoli. Le date di Mantova e…",
-      "img": "uploads/allmusicitalia-d26e0e969e-1796079842-1.jpg"
-    },
-    {
-      "id": "ami-california-tour-2027-date-biglietti",
-      "source": "allmusicitalia",
-      "title": "California, il primo tour da solista dopo i Coma_Cose: due concerti a Milano e Roma nel 2027",
-      "tag": "TOUR",
-      "date": "30 nov",
-      "dateFull": "30 Novembre 2026",
-      "iso": "2026-11-30T23:03:21+01:00",
-      "desc": "California porterà dal vivo per la prima volta il suo progetto da solista con il California Live 2027, un tour di due concerti nei club: mercoledì 14 aprile 2027 alla Santeria Toscana 31 di Milano e…",
-      "img": "uploads/allmusicitalia-dfbb54fc82-1796079843-2.jpg"
-    },
-    {
-      "id": "ami-mace-splendida-follia-testo-significato",
-      "source": "allmusicitalia",
-      "title": "MACE, Splendida follia con centomilacarie e Gianna Nannini in radio dal 4 dicembre",
-      "tag": "MUSICA",
-      "date": "30 nov",
-      "dateFull": "30 Novembre 2026",
-      "iso": "2026-11-30T22:11:41+01:00",
-      "desc": "Da venerdì 4 dicembre 2026 Splendida follia ཚེ sarà in radio come nuovo singolo di MACE, con centomilacarie e Gianna Nannini. Il brano apre SANGHA, l’album che il producer ha pubblicato il 27…",
-      "img": "uploads/allmusicitalia-963a5881e7-1796079843-3.jpg"
-    },
-    {
-      "id": "ami-ultimo-foto-figlio-enea-viso-instagram",
-      "source": "allmusicitalia",
-      "title": "Ultimo condivide la prima foto del figlio Enea in occasione del suo compleanno",
-      "tag": "MUSICA LEGGERISSIMA",
-      "date": "30 nov",
-      "dateFull": "30 Novembre 2026",
-      "iso": "2026-11-30T20:27:27+01:00",
-      "desc": "Tanti auguri a Niccolò Moriconi in arte Ultimo e alla (ex?) compagna Jacqueline Luna Di Giacomo, che quest’oggi (30 novembre 2026) festeggiano il loro secondo anniversario da genitori. In queste ore…",
-      "img": "uploads/allmusicitalia-a5f83e7f08-1796079844-4.png"
     }
   ]
 }
