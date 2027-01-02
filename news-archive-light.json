@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2027-01-01T17:53:43.681Z",
+  "updatedAt": "2027-01-02T16:44:07.468Z",
   "count": 236,
   "news": [
+    {
+      "id": "ami-sanremo-2011-classifica-canzoni-vincitore",
+      "source": "allmusicitalia",
+      "title": "Sanremo 2011, vince Roberto Vecchioni: Gualazzi riporta l’Italia all’Eurovision",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "02 gen",
+      "dateFull": "2 Gennaio 2027",
+      "iso": "2027-01-02T15:00:45+01:00",
+      "desc": "Sanremo 2011 si è chiuso il 19 febbraio con la vittoria di Roberto Vecchioni tra gli Artisti con Chiamami ancora amore. Il sessantunesimo Festival, iniziato il 15 febbraio, si è svolto al Teatro…",
+      "img": "uploads/allmusicitalia-2ccd33520c-1798908243-1.png"
+    },
+    {
+      "id": "ami-sanremo-canzoni-vincitrici-targa-tenco",
+      "source": "allmusicitalia",
+      "title": "Da Madame a Lucio Corsi: le canzoni sconfitte a Sanremo premiate con la Targa Tenco",
+      "tag": "FESTIVAL DI SANREMO",
+      "date": "02 gen",
+      "dateFull": "2 Gennaio 2027",
+      "iso": "2027-01-02T11:37:31+01:00",
+      "desc": "Nel 2027 ricorrono cinquant’anni dal trasferimento del Festival di Sanremo al Teatro Ariston, palco che condivide con la Rassegna della Canzone d’Autore. Dal 1984, anno di istituzione delle Targhe…",
+      "img": "uploads/allmusicitalia-ad6096342f-1798908243-2.jpg"
+    },
+    {
+      "id": "ami-classifica-radio-earone-2026-numeri-uno",
+      "source": "allmusicitalia",
+      "title": "Classifica radio EarOne 2026, Warner prima quasi una settimana su due. I primati di Annalisa e Sayf",
+      "tag": "MUSIC BIZ",
+      "date": "02 gen",
+      "dateFull": "2 Gennaio 2027",
+      "iso": "2027-01-02T10:27:47+01:00",
+      "desc": "Con Le cose che non dico di Noemi al primo posto si è chiuso il 2026 della classifica radio EarOne. Un anno che ha visto Warner Music Italia occupare la prima posizione quasi una settimana su due.",
+      "img": "uploads/allmusicitalia-ace99bcc19-1798908244-3.jpg"
+    },
+    {
+      "id": "ami-valentina-giovagnini-premio-editoriale",
+      "source": "allmusicitalia",
+      "title": "Valentina Giovagnini: perché un premio degli AMI Awards porta il suo nome",
+      "tag": "MA QUALE MUSICA LEGGERA?",
+      "date": "02 gen",
+      "dateFull": "2 Gennaio 2027",
+      "iso": "2027-01-02T09:00:18+01:00",
+      "desc": "Era il 2 gennaio 2009 e me lo ricordo come se fosse l’altro ieri. Ero a Bologna, ospite di un amico, in un periodo difficile e malinconico. Stavo facendo il mio solito giro sul web quando ho letto…",
+      "img": "uploads/allmusicitalia-1e5b97c23b-1798908244-4.jpg"
+    },
+    {
+      "id": "ami-nomadi-tour-2027-date-concerti",
+      "source": "allmusicitalia",
+      "title": "Nomadi, il tour 2027 riparte da Varese: doppia data a Novellara e 15 concerti",
+      "tag": "TOUR",
+      "date": "02 gen",
+      "dateFull": "2 Gennaio 2027",
+      "iso": "2027-01-02T00:02:56+01:00",
+      "desc": "Il tour 2027 dei Nomadi riparte il 22 gennaio dal Teatro Intred di Varese. La band ha in calendario quindici concerti fino al 6 maggio, quando si esibirà al Cinema Teatro Nuovo di Borgomanero.",
+      "img": "uploads/allmusicitalia-d992596fbb-1798908245-5.jpg"
+    },
     {
       "id": "ami-sanremo-2027-big-capodanno-auguri-social",
       "source": "allmusicitalia",
@@ -89,6 +144,39 @@
       "iso": "2027-01-01T07:00:21+01:00",
       "desc": "Il 1° gennaio 1997 ci lasciava a Novafeltria, a soli 51 anni, Ivan Graziani. A trent’anni dalla sua scomparsa, le canzoni del cantautore abruzzese continuano a ispirare artisti delle generazioni…",
       "img": "uploads/allmusicitalia-559fe71428-1798826023-8.jpg"
+    },
+    {
+      "id": "ami-certificazioni-fimi-settimana-52-2026-capo-plaza-giorgia-22simba",
+      "source": "allmusicitalia",
+      "title": "Capo Plaza disco di platino con 20, doppia certificazione per 22simba: Miria e Old Fashion",
+      "tag": "CERTIFICAZIONI FIMI",
+      "date": "01 gen",
+      "dateFull": "1 Gennaio 2027",
+      "iso": "2027-01-01T03:29:37+01:00",
+      "desc": "Capo Plaza porta 20 al settimo disco di platino nelle certificazioni FIMI della settimana 52 del 2026. Arrivano al platino anche Giorgia con G e 22simba con Miria, e i Pinguini Tattici Nucleari…",
+      "img": "uploads/allmusicitalia-60b5f277b2-1798908245-6.jpg"
+    },
+    {
+      "id": "ami-tamango-concerto-capodanno-torino",
+      "source": "allmusicitalia",
+      "title": "Tamango, concerto di Capodanno a Torino: la diffida della Questura al gruppo",
+      "tag": "LIVE & TOUR",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T23:13:05+01:00",
+      "desc": "La Questura di Torino ha intimato ad alcuni componenti dei Tamango di non suonare al concerto di Capodanno. Il collettivo, tra i 25 Big in gara a Sanremo 2027, il 31 dicembre ha pubblicato la foto…",
+      "img": "uploads/allmusicitalia-b54bb2421b-1798908246-7.jpg"
+    },
+    {
+      "id": "ami-scaletta-capodanno-in-musica-2027-canale-5",
+      "source": "allmusicitalia",
+      "title": "Scaletta Capodanno Canale 5: i cantanti del concerto Capodanno in Musica",
+      "tag": "MUSICA IN TV",
+      "date": "31 dic",
+      "dateFull": "31 Dicembre 2026",
+      "iso": "2026-12-31T22:43:39+01:00",
+      "desc": "Ecco la scaletta di Capodanno di Canale 5 con l’ordine di uscita: il concerto di Capodanno in Musica 2027 è andato in onda giovedì 31 dicembre, dalle 21:30, con Federica Panicucci da Alghero.",
+      "img": "uploads/allmusicitalia-2f1d52a438-1798908246-8.jpg"
     },
     {
       "id": "ami-andrea-messuti-morto-regista-amici",
@@ -2509,94 +2597,6 @@
       "iso": "2026-12-04T09:00:12+01:00",
       "desc": "La recensione del nuovo EP di Vaz Tè, Radio Dos Santos, a cura di Andrea Solaini.",
       "img": "uploads/allmusicitalia-073c88a384-1796409485-8.jpg"
-    },
-    {
-      "id": "ami-dubrazil-por-favor",
-      "source": "allmusicitalia",
-      "title": "Por Favor, Dubrazil pubblica il brano di Sanremo Giovani: un urlo rivolto a Dio",
-      "tag": "SANREMO",
-      "date": "03 dic",
-      "dateFull": "3 Dicembre 2026",
-      "iso": "2026-12-03T12:00:15+01:00",
-      "desc": "Dubrazil pubblicherà venerdì 4 dicembre Por Favor per Orangle Records. È il brano con cui la rapper italo-brasiliana è entrata tra i 15 ammessi di Sanremo Giovani 2026, senza arrivare fra i sei…",
-      "img": "uploads/allmusicitalia-ea40690287-1796300034-1.jpg"
-    },
-    {
-      "id": "ami-giovanni-allevi-tour-2027",
-      "source": "allmusicitalia",
-      "title": "Giovanni Allevi, il Concerto di Natale a Roma e il tour per pianoforte solo in dodici teatri",
-      "tag": "TOUR",
-      "date": "03 dic",
-      "dateFull": "3 Dicembre 2026",
-      "iso": "2026-12-03T10:00:04+01:00",
-      "desc": "Giovanni Allevi torna dal vivo con il Concerto di Natale del 26 dicembre 2026 a Roma e con il Piano Solo Tour 2027, dodici concerti per pianoforte solo nei teatri italiani dal 1° marzo al 2 maggio.…",
-      "img": "uploads/allmusicitalia-474cc5cbd0-1796300034-2.jpg"
-    },
-    {
-      "id": "ami-zecchino-doro-vincitori-albo-doro",
-      "source": "allmusicitalia",
-      "title": "Zecchino d’Oro, tutti i vincitori dal 1959: l’albo d’oro e le canzoni famose rimaste fuori",
-      "tag": "MUSICA IN TV",
-      "date": "03 dic",
-      "dateFull": "3 Dicembre 2026",
-      "iso": "2026-12-03T08:00:20+01:00",
-      "desc": "L’albo d’oro dei vincitori dello Zecchino d’Oro conta 75 canzoni in 68 edizioni, da Quartetto, cantata da Giusi Guercilena nel 1959, a Ci pensa il vento, con cui Emma Dakoli ha vinto nel 2025. La…",
-      "img": "uploads/allmusicitalia-6b88318f16-1796300035-3.png"
-    },
-    {
-      "id": "ami-editor-spotify-wrapped-2026-monina",
-      "source": "allmusicitalia",
-      "title": "Gli editor di Spotify ora hanno un volto, ma nella stanza c’era un elefante",
-      "tag": "LA VERSIONE DI MONINA",
-      "date": "03 dic",
-      "dateFull": "3 Dicembre 2026",
-      "iso": "2026-12-03T07:00:54+01:00",
-      "desc": "Non uso Spotify, ciò nonostante Spotify mi ha invitato a un evento esclusivo, questo diceva l’invito, senza neanche stare a specificare di che si trattasse. “Ovviamente il motivo per cui siete stati…",
-      "img": "uploads/allmusicitalia-f09bc9d39b-1796300036-4.jpg"
-    },
-    {
-      "id": "ami-teo-bok-italias-got-talent-x-factor-perfezione",
-      "source": "allmusicitalia",
-      "title": "Teo Bok, da Italia’s Got Talent a X Factor: il prezzo della perfezione",
-      "tag": "LATO B",
-      "date": "03 dic",
-      "dateFull": "3 Dicembre 2026",
-      "iso": "2026-12-03T06:00:27+01:00",
-      "desc": "Nel 2017 un ragazzino di tredici anni si presenta sul palco di Italia’s Got Talent. Si chiama Matteo Markus Bok, oggi conosciuto come Teo Bok. Canta, sa stare sul palco, è educato, preparato,…",
-      "img": "uploads/allmusicitalia-5bca4bdfda-1796300036-5.jpg"
-    },
-    {
-      "id": "ami-alex-uhlmann-saifam-81-records",
-      "source": "allmusicitalia",
-      "title": "Alex Uhlmann dei Planet Funk direttore artistico di Saifam: la prima firma è Melissa Agliottone",
-      "tag": "MUSIC BIZ",
-      "date": "03 dic",
-      "dateFull": "3 Dicembre 2026",
-      "iso": "2026-12-03T02:16:51+01:00",
-      "desc": "Alex Uhlmann, voce dei Planet Funk, è il nuovo direttore artistico di The Saifam Group e della sua neonata etichetta, 81 Records, dedicata alla musica dance ed elettronica. Con la nomina il gruppo ha…",
-      "img": "uploads/allmusicitalia-f55b2143e0-1796300036-6.jpg"
-    },
-    {
-      "id": "ami-pinguini-tattici-nucleari-intervista-replay",
-      "source": "allmusicitalia",
-      "title": "Pinguini Tattici Nucleari, l’intervista: “Se uno vola troppo in alto è preso per la caviglia”",
-      "tag": "INTERVISTE",
-      "date": "03 dic",
-      "dateFull": "3 Dicembre 2026",
-      "iso": "2026-12-03T00:00:42+01:00",
-      "desc": "I Pinguini Tattici Nucleari pubblicheranno venerdì 4 dicembre Replay, il loro nuovo album, e alla vigilia dell’uscita hanno raccontato il disco a Michele Monina in una lunga video intervista per All…",
-      "img": "uploads/allmusicitalia-ce601e690f-1796300037-7.jpg"
-    },
-    {
-      "id": "ami-gaia-body-shaming-red-carpet-gq",
-      "source": "allmusicitalia",
-      "title": "Gaia risponde al body shaming: “Se a me va bene, perché non deve andare bene a voi?”",
-      "tag": "MUSICA",
-      "date": "02 dic",
-      "dateFull": "2 Dicembre 2026",
-      "iso": "2026-12-02T23:34:34+01:00",
-      "desc": "Gaia risponde al body shaming. In una serie di storie su Instagram la cantante ha replicato ai commenti sul suo corpo arrivati dopo il red carpet dei GQ Men of the Year a Milano, dove si era…",
-      "img": "uploads/allmusicitalia-5b978fa488-1796300037-8.jpg"
     }
   ]
 }
